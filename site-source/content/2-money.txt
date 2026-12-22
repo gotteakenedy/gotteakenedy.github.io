@@ -1,0 +1,413 @@
+slug: property-taxes
+group: money
+nav: Property taxes
+title: How to protest your property value and speak up about the tax rate.
+dek: Different people set your value and your tax rate. Learn how each one works, when to act and what to bring.
+tools: tax-estimate, letters, deadline-calculator
+seealso: exemptions, open-meetings, follow-the-money
+---
+## Why did my property taxes go up?
+> Your value went up, a rate went up, you lost an exemption, or some mix of the three. Your bill shows which one, line by line.
+The appraisal district sets the value. It does not set the rate and does not spend the money. The county, city, school district, hospital district and several smaller districts each adopt a rate. Compare last year's bill with this year's: taxable value first, then each rate, then the exemptions.
+$ {{taxbars}}
+@ TX 6.01 = appraisal districts; TX 26.05 = each unit adopts its own rate; TX 31.01 = what a bill must show
+
+## What is the difference between market, appraised and taxable value?
+> Market value is what it would sell for. Appraised value is market value after any cap. Taxable value is what is left after exemptions, and it is the only one that is multiplied by the rate.
+On a homestead, appraised value can rise no more than 10 percent a year plus the value of new improvements, starting the year after you qualify. If your market value jumps 30 percent, your appraised value may go up only 10. The rest can be added in later years. That is why your bill can keep going up when home prices stay flat.
+@ TX 1.04 = definitions; TX 23.01 = market value on January 1; TX 23.23 = 10 percent homestead cap
+
+## Is there a cap on property that is not my homestead?
+> There has been a 20 percent limit since 2024 on most real property worth about $5 million or less. By its own terms, that law expires December 31, 2026.
+! If the Legislature does not renew it in the session that starts in January 2027, rental houses, small stores and vacant lots lose the cap. Check the status before you rely on it, and call your state representative if you have a view.
+@ TX 23.231 = circuit breaker limit, and subsection (k), its expiration
+
+## When do things happen?
+> Values are set January 1. Notices come in April or May. The protest deadline is May 15, or 30 days after your notice was delivered, whichever is later.
+| When | What |
+| January 1 | Your property's value and your homestead status are fixed for the year |
+| January 31 | Last day to pay last year's bill without penalty. In 2027 it is a Sunday, so the deadline moves to Monday, February 1. |
+| April 30 | Regular deadline for exemption applications and agricultural valuation |
+| April and May | Notices of appraised value |
+| May 15 or 30 days after notice | Protest deadline |
+| May to July | Informal talks and hearings |
+| August and September | Budget and tax rate hearings |
+| October | Bills go out |
+@ TX 1.06 = deadlines that fall on a weekend or holiday; TX 41.44 = protest deadline; TX 25.19 = notice; TX 31.02 = delinquent February 1; TX 11.43 = applications; TX 23.54 = agricultural applications
+
+## How do I protest my value?
+> File a notice of protest by the deadline. It is free, you do not need a lawyer or a tax agent, and it can only help or leave you where you started.
+1. File online with the appraisal district or send the form. Check both reasons: value is over market value, and value is unequal compared with other properties.
+2. In the same letter, ask for the evidence the district will use. It must be available at least 14 days before your hearing, and evidence they do not give you after you ask can be kept out.
+3. Read your property card. Look for the wrong square footage, a garage you do not have, or a year built that is off.
+4. Take pictures of everything a buyer would complain about: foundation, roof, flooding, noise, the pumpjack next door. Get a repair estimate.
+5. Go to the informal conference. Many cases settle there. You do not have to accept an offer.
+6. At the hearing you usually get a few minutes. Give them the number you think is right and the three best reasons.
+$ Karnes County Appraisal District, 915 South Panna Maria Avenue, Karnes City, (830) 780-2433, karnescad.org. It has an online protest page, a property search and a list of hearings.
+~ I protest the appraised value of property ID [number] on the grounds of value over market value and unequal appraisal. Under Section 41.461, please send me the data, schedules, formulas and all other information the chief appraiser will introduce at the hearing.
+@ TX 41.41 = right to protest; TX 41.461 = evidence 14 days ahead; TX 41.445 = informal conference; TX 41.45 = hearing; TX 41.67 = evidence withheld from you is excluded
+
+## What is an unequal appraisal protest?
+> You argue that similar properties are appraised lower than yours. You win unless the district shows your value is at or below the median of a fair set of comparisons.
+This is often the better argument in a small town with few sales. Pull five to ten similar houses from the appraisal district's search. Adjust for size, age and condition. Find the median value per square foot. If yours is higher, show that to the board. The [worksheets](worksheets.html#comparable-values) include a table for this.
+@ TX 41.43(b) = median test; CN 8 1 = taxation must be equal and uniform; TX 42.26 = remedy for unequal appraisal
+
+## I missed the deadline. Is it too late?
+> Not always. There are four ways to act after the deadline, and each one has its own rules.
+- You never got a notice you were owed. You can protest that failure before the taxes go delinquent.
+- You had good cause, and the review board has not yet approved the records.
+- The value is badly wrong. A homestead over-appraised by a fourth, or other property by a third, can be corrected before the delinquency date.
+- There is a clerical error, a double listing or property that does not exist. The board can go back five years.
+You generally have to pay the undisputed part on time to keep these rights.
+@ TX 41.411 = no notice; TX 41.44(b) = good cause; TX 25.25(c) = five years for clerical errors; TX 25.25(d) = substantial error; TX 41.4115 = pay the undisputed amount
+
+## The review board ruled against me. What next?
+> You have 60 days to choose: district court, binding arbitration, or in some cases the State Office of Administrative Hearings.
+Arbitration is open to any homestead, and to other property worth $5 million or less. The deposit starts at $450 for homesteads of $500,000 or less, and you get most of it back if the arbitrator lands closer to your number. Court costs more, so it mostly makes sense for a high-value property.
+@ TX 41A.01 = who can arbitrate; TX 41A.03 = 60 days and deposit; TX 42.21 = 60 days to sue; GV 2003.901 = SOAH appeals
+
+## Who decides the rate, and how do I influence it?
+> The city council, commissioners court, school board and other boards do. They vote each August and September in public meetings, and you can speak.
+Learn two numbers. The no-new-revenue rate would raise the same total from the same properties as last year. The voter-approval rate is the most a unit can adopt without a possible election. A city that claims it "did not raise taxes" because the rate stayed flat may still be collecting more. Compare its rate with the no-new-revenue rate.
+
+For cities under 30,000 people, an automatic election happens only if the rate is higher than both the voter-approval rate and the "de minimis" rate, which allows about $500,000 of extra revenue. That is a lot of money for a town this size.
+$ Look up your own property and every proposed rate at [the Texas property tax directory](https://texas.gov/PropertyTaxes), which links to the Karnes County database. It also shows the hearing dates and has a way to comment.
+@ TX 26.04 = rate calculations; TX 26.06 = hearing on an increase; TX 26.07 = automatic election; TX 26.012 = de minimis rate; TX 26.17 = online database
+
+## I can't pay the bill.
+> Call the tax office before February 1. If you have a homestead exemption you have a right to a payment agreement, and if you are 65, disabled or a disabled veteran you can defer the tax on your home.
+Miss the deadline and penalties start at 6 percent plus interest, and grow every month. In July a collection fee of up to 20 percent can be added.
+| Option | Who | Watch out for |
+| Four equal payments with no penalty | 65 or older, disabled, or a qualifying disabled veteran | Request it with the first payment before February 1 |
+| Payment agreement on late taxes | Homestead owners, if they ask and have not had one in the last two years | Interest continues, and you admit the debt |
+| Deferral | 65 or older, disabled, or a qualifying disabled veteran | It adds 5 percent interest a year and becomes a lien your heirs must deal with |
+Think hard before signing with a property tax lender. The tax office is almost always cheaper.
+@ TX 31.031 = quarter payments; TX 33.02 = payment agreements; TX 33.06 = deferral; TX 33.01 = penalties; TX 33.07 = added collection penalty
+
+## Can they take my house?
+> Yes, after a lawsuit and a judgment. If a homestead is sold, you have two years to buy it back.
+Answer the lawsuit. Ask about deferral, which stops a suit or a sale. If the house sells for more than you owe, the extra money is yours, but you have to claim it from the court. The Supreme Court ruled in 2023 that government cannot keep it.
+@ TX 33.41 = suit; TX 34.21 = two-year right of redemption; TX 34.04 = claiming excess proceeds; US 598/631 Tyler v. Hennepin County (2023)
+
+## They owe me a refund.
+> Refunds after a lawsuit or a corrected roll must be paid within 60 days or they draw interest. For an overpayment, you generally have three years to ask.
+@ TX 31.11 = overpayments; TX 31.12 = corrected rolls and interest
+
+## Who watches the appraisal district?
+> It has a board of directors. The cities, schools and other groups that tax you choose most of the members.
+You can go to its meetings and ask to see its budget. The State Comptroller reviews its work every two years, so ask for the last review. If the review board broke a rule at your hearing, you can use a special kind of arbitration to make them do it right.
+@ TX 6.03 = board of directors; TX 6.06 = budget; TX 6.05 = appraisal office; TX 5.102 = Comptroller review; TX 41A.015 = limited binding arbitration
+
+=====
+slug: exemptions
+group: money
+nav: Exemptions
+title: You have to apply for a property tax exemption to get it.
+dek: The forms are free, and some of them can get you money back for past years. This guide covers homeowners, seniors, veterans, people with disabilities and people with farm land.
+tools: exemption-screen, tax-estimate
+seealso: property-taxes, veterans, seniors, ranch-rural
+---
+## What exemptions am I missing?
+> If you own the home you live in and have never filed, start with the homestead. It takes $140,000 off your value for school taxes, which are the largest part of a Kenedy bill.
+| Exemption | Who | What it does |
+| General homestead | You own it and it is your principal home | $140,000 off for school taxes, plus a 10 percent cap on yearly increases |
+| 65 or older, or disabled | Homestead owners who qualify | Another $60,000 off for school taxes, and a freeze on the school tax amount |
+| Local option | Depends on the city, county or district | Up to 20 percent off, or a flat amount, if they adopted it |
+| Disabled veteran, 10 to 100 percent | Any one property you own | $5,000 to $12,000 off, from every taxing unit |
+| Disabled veteran, 100 percent or unemployable | Homestead | The whole tax bill on the home |
+| Surviving spouse of those above, or of someone killed in the line of duty | Homestead | Up to the whole bill, depending on the category |
+| Solar or wind for on-site use | The property owner | The value the device adds |
+Our [exemption screener](tools.html#exemption-screen) asks a few questions and gives you a list to take to the appraisal district.
+@ TX 11.13(b),(c) = $140,000 and $60,000; TX 11.13(n) = local percentage option; TX 11.22 = disabled veterans; TX 11.131 = 100 percent disabled veterans; TX 11.27 = solar and wind
+
+## How do I file, and when?
+> File one application with the appraisal district, usually by April 30, with a driver's license that shows the same address. It costs nothing.
+You do not have to reapply every year unless the district asks. Districts now review homesteads at least every five years, so open their mail. If they write and you do not answer, you can lose it. If you move in after January 1, you can qualify for that year from the date you move in, as long as the former owner did not have the exemption.
+! Do not pay a company to file your homestead exemption. The form is free.
+$ File with the Karnes County Appraisal District, (830) 780-2433. If your home sits in another county's district, file there.
+@ TX 11.43 = application; TX 11.43(h-1) = five-year review; TX 11.42(f) = midyear homestead
+
+## I should have filed years ago. Can I go back?
+> Yes. A late homestead application is good for up to two years after the taxes became delinquent. For disabled veterans it is five years.
+You get a refund if you already paid. The over-65 and disability exemptions follow the same late rules, so check the year you turned 65.
+@ TX 11.431 = two years; TX 11.439 = five years for disabled veterans
+
+## What does "frozen" mean for people over 65?
+> School taxes on your home cannot go above what they were the year you qualified, unless you add on to the house. Cities, the county and hospital districts may adopt their own freeze.
+If you move, you can take the percentage of the freeze with you to a new Texas homestead. Ask the old district for a tax ceiling certificate. A surviving spouse who is 55 or older keeps the ceiling. City councils and commissioners courts can adopt the local freeze themselves, and voters can force the question with a petition signed by five percent of registered voters. Once adopted, it cannot be repealed.
+@ TX 11.26 = school tax ceiling; TX 11.261 = local ceiling; CN 8 1-b(h) = petition and election; TX 11.13(q) = surviving spouse 55 or older
+
+## The house was my parents' and there is no deed in my name.
+> You can still get the full homestead exemption on heir property. File the affidavit, a death certificate for the prior owner and a recent utility bill.
+The district may not make you go to probate first. If several heirs own it and only one lives there, that heir gets the whole exemption.
+@ TX 11.41 = heir property; TX 11.13(h) = sole recipient; TX 11.49 = the exemption does not change title; TX 11.43(o) = documents they may require
+
+## Does a mobile home qualify?
+> Yes, if you own the home and live in it, even if you rent the land under it.
+You need a statement of ownership from the state's Manufactured Housing Division, or a document that proves you bought it. If the title was never fixed, call the division at (800) 500-7074.
+@ TX 11.432 = manufactured homes
+
+## They denied me.
+> The denial is a decision you can protest, the same way you would protest value, within 30 days of the notice.
+Ask what specific fact is missing. Most denials are paperwork: an address that does not match, a missing signature or a trust that was not written the right way.
+@ TX 11.45 = decision and notice; TX 41.41(a)(4) = right to protest a denial; TX 41.44 = deadline
+
+## How does agricultural valuation work?
+> Land used mainly for agriculture is taxed on what it can produce. That is often far less than what it would sell for. It must have been used that way for five of the last seven years.
+You have to really use the land that way, and as much as other people in this area do. Ask the district for its intensity-of-use guidelines: acres per cow, hay cuttings, fences, water. Land inside a city has stricter rules. Beekeeping can qualify on 5 to 20 acres. Wildlife management can take over on land that already had the ag valuation.
+@ TX 23.51 = qualified use; TX 23.54 = application by April 30; TX 23.541 = late application; TX 23.56 = land that does not qualify; TX 23.521 = wildlife management
+
+## What happens if I stop farming it?
+> A change of use triggers a rollback: the difference in taxes for the three years before the change. Interest is no longer added.
+Selling the land does not trigger it by itself. Building houses or a pad site does, and only on the acres that changed. Before you sign a surface-use agreement for a pipeline, a pad or solar panels, put in writing who pays the rollback.
+@ TX 23.55 = change of use
+
+## My house was damaged in a storm or fire.
+> You may be able to get a tax break for part of the year. The governor must have declared a disaster in your county, and the damage must be at least 15 percent.
+Ask the appraisal district for the form. You have 105 days from the date of the disaster declaration.
+@ TX 11.35 = temporary disaster exemption
+
+=====
+slug: veterans
+group: money
+nav: Veterans
+title: Karnes County will help you file a VA claim for free.
+dek: The county has a Veteran Services Officer whose job is to help you. Use this guide to check that you are not missing a benefit.
+tools: exemption-screen
+seealso: exemptions, health-care, work-rights
+---
+## Where do I start?
+> With the county Veteran Services Officer. The help is free, and an accredited officer can file a claim, an appeal or a survivor's application for you.
+$ Karnes County Veteran Services, 115 North Market Street, Karnes City, (830) 780-3925, veteran.services@co.karnes.tx.us. The county lists hours of 8 to 5 on weekdays, with a lunch break from noon to 1. The Texas Veterans Commission hotline is (800) 252-8387.
+If you are in crisis, dial 988 and press 1.
+@ GV 434.035 = county service officer must help; GV 434.007 = Texas Veterans Commission duties
+
+## How do I file for disability compensation?
+> File an "intent to file" today. It holds your effective date for a year while you gather evidence, and the effective date decides your back pay.
+1. Submit the intent to file online, by phone at (800) 827-1000 or through the county office.
+2. Gather service records, medical records and statements from people who saw the injury or its effects.
+3. Get a medical opinion that links the condition to service. "At least as likely as not" is the standard.
+4. File VA Form 21-526EZ. Go to every exam. Tell the examiner about your worst days.
+@ CFR 38 3.155 = intent to file; CFR 38 3.159 = VA's duty to help; USC 38 1110 = compensation; USC 38 5107 = benefit of the doubt
+
+## I was exposed to burn pits, Agent Orange or something else.
+> The PACT Act lets the VA presume a long list of cancers and lung diseases came from service. If you were denied before 2022, file again.
+@ USC 38 1119 = toxic exposure presumption; USC 38 1120 = burn pit conditions; USC 38 1116 = herbicide exposure
+
+## The VA denied me or rated me too low.
+> You have one year to choose a path and keep your original date. Pick based on what was missing.
+| Path | Use it when |
+| Supplemental claim | You have new and relevant evidence |
+| Higher-level review | The evidence was there and they got it wrong. No new evidence allowed. |
+| Appeal to the Board of Veterans' Appeals | You want a judge, with or without a hearing |
+You can move from one path to another. After the Board, there are 120 days to appeal to the Court of Appeals for Veterans Claims.
+@ USC 38 5104C = review options and one-year window; CFR 38 3.2500 = choosing a lane; USC 38 7266 = 120 days to court
+
+## Do I need a claims company?
+> No. It is against the law to charge you for a first claim. Watch out for a "coach" or company that wants a share of your benefits.
+A lawyer or agent approved by the VA can charge you only after the first decision, and there are limits on the fee. Look them up on the VA website before you sign.
+[See who the VA has approved](https://www.va.gov/ogc/apps/accreditation/)
+@ CFR 38 14.629 = accreditation; CFR 38 14.636 = fee rules; USC 38 5904 = who may charge
+
+## How much property tax can I save?
+> If the VA pays you at 100 percent, or says you cannot work, you pay no property tax on your home. A lower rating takes $5,000 to $12,000 off the value of one property.
+The full exemption passes to a surviving spouse who has not remarried. A late application can go back five years.
+@ TX 11.131 = 100 percent or unemployable; TX 11.22 = partial ratings; TX 11.439 = five years late; TX 11.133 = spouse of member killed in the line of duty
+
+## What does the Hazlewood Act pay for?
+> Up to 150 credit hours of tuition and most fees at Texas public colleges. If you do not use the hours, you can pass them to a child.
+Spouses and children of veterans who died in service or are totally disabled have their own benefit. You must have entered from Texas or been a resident here, and have an honorable or general discharge.
+@ ED 54.341 = Hazlewood exemption; USC 38 3311 = Post-9/11 GI Bill
+
+## What about health care?
+> Enroll even if you think you make too much. Combat veterans and anyone covered by the PACT Act have extra time and priority.
+If you live more than a 30-minute average drive from primary care or 60 minutes from specialty care, you can ask for community care closer to home. Mental health emergencies are covered at any hospital, enrolled or not, for most veterans.
+[Apply for VA health care](https://www.va.gov/health-care/how-to-apply/)
+@ USC 38 1710 = eligibility; CFR 38 17.4040 = drive-time standards; USC 38 1720J = emergency suicide care; USC 38 1720D = military sexual trauma care
+
+## I'm older and need help at home.
+> Ask about Aid and Attendance. It adds money to a VA pension if you need help to bathe, dress or eat. You can use it to help pay for assisted living.
+A husband or wife who outlives the veteran may get it too. If the veteran died from a condition tied to service, ask about a benefit called DIC.
+@ USC 38 1521 = pension; CFR 38 3.352 = need for aid and attendance; USC 38 1310 = survivors' compensation; USC 38 1720G = caregiver program
+
+## What does Texas give me that the VA does not?
+> Texas has home and land loans for veterans and an edge in hiring for public jobs. Many disabled veterans can also hunt, fish and visit state parks for free or for less.
+- A Disabled Veteran plate costs $3 for the first set and lets you park free at most meters.
+- "Veteran" can be printed on your driver's license.
+- Public employers must give a hiring preference to qualified veterans.
+- The state gives paid military leave to public employees who serve in the Guard or Reserve.
+@ GV 657.003 = hiring preference; TN 504.202 = Disabled Veteran plates; TN 521.1235 = license designation; PW 42.012 = hunting licenses; GV 437.202 = paid leave; NR 161.001 = Veterans Land Board
+
+## My boss gave me trouble over Guard duty.
+> USERRA protects your job, your seniority and your benefits when you serve. Call the Labor Department at (866) 487-2365.
+@ USC 38 4312 = reemployment; USC 38 4311 = no discrimination
+
+## How do I get my DD-214, or help with a funeral?
+> Order records free from the National Archives. For burial, call the National Cemetery Scheduling Office at (800) 535-1117.
+You can record a DD-214 with the county clerk. It is confidential for 75 years after it is recorded. Eligible veterans get a burial plot, marker and flag at no cost, and military honors on request.
+[Request service records](https://www.archives.gov/veterans/military-service-records)
+@ GV 552.140 = discharge records are confidential; USC 38 2402 = national cemeteries; USC 10 1491 = funeral honors
+
+=====
+slug: seniors
+group: money
+nav: Older residents
+title: Free help is available for Medicare, home care and nursing home problems.
+dek: This guide tells older residents and their families who to call. It also lists the papers to sign while you are healthy.
+tools: exemption-screen
+seealso: exemptions, health-care, assistance, disability-rights
+---
+## Who can sit down with me and explain Medicare?
+> Call the Area Agency on Aging and ask for a benefits counselor. It is free, and they do not sell insurance.
+$ Karnes County is served by the Alamo Area Agency on Aging, (866) 231-4922. It can also help with meals at home, rides, legal help and breaks for people who care for a family member.
+@ HR 101A.151 = area agencies on aging; USC 42 3001 = Older Americans Act
+
+## When do I sign up?
+> In the seven months around your 65th birthday: three before, the month itself and three after. Wait too long without job coverage and you can pay a penalty for life.
+Every fall from October 15 to December 7 you can switch drug plans and Medicare Advantage plans. In your first six months on Part B, a Medigap company cannot turn you down for your health. After that it can, so decide before the six months are up.
+@ CFR 42 407.14 = initial enrollment period; CFR 42 422.62 = election periods; USC 42 1395ss(s) = Medigap guaranteed issue
+
+## I can't afford the premiums or the pills.
+> Medicare Savings Programs can pay your Part B premium. Extra Help cuts drug costs. Many people who qualify have never applied.
+Apply for the first through Texas Health and Human Services at YourTexasBenefits.com or 211. Apply for the second through Social Security.
+@ USC 42 1396d(p) = Medicare Savings Programs; USC 42 1395w-114 = Extra Help
+
+## How do I stay in my own house?
+> Ask Texas Medicaid for STAR+PLUS home and community services, and get on the interest list today. You can wait years, so your place in line matters.
+@ HR 32.024 = Medicaid; USC 42 1396n(c) = home and community waivers
+
+## What can I expect from a nursing home?
+> You have a right to be treated with respect, to help plan your care and to have visitors and privacy. You can choose your own doctor. The home also has to give you written notice before it moves you out.
+A home usually must give 30 days' notice and may move you only for reasons on a short legal list. You can appeal. Call the long-term care ombudsman at (800) 252-2412. It is free and confidential, and it works for the resident.
+@ CFR 42 483.10 = resident rights; CFR 42 483.15 = transfer and discharge; HS 242.501 = Texas resident rights; HR 101A.251 = ombudsman
+
+## Someone is hurting or stealing from an older person.
+> Call (800) 252-5400 or go to TxAbuseHotline.org. Everyone in Texas has to report this, and they will keep your name private.
+Report it even if the person doing it is a relative. For a nursing home or assisted living, call (800) 458-9858. Call the bank too. It can hold a payment that looks wrong while someone checks it.
+@ HR 48.051 = duty to report; HR 48.052 = failure to report; PE 32.53 = exploitation; FI 281.004 = bank holds
+
+## Which papers should I sign while I'm well?
+> A durable power of attorney for money, a medical power of attorney, a directive to physicians, and a will.
+Pick someone you would trust with a blank check, because a power of attorney comes close to being one. You can cancel it as long as you are of sound mind. Free state forms cover the medical papers. See [vital and property records](vital-records.html) for wills and transfer-on-death deeds.
+@ ES 752.051 = statutory power of attorney form; HS 166.164 = medical power of attorney form; HS 166.032 = directive to physicians; ES 251.051 = wills
+
+## Do I still have to pay property taxes?
+> You may owe much less than you are paying. Check the over-65 exemption, the freeze and the deferral.
+See [exemptions](exemptions.html). If you turned 65 a few years ago and never filed, ask for the late years too.
+@ TX 11.13(c); TX 11.26; TX 33.06
+
+## The utility wants its money before my check comes.
+> If you are 60 or older, ask in writing for a later due date. Many utilities have to allow at least 25 days from the date of the bill.
+@ UT 182.002 = delayed due date for elderly customers; UT 182.003
+
+=====
+slug: assistance
+group: money
+nav: Help with bills and food
+title: Where to get help with food, rent and power bills.
+dek: Learn where to apply, how long it should take and how to appeal if you are turned down. The state may also be holding money that belongs to you.
+tools: letters
+seealso: health-care, seniors, housing, utilities
+---
+## I need help this week. Who do I call?
+> Dial 211. It is free, open all day and night, and lists what is available right now by ZIP code.
+$ The county runs a monthly food bank distribution, usually at the Karnes County Youth Show Barn. Call (830) 780-3732 or check the county home page for the next date and the cutoff time. The Community Council of South Central Texas handles utility aid at (830) 583-9731.
+@ GV 526.0004 = Texas Information and Referral Network
+
+## How do I apply for SNAP, Medicaid, CHIP or TANF?
+> One application covers all of them, at YourTexasBenefits.com, by phone at 211, or on paper. Your start date is the day you turn it in, so turn it in even if it is not finished.
+SNAP must be decided within 30 days, or 7 days if you have almost no income or cash. If you get a letter asking for documents, send them by the date and keep proof. For WIC, call (800) 942-3678.
+@ CFR 7 273.2 = SNAP application and deadlines; HR 31.031 = TANF application; CFR 42 435.912 = Medicaid deadlines; CFR 7 246.7 = WIC
+
+## They denied me or cut me off.
+> Ask for a fair hearing within 90 days of the notice. If you ask before the cutoff date, your benefits can continue while you wait.
+Hearings are usually by phone. Ask for your case file first; it is free. If the office is just slow, call the HHS Ombudsman at (877) 787-8999.
+~ I request a fair hearing on the decision dated [date] in case number [number]. Please continue my benefits until a decision is made, and send me a copy of my case file.
+@ CFR 7 273.15 = SNAP hearings; CFR 42 431.221 = Medicaid hearings; TAC 1 357.3 = Texas fair hearing rules
+
+## I'm about to lose my electricity or water.
+> Call the company before the date on the notice and ask for a payment plan. Then ask the Community Council about help with your power bill at (830) 583-9731.
+The energy aid program can pay for power, gas and propane. Another program can seal up your house so the next bill is lower. City water has its own rules, covered on the [utilities page](utilities.html).
+@ USC 42 8621 = home energy assistance; USC 42 6861 = weatherization; TAC 10 6.301 = CEAP
+
+## Does the county have to help with medical bills?
+> Texas counties, hospital districts or public hospitals must provide basic care to residents with very low income who have no other coverage. You have to apply.
+See [health care](health-care.html) for how it works in Karnes County.
+@ HS 61.022 = county obligation; HS 61.028 = basic services
+
+## Is the state holding money that belongs to me?
+> Maybe. Search ClaimItTexas.gov for your name, your parents, your business and your old addresses. It is free and there is no deadline.
+Old deposits, last paychecks, insurance and mineral royalties end up there. Search the name of every heir too, since oil and gas payments often go unclaimed. A finder may charge no more than 10 percent, and you do not need one.
+@ PR 72.101 = abandoned property; PR 74.501 = claims; PR 74.507 = 10 percent limit on finders
+
+## Am I leaving tax money on the table?
+> If you worked and earned a modest income, file a return even if you do not have to. The Earned Income Tax Credit is paid as a refund.
+Free preparation is available through VITA sites and AARP. Call 211 or (800) 906-9887 for the nearest one. You can go back three years. Skip the refund-advance loan.
+@ USC 26 32 = Earned Income Tax Credit; USC 26 24 = child tax credit; USC 26 6511 = three years
+
+## Can my child eat free at school?
+> Fill out the form the district sends home, at any time of year. If you get SNAP or TANF, your child qualifies automatically.
+A school may not shame a child over a meal debt, and must give notice and a grace period before cutting off a meal account.
+@ USC 42 1758 = free and reduced-price meals; ED 33.908 = grace period for meal accounts
+
+=====
+slug: health-care
+group: money
+nav: Health care and medical bills
+title: Ask for an itemized bill before you pay the hospital.
+dek: This guide covers surprise bills, free or low-cost care, insurance appeals and medical records. It also tells you who to call in a mental health crisis.
+tools: letters
+seealso: assistance, veterans, seniors, consumer
+---
+## I need care and have no insurance.
+> An emergency room has to check you, even if you cannot pay. For other care, ask the hospital about its charity care policy, or go to a low-cost health center.
+The county or the hospital district may also have to help people with very low income. Ask for the form and the income limits in writing.
+$ Otto Kaiser Memorial Hospital can be reached at (830) 583-3401. The appraisal district lists a hospital district tax for the whole county. Ask what care that tax pays for and how to apply.
+[Find a health center](https://findahealthcenter.hrsa.gov/)
+@ USC 42 1395dd = emergency screening and treatment; HS 61.052 = hospital districts and public hospitals; USC 42 254b = health centers
+
+## How do I fight a hospital bill?
+> Ask for an itemized bill first. A Texas provider must send one before it tries to collect from you.
+1. Compare the itemized bill with your records. Look for duplicates and things that never happened.
+2. Ask for the financial assistance application. A nonprofit hospital must have one and must wait before using harsh collection methods.
+3. If you are uninsured, compare the bill with the good-faith estimate they owed you. If it is $400 or more over, you can dispute it within 120 days.
+4. Offer a payment you can keep. Get the deal in writing.
+@ HS 185.002 = itemized bill before collection; USC 26 501(r) = nonprofit hospital assistance policy; CFR 45 149.620 = dispute over $400 above estimate
+
+## I got a surprise bill from a doctor I didn't choose.
+> For emergencies, and for out-of-network doctors at an in-network hospital, you owe only your in-network share. The insurer and provider fight about the rest.
+Federal and state law both cover this. The federal law does not cover ground ambulances, but Texas has its own rules for the plans it regulates. Complain to the Texas Department of Insurance at (800) 252-3439 or the federal No Surprises Help Desk at (800) 985-3059.
+@ USC 42 300gg-111 = No Surprises Act; IN 1467.051 = mediation; IN 1467.084 = arbitration; IN 1271.155 = emergency care
+
+## My insurance said no.
+> Appeal in writing. If the plan says the care is not medically necessary, you have a right to an independent review by a doctor who does not work for the plan.
+Ask for the exact policy language and the reviewer's specialty. For a life-threatening condition, you can skip straight to the outside review. The plan has to follow the decision.
+@ IN 4201.354 = appeals; IN 4201.401 = independent review is binding on the plan; USC 42 300gg-19 = federal appeal rights
+
+## How do I get my records?
+> Ask in writing. Under federal law they have 30 days, and Texas doctors have 15 business days. They cannot hold your records because you owe money.
+You can also ask them to correct an error. Charges must be reasonable, and electronic copies should be cheap.
+@ CFR 45 164.524 = access; CFR 45 164.526 = amendment; OC 159.006 = 15 business days for physicians; HS 241.154 = hospitals
+
+## Someone is in a mental health crisis.
+> Call or text 988. You can also call the local crisis line at Camino Real Community Services, (800) 543-5750.
+If someone may be hurt right now, call 911. Ask for an officer who is trained in mental health calls.
+
+There are strict rules for holding a person against their will. A doctor has to see them within 12 hours. You can get ongoing care close to home, and the cost depends on your income.
+@ HS 573.001 = emergency detention by an officer; HS 573.021 = 12-hour exam; HS 533.035 = local mental health authorities; HS 576.001 = patient rights
+
+## How do I complain about a doctor, nurse or facility?
+> Each license has its own board. Write down dates, names and what happened, and keep it to the facts.
+| Who | Where |
+| Doctors | Texas Medical Board, (800) 201-9353 |
+| Nurses | Texas Board of Nursing, (512) 305-6838 |
+| Hospitals, clinics, nursing homes | Texas HHSC Complaint and Incident Intake, (800) 458-9858 |
+| Counselors, therapists, social workers | Texas Behavioral Health Executive Council, (800) 821-3205 |
+| Insurance | Texas Department of Insurance, (800) 252-3439 |
+Suing for malpractice has a two-year limit and an expert report requirement. See a lawyer early.
+@ OC 154.051 = Medical Board complaints; CP 74.251 = two-year limit; CP 74.351 = expert reports
+
+## The ambulance took a long time.
+> Ask the provider for the dispatch record of your own call. Then ask the governing body for its response-time report, which is public.
+$ Karnes County EMS has its own page on the county website and lists karnescountyems.org.
+@ HS 773.091 = patient records; GV 552.022; HS 774.003 = county ambulance service

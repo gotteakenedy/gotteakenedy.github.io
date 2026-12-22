@@ -1,0 +1,684 @@
+slug: who-runs-what
+group: accountability
+nav: Who runs what
+title: The city council makes the rules, and the city manager runs the city.
+dek: Find out who can fix your problem before you complain. This guide explains the jobs of the mayor, the council, the city manager, county offices and tax districts.
+tools: jurisdiction-finder
+seealso: escalate, run-for-office, open-meetings
+---
+## What kind of city is Kenedy?
+> It appears to be a general-law city. That means it has only the powers that state law gives it. Ask the city secretary to confirm this.
+A Texas city can write its own charter only if it has more than 5,000 people. No census has counted that many people in Kenedy. The highest count was 4,356 in 1980, and the 2020 count was 3,473. A city that small has to follow the Local Government Code. You can read that code online for free and check what the city is allowed to do.
+~ Please send me the records showing the city's current classification under the Local Government Code (Type A, B or C), and the ordinance, resolution or election result by which it adopted the city manager form of government.
+@ CN 11 4 = general-law cities; CN 11 5 = charter requires more than 5,000; LG 51.001; URL Handbook of Texas, "Kenedy, TX" | https://www.tshaonline.org/handbook/entries/kenedy-tx
+
+## Who is in charge, the mayor or the city manager?
+> The city manager runs the city from day to day. The council sets the rules and hires the manager, and it can fire the manager at any time.
+| Office | Can | Cannot |
+| City council, as a body | Pass ordinances, set the budget and tax rate, approve contracts, hire and fire the manager | Act outside a posted meeting |
+| One council member | Ask questions, sponsor items, vote, see city records | Give orders to staff on his or her own |
+| Mayor, Type A city | Preside, vote to break a tie, see that laws are carried out, call special meetings | Vote on ordinary business, or make policy alone |
+| City manager | Run departments, direct staff, carry out the budget, use powers the council delegates by ordinance | Spend beyond the budget or set policy |
+| City secretary | Keep records, minutes, ordinances, elections and often records requests | Decide what the council meant |
+| City attorney | Advise the city as an organization | Represent you, or an official personally |
+| Municipal judge | Decide cases | Take orders from the council about a case |
+$ Kenedy's website lists a City Manager Office, so it uses the manager form. Ask for the ordinance that lists the powers the council gave the manager.
+@ LG 25.029 = manager's duties; LG 25.028 = serves at the will of the council; LG 22.042 = mayor's duties; LG 22.037 = mayor votes only to break a tie; LG 22.071 = other officers
+
+## Can a council member order a city employee to do something?
+> Not by themselves. Power belongs to the council acting together at a posted meeting. In a manager city, direction goes through the manager.
+An official who uses the office to get a private favor, or to punish someone, may have crossed into a crime. See [ethics](ethics-misconduct.html). Members of a governing body do have a special right to inspect the body's records in their official role, promptly and at no charge. A member who is turned down has legal options.
+@ GV 551.002 = action in open meetings; LG 25.029; GV 552.403 = governing body members' access; PE 39.02 = abuse of official capacity
+
+## Who runs the county?
+> No one person does. The county judge and four commissioners set the budget and the tax rate together. The sheriff, clerks, attorney, treasurer and tax collector answer to voters.
+| Office | What it does |
+| County judge | Presides over commissioners court, has some court duties, heads emergency management |
+| Commissioners | Budget, tax rate, contracts, county roads |
+| County attorney | Prosecutes misdemeanors, advises the county, takes some open government complaints |
+| District attorney, 81st District | Prosecutes felonies in Karnes, Wilson, Atascosa, Frio and La Salle counties |
+| Sheriff | Law enforcement and the jail |
+| Constables | Serve court papers, attend justice court, can enforce the law |
+| Justices of the peace | Small claims, evictions, tickets, truancy, inquests |
+| County clerk | Deeds, vital records, commissioners court minutes, county court files |
+| District clerk | District court files, jury lists |
+| Tax assessor-collector | Tax bills, vehicle registration and titles |
+| Treasurer | Receives and pays out county money |
+| Auditor | Checks the books. Appointed by the district judges, not by commissioners. |
+| Elections administrator | Voter registration and elections |
+The auditor can turn down a payment that breaks the rules, so this is a good office to know.
+@ CN 5 18 = commissioners court; LG 81.001 = who sits on it; LG 84.002 = auditor appointed by district judges; LG 112.006 = auditor's oversight; LG 113.024 = county money; EL 31.043 = elections administrator's duties
+
+## What are all these other districts on my tax bill?
+> They are separate governments with their own boards, budgets and meetings. They get far less attention than city council.
+| District | What it does | Who sits on it |
+| Appraisal district | Sets property values | Directors chosen mostly by the taxing units |
+| School districts | Schools | Elected trustees |
+| Hospital district | Local hospital and indigent care | Board named in its state law |
+| Emergency services district | Fire and ambulance support | In a single county, usually appointed by commissioners court |
+| Evergreen Underground Water Conservation District | Groundwater rules and well permits | Elected directors |
+| San Antonio River Authority | River, flood and water quality work | Elected directors |
+| Watershed districts | Flood control dams and creeks | Elected directors |
+| Economic development corporation | Spends a voter-approved sales tax | Appointed by city council |
+Each one has to post its agenda and answer records requests like anyone else. See [the money page](follow-the-money.html) for how to read their books.
+@ TX 6.03 = appraisal district board; ED 11.051; HS 775.034 = emergency services district boards; WA 36.051 = groundwater boards; GV 551.001(3) = special districts are covered; LG 505.051 = Type B board
+
+## What is the difference between an ordinance, a resolution and a policy?
+> An ordinance is local law. A resolution states a position or approves an action. A policy tells staff how to work. State law beats all three.
+If someone says "it's policy," ask for the document, who approved it and when. A policy cannot fine you. Ordinances with penalties generally have to be published before they take effect, so ask for proof.
+@ LG 51.001 = power to adopt ordinances; LG 52.011 = publishing in a Type A city; LG 53.001 = codes of ordinances; CN 11 5 = local law may not conflict with state law
+
+## Can two governments share a job?
+> Yes, through an interlocal agreement. It says who does the work, who pays and who is responsible when it goes wrong.
+If each one blames the other, ask both for the agreement.
+@ GV 791.011 = interlocal contracts
+
+## Who represents me in Austin and Washington?
+> Look it up by your address. District lines have changed, so an old list may be wrong.
+They cannot overrule a city council. They can call a state agency for you, ask for a public meeting on a permit and change the law.
+[Who represents me?](https://wrm.capitol.texas.gov/home)
+@ GV 402.042 = who may ask for an Attorney General opinion; CN 3 1 = legislature
+
+## Can the governor remove a local official?
+> No, not in most cases. Voters can remove a local official, and so can a judge. An official can also lose the job after a criminal conviction.
+The [ethics page](ethics-misconduct.html#how-do-you-remove-an-elected-official) walks through a removal suit.
+@ CN 5 24 = removal of county officers; LG 21.023 = removal in general-law cities; LG 87.012 = county officers
+
+=====
+slug: voting
+group: accountability
+nav: Voting
+title: How to register and vote in Karnes County.
+dek: Unofficial county results show 256 ballots in the May 2024 Kenedy city election, so a few votes can matter. Learn how to register, what ID to bring and what to do if you are turned away.
+tools: candidate-calendar
+seealso: run-for-office, open-meetings, organize
+---
+## When are the next elections?
+> Local elections are on the first Saturday in May. The next one is May 1, 2027. State and county offices are chosen in November of even years.
+| Date | What it is |
+| Thursday, April 1, 2027 | Last day to register for the May 1 election |
+| Monday, April 19 to Tuesday, April 27 | Early voting in person |
+| Tuesday, April 20 | Last day your application for a ballot by mail can be received |
+| Saturday, May 1, 2027 | Election Day, 7 a.m. to 7 p.m. |
+If only one person files for every seat, a city can cancel the election. That may be why you see no signs in April.
+@ EL 41.001 = uniform election dates; EL 85.001 = early voting; EL 41.031 = polls open 7 to 7; EL 2.053 = canceling an uncontested election; URL Secretary of State election calendar | https://www.sos.texas.gov/elections/important-election-dates
+
+## How do I register?
+> Fill out a paper card, sign it and get it to the county elections office at least 30 days before the election. Texas does not have full online registration.
+You must be a citizen, 18 by Election Day and a resident of the county. If you moved inside the county, update your address online. If you moved from another county, register again.
+$ Karnes County Elections, 210 West Calvert, Suite 140, Karnes City, (830) 780-2246, electionsadmin@co.karnes.tx.us. Closed for lunch from noon to 1.
+[Check your registration](https://teamrv-mvp.sos.texas.gov/MVP/mvp.do)
+@ EL 13.002 = application; EL 13.143 = effective in 30 days; EL 11.002 = who is qualified; EL 15.025 = changes
+
+## What ID do I need?
+> You need one of seven photo IDs. If you do not have one and cannot reasonably get one, you can sign a form and show something else, like a utility bill.
+The list is a Texas driver's license, Texas ID card, Texas Election ID Certificate, Texas handgun license, U.S. military ID with photo, U.S. citizenship certificate with photo, or U.S. passport. It can be expired up to four years. If you are 70 or older, it can be expired by any length of time. The election certificate is free at DPS.
+@ EL 63.0101 = accepted ID; EL 63.001 = procedure and declaration
+
+## Can I vote by mail?
+> Yes, if you are 65 or older, sick or disabled, or out of the county for all of the voting days. You can also vote by mail if your baby is due within three weeks of Election Day, or if you are in jail and can still vote.
+Write your driver's license number and the last four digits of your Social Security number on the form and on the envelope. Your ballot can be turned down if they do not match the county's records. You may get a chance to fix it. If you are 65 or disabled, one form covers the whole year.
+@ EL 82.001 = out of county; EL 82.002 = disability or childbirth; EL 82.003 = 65 or older; EL 84.007 = deadline; EL 86.0015 = yearly application; EL 87.0411 = correcting a defect
+
+## I was in prison. Can I vote?
+> Yes, once you have finished your whole sentence. That includes parole and probation. You just have to register again.
+You did not lose your right to vote if you got deferred adjudication and were not found guilty.
+@ EL 11.002(a)(4) = rights after a felony
+
+## They say I'm not on the list.
+> Ask for a provisional ballot. They must give you one. Then call the elections office within six days to fix whatever was missing.
+Before you leave the line, call the state hotline at (800) 252-8683 or Election Protection at (866) 687-8683. If you are in line at 7 p.m., stay. You get to vote.
+@ EL 63.011 = provisional ballots; EL 65.0541 = six days to show ID; EL 41.032 = in line at closing
+
+## I need help to vote.
+> You may bring anyone you want to help you, except your employer or union, if you cannot read the ballot or physically mark it. You may also vote from your car.
+Your helper takes an oath and fills out a form. Every polling place must have an accessible voting machine in most elections, and an interpreter may help you talk with the workers.
+@ EL 64.031 = who can get help; EL 64.032 = who can help; EL 64.009 = curbside voting; USC 52 10508 = federal right to choose a helper; EL 61.012 = accessible machines
+
+## My boss won't let me off to vote.
+> Your boss has to let you go vote, unless you already have two hours in a row off while the polls are open. Your boss also cannot punish you for voting.
+@ EL 276.004 = time off; EL 276.001 = retaliation
+
+## Someone is intimidating voters.
+> Tell the election judge, call the Secretary of State at (800) 252-8683, and if you feel unsafe call 911. Write down what happened.
+Nobody may campaign, wear campaign gear or play political audio within 100 feet of the door. Phones and cameras stay off in the voting room. Offering money for votes, voting twice and filling out someone else's ballot against their wishes are crimes. Two or more registered voters can file affidavits that make the county or district attorney investigate.
+@ EL 61.003 = 100-foot rule; EL 61.014 = devices; EL 276.013 = election fraud; EL 273.001 = duty to investigate on two affidavits; USC 52 20511 = federal crime
+
+## How do I watch an election from the inside?
+> You can work at the polls or sign up as a poll watcher. Counties pay election workers and often need more. A poll watcher is appointed by a candidate, a party or a measure's committee, and takes a free state course.
+A watcher may stand close enough to see and hear, but may not talk to voters or touch anything.
+@ EL 33.002 = appointing watchers; EL 33.008 = training; EL 33.056 = what they may observe; EL 32.051 = election workers
+
+## What if the result looks wrong?
+> The losing candidate can ask for a recount. In most cases the gap has to be less than 10 percent of the winner's votes.
+The other choice is a lawsuit called an election contest. You have to show that enough votes were illegal or not counted to change who won.
+
+Anyone can look at the vote totals for each precinct. After a waiting period, you can also see pictures of the ballots. Ask the county elections office.
+@ EL 212.022 = recount grounds; EL 221.003 = election contest; EL 232.008 = deadline to contest; EL 1.012 = election records are public
+
+=====
+slug: run-for-office
+group: accountability
+nav: Run for office
+title: You can file to run for city council starting January 13.
+dek: This guide covers city council, mayor, school board and most special districts. Learn what to file, when it is due and how the money rules work.
+tools: candidate-calendar
+seealso: voting, who-runs-what, ethics-misconduct
+---
+## What are the exact dates for May 1, 2027?
+> File between Wednesday, January 13 and 5 p.m. on Friday, February 12, 2027.
+| Date | Deadline |
+| Now | Appoint a campaign treasurer before you raise or spend a dollar |
+| Wednesday, January 13, 2027 | First day to file for a place on the ballot |
+| Friday, February 12, 5 p.m. | Last day to file. Received, not postmarked. |
+| Tuesday, February 16, 5 p.m. | Last day to declare as a write-in |
+| Thursday, April 1 | 30-day campaign finance report. Also the last day to register voters. |
+| Monday, April 19 to Tuesday, April 27 | Early voting |
+| Friday, April 23 | 8-day campaign finance report |
+| Saturday, May 1 | Election Day |
+| July 15 | Semiannual finance report |
+Some cities with four-year terms can have a later filing date if nobody files for a seat. Confirm yours with the city secretary.
+@ EL 143.007 = 78th day, 5 p.m.; EL 144.005 = other local offices; EL 146.054 = write-ins, 74th day; EL 254.064 = 30-day and 8-day reports; EL 254.063 = semiannual; URL Secretary of State calendar | https://www.sos.texas.gov/elections/important-election-dates
+
+## Which seats are up in Kenedy?
+> Ask the city secretary for the official list. Past ballots give you a strong hint.
+The May 2024 ballot had the mayor and council Districts 2 and 4. A 2021 candidate list shows District 1. If two-year terms continue, the odd-numbered districts are up in May 2027. Get the district map and check that your house is in the district you want. School districts and special districts each keep their own list, and many of them fill seats with no opponent at all.
+$ City Secretary, 303 West Main Street, (830) 583-2230, citysecretary@kenedytx.gov. Karnes City elects its council in May as well, by district.
+~ Please send me the offices to be elected on May 1, 2027, the district map, the candidate packet, and the names of current members with the dates their terms end.
+@ EL 141.040 = the city must post filing notice; LG 26.042 = city sets the election date; LG 22.031 = council structure; URL Karnes County Elections | https://www.co.karnes.tx.us/page/karnes.Elections
+
+## Am I eligible?
+> For most local offices: a U.S. citizen, 18 by the first day of the term, a Texas resident for 12 months and a resident of the district for six, registered to vote there, and with no unresolved felony conviction.
+The six and 12 months are measured back from the filing deadline for a regular ballot. For mayor of a Type A city, state law asks for 12 months inside the city before Election Day. Other laws can add rules for a particular office. A few jobs cannot be combined, so if you work for a government or hold another office, ask first.
+
+! If you work for the city, running for its council may cost you your job there. The ban on holding two incompatible positions usually means you cannot be both a member and an employee.
+@ EL 141.001 = eligibility; LG 22.032 = Type A mayor; EL 1.015 = residence; CN 16 40 = holding two offices
+
+## What do I file?
+> An application for a place on the ballot, signed and sworn before a notary or other officer. For a general-law city there is normally no filing fee and no petition.
+1. Get the packet from the city secretary, or for school board from the superintendent's office.
+2. Print your name the way you want it on the ballot. A nickname is fine if you have used it for three years, but no slogans or titles.
+3. Fill in every blank. Do not forget the district number.
+4. Get it notarized. Many city secretaries can do it at the counter.
+5. File it early. The clerk has to review it within five days and tell you if something is wrong. If you file on the last afternoon, you will not have time to fix a mistake.
+6. Get a stamped copy.
+[2027 candidate's guide for local offices](https://www.sos.texas.gov/elections/candidates-guide-for-local-political-subdivisions) and the [state form index](https://www.sos.texas.gov/elections/election-form-index)
+@ EL 141.031 = what must be in it; EL 143.004 = city application; EL 141.032 = review and notice; EL 52.031 = form of name on ballot; ED 11.055 = school board application
+
+## What about county offices?
+> Those are partisan. You file with your party chair from November to December of the odd year, or gather signatures as an independent.
+The next county races on that schedule are filed in November and December 2027 for the March 2028 primary. There is a filing fee or a petition instead.
+@ EL 172.023 = filing period; EL 172.024 = fees; EL 142.004 = independent candidates
+
+## When does campaign finance law kick in?
+> It starts before you raise or spend any money. You have to file a form that names a treasurer first. This rule covers your own money too.
+You can be your own treasurer. City candidates file with the city secretary, county candidates with the elections administrator, school candidates with the district.
+
+If you plan to stay under a low dollar limit, choose modified reporting on the same form and you skip the 30-day and 8-day reports. The statute says $500. The Ethics Commission adjusts the figure for inflation, so use the number on the current form. You still file twice a year. To stop, file a final report.
+@ EL 253.031 = no money without a treasurer; EL 252.001 = treasurer required; EL 252.005 = where to file; EL 254.181 = modified reporting; EL 254.063
+
+## What can I not take?
+> You cannot take money from a corporation or a union. You cannot take more than $100 in cash from one person in a reporting period. You also cannot take a contribution in the capitol or a courthouse.
+Report every contributor's name and address, with their employer for bigger statewide races. Never use campaign money for yourself. Track in-kind gifts, such as printing or a free building. Judges have extra rules.
+@ EL 253.094 = corporations and unions; EL 253.033 = cash over $100; EL 253.035 = no personal use; EL 253.039 = no contributions in a courthouse; EL 254.031 = what a report shows
+
+## What has to be on my signs and ads?
+> "Political advertising" or "Pol. adv.," and who paid for it. Road signs also need the highway notice.
+If you are not in office yet, use "for," as in "Jane Doe *for* City Council." Leaving it out can make you look like you already hold the job, which is an offense. Signs stay out of the right-of-way. A city may not require a permit for a yard sign that meets the state limits.
+@ EL 255.001 = disclosure; EL 255.006 = the word "for"; EL 259.001 = right-of-way notice; EL 259.003 = city limits on sign rules; TN 392.032 = signs in the right-of-way
+
+## How do I actually win?
+> Knock on doors. Unofficial results show 256 ballots cast in the May 2024 Kenedy city election. A council seat can be decided by a few dozen votes.
+1. Get the voter list from the elections office, with who voted in the last three May elections.
+2. Mark the people who always vote. Visit them first, and visit twice.
+3. Have one sentence on why you are running and two things you will do.
+4. Go to three meetings before you file. Read the budget and the last audit.
+5. Send a card so it lands the week early voting starts, and remind people of the dates and the place.
+6. Ask people to vote early. That way a flat tire on Election Day will not cost you a vote.
+@ EL 18.066 = lists of registered voters; EL 254.031
+
+## What happens if nobody runs against me?
+> The city can cancel the election and declare you elected. You take the oath like anyone else.
+@ EL 2.051 = when it can cancel; EL 2.053 = effect; CN 16 1 = oath of office
+
+## I won. What do I have to do first?
+> Take the oath, finish open meetings training within 90 days, take open records training too, and learn the conflict rules before your first vote.
+Read your city's ordinances and the last audit. You will have one vote on the council, and city staff will not report to you.
+@ GV 551.005 = open meetings training; GV 552.012 = open records training; LG 171.004 = conflicts; LG 176.003 = disclosure statements
+
+## Is there a way in without an election?
+> Yes. City boards need members. The council can also pick someone to fill an empty seat in many cases.
+Send a letter that says why you want to serve. You could ask about the boards for zoning, parks, the airport or economic development.
+$ Kenedy lists its boards and links to a citizen interest form on its [website](https://www.kenedytx.gov/boards).
+@ LG 22.010 = filling a vacancy; LG 211.007 = zoning commission; LG 505.051 = Type B board
+
+=====
+slug: ethics-misconduct
+group: accountability
+nav: Ethics and misconduct
+title: Some bad behavior breaks the law, and you can report it.
+dek: Learn the rules on conflicts of interest, hiring family, gifts and the use of public property. Each answer tells you which law applies and who takes the complaint.
+tools: letters, evidence-log
+seealso: investigate, follow-the-money, escalate, work-rights
+---
+## Is it unethical, against policy, or a crime?
+> Figure this out before you report it, because each kind goes to a different office.
+| What happened | What it is | Who handles it |
+| An official was rude or ignored you | Poor service | Supervisor, manager, council, voters |
+| Staff skipped a step in the purchasing policy | Policy violation | Manager, auditor, council |
+| A council member voted on a relative's contract | Possible conflict law violation | County or district attorney |
+| A department head used a city crew on his ranch | Possible abuse of official capacity | Police, Texas Rangers, district attorney |
+| A candidate hid a donor | Campaign finance violation | Texas Ethics Commission |
+| An agency hid a record | Public Information Act violation | Attorney General, county or district attorney |
+@ PE 39.02; LG 171.003 = offense; GV 571.121 = Ethics Commission authority; GV 552.3215
+
+## Can an official vote on something that helps a business or a relative?
+> Not when the official, or a close relative, has a substantial interest and the vote would have a special economic effect on it. The official must file an affidavit first and stay out of it.
+A "substantial interest" in a business is any of these: 10 percent or more of the voting stock, 10 percent or $15,000 of the fair market value, or more than 10 percent of last year's gross income from it. For land, it is $2,500 or more. A parent, child, spouse or in-law one step away counts. Knowingly breaking this is a Class A misdemeanor. The vote may survive if it would have passed without that person.
+@ LG 171.002 = substantial interest; LG 171.004 = affidavit and abstention; LG 171.003 = penalty; LG 171.006 = effect on the vote; LG 171.005 = voting on the budget
+
+## What disclosures should already be on file?
+> For vendors and the officials who deal with them, there are two state forms, and you can ask for both by name.
+- **Form CIS**, filed by the official: a business relationship that brought the official or family more than $2,500 in taxable income in 12 months, gifts from the vendor worth more than $100, or a family relationship. It is due within seven business days of learning about it.
+- **Form CIQ**, filed by the vendor, on the same subjects.
+- **Form 1295**, naming the people behind a company, for contracts of $1 million or more and some others. You can search these on the Ethics Commission's site.
+- **An affidavit** under Chapter 171 before any vote where an interest exists.
+- **A property disclosure** when government is buying land in which an official has an interest.
+If there is a relationship but no form on file, make a note of that.
+@ LG 176.003 = official's statement; LG 176.006 = vendor questionnaire; GV 2252.908 = interested parties; GV 553.002 = interest in property being acquired
+
+## Can they hire family?
+> A public official may not appoint, or vote to appoint, a close relative to a paid public job. That covers relatives by blood within the third degree and by marriage within the second.
+| By blood | By marriage |
+| Parent, child, brother, sister, grandparent, grandchild, aunt, uncle, niece, nephew, great-grandparent, great-grandchild | Spouse, and the spouse's parent, child, brother, sister, grandparent, grandchild |
+There are exceptions. A relative who held the job long enough before the election can stay. The official cannot vote on a raise or a change just for that person. If the city manager does the hiring, the rule may cover the manager's family and not the council's. Two officials also cannot agree to hire each other's relatives.
+@ GV 573.041 = prohibition; GV 573.002 = degrees; GV 573.062 = continuous employment; GV 573.044 = trading; GV 573.081 = removal
+
+## What about gifts, meals and trips?
+> It is a felony to take anything of value in return for a decision. Many officials also cannot take gifts from people they inspect, regulate or buy from, even if there is no deal.
+Some small gifts are allowed, such as a meal as a guest or an item worth less than $50 that is not cash. A city may have a stricter rule.
+@ PE 36.02 = bribery; PE 36.08 = gifts to public servants; PE 36.09 = offering them; PE 36.10 = exceptions
+
+## Is it a crime to use a city truck or crew for personal business?
+> It can be. Misusing government property, services or employees with intent to obtain a benefit is abuse of official capacity, and the penalty grows with the value.
+You can ask for vehicle logs, fuel cards, GPS records, time sheets and work orders. Pick one week and ask for all of them. The city also cannot give public money to a private person unless it helps the public.
+@ PE 39.02 = misuse; CN 3 52 = no gifts of public money; LG 180.007 = pay above contract; PE 32.45 = misapplying public property
+
+## An official is punishing me for speaking up.
+> Write down dates now. Using office to knowingly mistreat someone or block a legal right is official oppression, a crime. Retaliation for speech is a civil rights claim.
+Save the message, the ticket, the inspection notice. Find out if anyone else got the same treatment that week. If you work for the government, the [Whistleblower Act](work-rights.html#how-does-the-whistleblower-act-work) has a 90-day limit.
+@ PE 39.03 = official oppression; USC 42 1983; GV 554.002; PE 36.06 = retaliation against a witness or informant
+
+## Who investigates what?
+> Pick the agency whose law was broken. Send the same clean packet to each: one page of facts, a timeline, and copies.
+| Agency | Takes | Does not take |
+| County attorney or district attorney | Open meetings and records crimes, conflicts, official misconduct | Policy fights and politics |
+| Texas Rangers, public integrity | Suspected crimes by officials, often when the local prosecutor or police ask | Cases with no evidence of a crime |
+| FBI, San Antonio, (210) 225-6741 | Bribery, federal money, civil rights | Local policy issues |
+| Texas Ethics Commission, (512) 463-5800 | Campaign finance, lobby and some disclosure violations | Most local conflicts of interest |
+| Attorney General, open records | Failure to answer, overcharges, rulings | Representing you in court |
+| State Auditor hotline, (800) 892-8348 | Fraud involving state funds | Purely local money |
+| Federal agency inspector general | Fraud in a federal grant | Anything without federal money |
+The Ethics Commission complaint has to be sworn, on its form, and about a law it enforces. It will not investigate your council for bad judgment.
+@ GV 571.122 = sworn complaints; GV 571.121; GV 321.022 = State Auditor; GV 411.0253 = Texas Rangers public integrity unit; CR 2A.101 = duties of prosecutors
+
+## How do you remove an elected official?
+> Voters can pick someone else at the next election. A judge can remove an official after a lawsuit, and some criminal convictions do it too. General-law cities do not have recall elections.
+1. For a general-law city, any resident who has lived there six months and is not under indictment can file a petition in district court. It must be sworn and give specific facts.
+2. For a county officer, the same rule applies to someone who has lived in the county six months.
+3. The grounds are incompetency, official misconduct, or being drunk on alcohol on or off duty.
+4. The judge decides whether to let it go forward by issuing a citation. If it does, there is a jury trial.
+5. The county attorney generally represents the State in it.
+Many end at step 4, so you need documents. Something the official did before the election does not count if it was on the public record or voters knew about it. A felony, or a misdemeanor involving official misconduct, removes a person on conviction.
+@ LG 21.023 = district judge may remove; LG 21.025 = grounds; LG 21.026 = petition; LG 87.013 = county officer grounds; LG 87.015 = county petition; LG 21.031 = conviction; LG 21.024 = acts before election
+
+## Can the council punish one of its own?
+> It can censure, which is a public scolding. It usually cannot take away the vote the public gave.
+A city council in a general-law city may remove officers it appoints, including for lack of confidence by a two-thirds vote. In 2022 the Supreme Court held that a censure alone does not violate the member's own First Amendment rights.
+@ LG 22.077 = removing municipal officers; US 595/468 Houston Community College System v. Wilson (2022)
+
+## How do I write it up without getting sued?
+> Say what the record shows, and attach a copy.
+| Do not write | Write |
+| "He stole city money." | "The fuel card assigned to him was used on six Saturdays. The city has not produced trip logs for those dates." |
+| "She's corrupt." | "She voted on May 4 to approve a contract with a company owned by her brother. The city says it has no affidavit on file." |
+| "They're hiding something." | "The city did not respond to my March 3 request by March 17." |
+Ask the person for a response before you publish, give a fair deadline and print it. A false police report is a crime, so tell investigators what you saw and what you only suspect.
+@ CP 73.001 = libel; CP 73.005 = truth; PE 37.08 = false report; CP 73.055 = correction requests
+
+=====
+slug: follow-the-money
+group: accountability
+nav: Follow the money
+title: You can see how your city and county spend your money.
+dek: Budgets, audits, contracts and check registers are public records. Learn how to get them and what to look for.
+tools: records-request, worksheets
+seealso: property-taxes, ethics-misconduct, public-records, investigate
+---
+## Where do I start?
+> Ask for the budget, the year-end budget report, the last audit and the check register. All four are public.
+1. **Budget.** What they said they would spend, by fund and department.
+2. **Budget to actual report.** What they did spend. Big gaps in either direction need a reason.
+3. **Audit.** What an outside accountant found. Read the findings and the notes first.
+4. **Check register.** Every payment, with date, vendor and amount.
+$ Kenedy posts what it publishes under [Financial Transparency](https://www.kenedytx.gov/finances). Karnes County posts [budgets](https://www.co.karnes.tx.us/page/karnes.Budgets), [audits](https://www.co.karnes.tx.us/page/karnes.Independent%20Audit%20Reports) and [monthly treasurer's reports](https://www.co.karnes.tx.us/page/karnes.Treasurer.Reports).
+@ LG 102.008 = approved city budget is posted; LG 103.003 = city audit is a public record; LG 111.009 = county budget filed; GV 552.022(a)(3)
+
+## What are these different funds?
+> A city keeps its money in separate funds, and each one has its own rules. Pay close attention when money moves from one fund to another.
+| Fund | Fed by | What to check |
+| General fund | Property tax, sales tax, fines | Police, streets, parks, administration |
+| Enterprise (water, sewer, trash) | Your utility bills | Transfers to the general fund. Is your water bill paying for something else? |
+| Debt service | The I&S part of the tax rate | It may be spent only on debt |
+| Special revenue | Hotel tax, court fees, grants | Each has a legal purpose. Hotel tax must promote tourism and hotels. |
+| Capital projects | Bonds, grants | Compare with the project list voters or council approved |
+@ TX 351.101 = allowed uses of hotel tax; TX 26.012 = debt rate and operating rate; LG 102.003 = what a budget must show
+
+## How do I read an audit in ten minutes?
+> Read the opinion letter, the findings, the fund balance and the budget comparison, in that order.
+- **Opinion.** "Unmodified" is clean. "Qualified," "adverse" or "disclaimer" means the auditor found a serious problem.
+- **Findings.** A "material weakness" is worse than a "significant deficiency." See if the same one shows up year after year, and read management's response.
+- **Fund balance.** How many months could the general fund run on what is not already spoken for? Two or three is a common target.
+- **Budget comparison.** Which departments overspent, and did the council amend the budget before it happened or after?
+Then ask when the audit was due. A city has to file its audited statement within 180 days after the fiscal year ends. A late audit is a warning sign.
+@ LG 103.001 = annual audit; LG 103.003 = 180 days; CFR 2 200.501 = federal single audit; LG 102.009 = spending must follow the budget
+
+## When do they have to take bids?
+> Cities and counties need bids for most purchases over $100,000. The limit was $50,000 until 2025.
+There are exceptions. They include emergencies, land, some professional services and items that only one company sells. Ask for the memo that explains why they did not take bids.
+
+It is a crime to split one purchase into smaller ones to avoid bids. Sort the check register by vendor. Look for payments just under a limit that came close together. The city's own policy may have lower limits too, such as three quotes for a smaller purchase.
+@ LG 252.021 = city threshold; LG 262.023 = county threshold; LG 252.022 = exemptions; LG 252.062 = bid splitting; LG 271.102 = cooperative purchasing
+
+## How did this contractor get picked?
+> Ask for the request for bids, every bid, the scoring sheets, the staff memo and the agenda item. Read them in the order they were created.
+Engineers, architects and surveyors are chosen a different way. Government must pick the most qualified first and then negotiate a price, and may not ask for price in the first round. So a city that says it "took the low bid" for engineering may have broken the law.
+
+After signing, look for change orders. A city's original contract price generally may not go up more than 25 percent through them.
+@ GV 2254.003 = professional services; GV 2254.004 = engineers and architects; LG 252.041 = notice; LG 252.048 = change orders; LG 262.031 = county change orders; GV 552.0222 = contracts are public
+
+## What is a certificate of obligation?
+> It is debt a city or county can take on without an election. If five percent of the qualified voters sign a petition, they have to hold one.
+The notice has to be published in the newspaper, and posted on their website if they have one for at least 45 days, before the vote to issue. You have until the date set for that vote to turn in the petition. Read the legal notices in the paper, because that may be the only warning you get.
+
+General obligation bonds need an election. Revenue bonds are repaid from something like water bills and usually do not.
+@ LG 271.045 = certificates of obligation; LG 271.049 = notice and 5 percent petition; GV 1251.001 = bond elections; LG 140.008 = yearly debt report
+
+## How do I check an economic development deal?
+> Put three papers next to each other: the agreement, the promised jobs or investment, and the latest compliance report.
+A city can give loans and grants under Chapter 380, and a county under Chapter 381, when there is a real program with controls that serves a public purpose. A Type B corporation spends sales tax and must hold a public hearing before spending on a project. More than ten percent of registered voters can petition within 60 days of the published notice to force an election on it.
+
+Ask what happens if the company fails. A good deal says the company has to pay the money back.
+$ Kenedy's economic development corporation is a Type B. Request its last three yearly reports, all agreements in force and the board's conflict disclosures.
+@ LG 380.001 = city programs; LG 381.004 = county programs; LG 505.159 = public hearing; LG 505.160 = petition; LG 501.158 = performance agreements; TX 312.204 = tax abatements; TX 311.003 = reinvestment zones; CN 3 52 = public purpose
+
+## How do I look at payroll and travel?
+> Ask for the pay register by employee and pay code for one year, in a spreadsheet. Sort by overtime.
+Look for overtime that beats base pay, comp time cashed out at the end, stipends nobody voted for and raises given between budget votes. For travel, ask for the approved request, the receipts and the policy, and look for meals on days with no event.
+@ GV 552.022(a)(2) = salaries; GV 552.022(a)(3) = vouchers; LG 180.007 = pay above contract; USC 29 207 = overtime and comp time
+
+## How do I compare my town with others?
+> Pick towns of the same size and convert everything to dollars per resident. Then ask why.
+Good neighbors to compare are Karnes City, Runge, Falls City, Floresville, Goliad and Three Rivers. Use the same year and the same fund. The Comptroller posts sales tax by city each month and local debt by issuer.
+[Comptroller local government data](https://comptroller.texas.gov/transparency/local/)
+@ TX 321.3022 = sales tax information; LG 140.008
+
+## What are signs of a government in trouble?
+> Watch for late audits, shrinking savings and loans to pay daily bills. A finance office that keeps losing its director is another sign.
+There may be a good reason for any one of these. If you see several at once, ask about them at a public meeting.
+@ LG 103.001; LG 102.010 = budget changes; LG 102.009
+
+## Does a nonprofit that gets public money have to open its books?
+> Sometimes. If it is supported by public funds in a general way, the part that is may be covered by the Public Information Act. Any federal tax return of a charity is public.
+Ask the city for the contract and the reports the nonprofit had to file. Look up its Form 990 online.
+@ GV 552.003(1)(A) = entities supported by public funds; USC 26 6104 = Form 990 is public
+
+=====
+slug: escalate
+group: accountability
+nav: Getting an answer
+title: Put your complaint in writing and keep a copy.
+dek: Learn how to write a complaint, who should get it next and which deadlines matter. A clear record makes you harder to ignore.
+tools: letters, jurisdiction-finder, evidence-log
+seealso: public-records, work-orders, who-runs-what, ethics-misconduct
+---
+## Why does nobody answer my question?
+> In most cases no law makes them answer a question. The law does make them give you records, so ask for those.
+They can ignore "Why did you deny my permit?" Try this: "Please send me the file and the review notes for permit 26-114." The file will often show you why.
+@ GV 552.002 = records, not answers; GV 552.221; CN 1 27 = right to ask
+
+## How do I write a complaint that works?
+> Keep it to one page. Say what happened, which rule it broke and what you want. Give a date for them to answer.
+1. Subject line with your address or case number.
+2. Two or three sentences of facts, with dates.
+3. The ordinance, policy or law, if you know it.
+4. What you already tried and who you talked to.
+5. One specific request.
+6. A date you will check back, ten business days out.
+Stick to the facts and stay polite. Attach photos. Send it by email so it has a date on it.
+Our [letter builder](tools.html#letters) has these ready to fill in.
+@ CN 1 27; GV 552.002 = your letter becomes a public record
+
+## What is the ladder?
+> Go up one step at a time, and mention the last step each time. If you skip a step, they may send you back.
+| Step | City | County | School |
+| 1 | Employee or front counter | Department or road crew | Teacher |
+| 2 | Department director | Elected official or department head | Principal |
+| 3 | City manager | Your commissioner | Superintendent |
+| 4 | Council member, then agenda item | Commissioners court | Board of trustees |
+| 5 | State agency for that subject | State agency for that subject | Commissioner of Education |
+| 6 | Court | Court | Court |
+Give each step ten business days. If safety is at stake, go straight to the top and say why.
+@ LG 25.029; GV 551.007; ED 26A.001; LG 81.005 = commissioners court meetings
+
+## How do I ask for a decision in writing?
+> Ask them to write down what they decided, which rule they used, who decided and how you can appeal.
+You can appeal a written decision. If they will not write one, send your own email. You could say, "On May 3 you told me my request was denied because of X. If this is wrong, please let me know by May 10."
+~ Please send me a written decision on my [request, dispute, application]. Please include the rule or law you used, the facts you relied on, the name and title of the person who decided, and how and when I can appeal.
+@ USA 14 = due process; CN 1 19 = due course of law
+
+## Which deadlines will end my case if I miss them?
+> There are many, and no one may warn you. Put the date on your calendar as soon as something happens.
+| Situation | Deadline |
+| Answer a records cost estimate | 10 business days |
+| Tow hearing | Before the 14th day |
+| Appeal unemployment | 14 days |
+| Appeal an eviction | 5 days |
+| Appeal a zoning official's decision | 20 days |
+| Appeal a dangerous building order | 30 days |
+| Appeal a FEMA denial | 60 days |
+| Appeal a review board's property value | 60 days |
+| School grievance by a parent | 60 days from learning of it, 90 after informal attempts |
+| Whistleblower Act | 90 days |
+| SNAP or Medicaid hearing | 90 days |
+| Injury or damage claim against a government | 6 months, sometimes less |
+| Job discrimination (state) | 180 days |
+| ADA complaint | 180 days |
+| Unpaid wages | 180 days |
+| Libel or slander | 1 year |
+| Civil rights suit in Texas | Usually 2 years |
+@ GV 552.2615; OC 2308.456; LA 212.053; TRCP 510.9; LG 211.010; LG 214.0012; CFR 44 206.115; TX 42.21; ED 26A.002; GV 554.005; CFR 7 273.15; CP 101.101; LA 21.202; CFR 28 35.170; LA 61.051; CP 16.002; CP 16.003
+
+## Do I have to finish the local process before I sue?
+> Often, yes. Courts call it exhausting your remedies, and skipping it can get your case thrown out.
+Tax protests, school grievances, building orders and public job retaliation all have steps you must take first. Federal civil rights suits usually do not.
+@ TX 42.09 = tax remedies are exclusive; GV 554.006; ED 7.057; US 457/496 Patsy v. Board of Regents (1982)
+
+## Which state agency should I call?
+> Call the one that gives the license or enforces the rule. Try the [jurisdiction finder](tools.html#jurisdiction-finder), or this short list.
+| Subject | Agency |
+| Contractors like electricians and AC, towing, cosmetology | TDLR, (800) 803-9202 |
+| Plumbers | Texas State Board of Plumbing Examiners, (512) 936-5200 |
+| Insurance | TDI, (800) 252-3439 |
+| Electricity | PUC, (888) 782-8477 |
+| Benefits | HHS Ombudsman, (877) 787-8999 |
+| Schools | TEA, (512) 463-9734 |
+| Jails | Commission on Jail Standards, (512) 463-5505 |
+| Lawyers | State Bar grievance line, (800) 932-1900 |
+| Everything else | 211, or your state representative's office |
+@ OC 51.252 = TDLR complaints; UT 17.157 = PUC disputes; GV 81.072 = lawyer discipline; GV 511.009 = jail standards
+
+## Can my legislator help?
+> Yes, with state agencies. Their staff do it all day, and agencies pay attention.
+Send one page and a signed privacy release so the agency can talk to them. For Social Security, the VA, the IRS or immigration, use your member of Congress. They cannot change a judge's ruling or make a city council do anything.
+[Find your legislators](https://wrm.capitol.texas.gov/home)
+@ GV 552.008 = legislative access to information; USC 5 552a = privacy release for federal agencies
+
+## When do I need a lawyer?
+> Get one if you were hurt, if you were served with court papers or if you plan to sue a government. Get one if you could lose your home, your child, your job or your freedom.
+You should also call one if a deadline on this page is close. For other problems, start with the free help on the [courts page](courts.html#where-do-i-find-a-lawyer-i-can-afford).
+@ CP 101.101; TRCP 502.5 Answer deadlines
+
+## How do I keep pushing without crossing a line?
+> You can keep asking as long as you do not threaten anyone. Do not go to an official's house.
+Write to them at work about their job. Leave their family alone. Say what you plan to do next, such as file a complaint or speak at the meeting.
+@ PE 42.07 = harassment; PE 36.06 = retaliation; PE 22.07 = threats
+
+=====
+slug: investigate
+group: accountability
+nav: Investigate it yourself
+title: Anyone can investigate local government with public records.
+dek: This is how we check a tip, and you can do it too. Learn how to build a timeline, test what you think you know and protect people who talk to you.
+tools: evidence-log, records-request, worksheets
+seealso: public-records, follow-the-money, ethics-misconduct, free-speech
+---
+## How do I start an investigation?
+> Start with one sentence that you can check. "The city paid for street work that was not done" is a good one. "The city is corrupt" is too broad to check.
+1. Write the claim.
+2. List the records that would exist if it were true, and the ones that would exist if it were not.
+3. Request both sets.
+4. Build the timeline from the records only.
+5. Look for the innocent explanation, and try hard to prove it.
+6. Ask the people involved.
+Do not skip step 5. It keeps you fair.
+@ GV 552.221; GV 552.022
+
+## What counts as evidence?
+> Records made at the time are the best evidence. It is also better to have two sources than one.
+| Strength | Example |
+| Strong | Signed contract, bank record, video, time-stamped log, sworn testimony |
+| Good | Email or text from the person involved, minutes, inspection report |
+| Fair | First-hand account from someone with nothing to gain |
+| Weak | Second-hand account, social media post, unsigned note |
+| Nothing | "Everybody knows" |
+Write down for every fact where it came from and when you got it. Use the [evidence log](tools.html#evidence-log), which stays on your own computer.
+@ GV 552.022
+
+## How do I build a timeline?
+> Put each event on its own row, in date order, and name the record that shows it. Then look for gaps.
+Compare what the public was told with what the records show. Look at when the work was ordered, when the council approved it and when the bill was paid. If the payment came before the approval, ask why.
+@ GV 551.021 = minutes; GV 552.022(a)(3)
+
+## How do I check an official's business interests?
+> Use public databases, and stick to interests that touch public business.
+- [Comptroller taxable entity search](https://comptroller.texas.gov/taxes/franchise/account-status/search) for who runs a company
+- County clerk for assumed names, deeds and liens
+- [Texas Ethics Commission](https://www.ethics.texas.gov/) for donors, lobbyists and Form 1295
+- [SAM.gov](https://sam.gov/) and [USAspending](https://www.usaspending.gov/) for federal contracts and grants
+- Appraisal district for property
+Leave out their children, their health and where they go to church. Write only about facts that affect public business.
+@ LG 171.002; GV 2252.908; LG 191.006; BC 71.054
+
+## How do I know if a rule was broken?
+> Put the rule in one column and what happened in the other. Quote both exactly.
+Read the whole section, with its definitions and exceptions. Check the date the rule took effect against the date of the act. Then look at how the agency usually does it. If it breaks the same rule for everyone, the problem is poor management. It does not show that someone got special treatment.
+@ URL Texas statutes, with prior versions | https://statutes.capitol.texas.gov/
+
+## What if I'm wrong?
+> Say so. It is fine to report that the records do not back up a claim.
+Two things that happened close together are not proof that one caused the other. A brother-in-law with a contract may also have had the low bid. Before you publish, let someone who disagrees with you read it.
+@ CP 73.005 = truth
+
+## How do I ask an official for a response?
+> In writing, with specific questions, the documents attached, and a fair amount of time. Three to five business days is normal.
+Print the answer fully enough to be fair. If there is none, say when you asked and how. Do not treat silence as proof.
+~ I am preparing a report on [subject]. The records show [fact, with document]. Is that accurate? If not, please tell me what is wrong and send any records that show it. I plan to publish after [date and time].
+@ CP 73.005; CP 73.055
+
+## What about defamation?
+> You can be sued for publishing a false statement of fact that hurts someone's reputation. Opinion based on true, stated facts is generally safe.
+A public official has to show you knew it was false or seriously doubted it. A private person has an easier case. Leave out private people who are only near the story. The person suing must first ask for a correction, and you should take that request seriously.
+@ US 376/254 New York Times v. Sullivan (1964); US 418/323 Gertz v. Robert Welch, Inc. (1974); CP 73.001; CP 73.055 = request for correction; CP 73.002 = privileged reports; CP 16.002 = one year to sue
+
+## How do I protect someone who talks to me?
+> Do not write down a name unless you need it. Do not promise to keep a secret if a court could make you share it.
+Texas has a shield law, but it covers people who gather news for a substantial part of their living or for a news outlet, and it has exceptions. You may not qualify. Email is not private. Documents carry names, dates and printer marks inside them. Tell your source that before they send anything.
+@ CP 22.021 = who counts as a journalist; CP 22.023 = privilege; CP 22.024 = when a court can override it
+
+## What should I black out before publishing?
+> Take out ID and bank numbers, home addresses, birth dates, health details, and the names of children and victims.
+If you draw a black box on a PDF, the words may still be under it. Print the page and scan it. Then try to copy the text to see if any of it comes through. The [redaction checklist](worksheets.html#redaction-checklist) has the list.
+@ GV 552.147 = Social Security numbers; GV 552.136 = account numbers; GV 552.352 = confidential information; BC 521.051
+
+## Can I secretly record?
+> In Texas you may record a conversation you are part of. You may not record other people's conversations when you are not.
+Other states can be different, so be careful on calls across state lines. Think about whether you would be comfortable explaining the recording in print, because you will have to.
+@ PE 16.02(c)(4) = one party's consent; USC 18 2511 = federal rule; CP 123.002 = civil suit for illegal interception
+
+=====
+slug: organize
+group: accountability
+nav: Organize your neighbors
+title: A group of neighbors can force a public vote on some issues.
+dek: Texas law gives real power to certain petitions. Learn which ones count, how many names you need and how to work with the press.
+tools: worksheets, comment-timer, letters
+seealso: free-speech, open-meetings, run-for-office, voting
+---
+## Which petitions have legal force?
+> Only a few do. These are the ones set out in Texas law. Other petitions can still show support, but they do not force a vote.
+| What you want | Signatures | Deadline |
+| Force an election on certificates of obligation | 5% of qualified voters | Before the date set to authorize them |
+| Force an election on a Type B economic development project | More than 10% of registered voters | Within 60 days of the first published notice |
+| Require a three-fourths council vote on a zoning change | Owners of 20% of the land affected or within 200 feet. 60% of the neighbors if it only adds housing. | Before the council votes |
+| Adopt a tax freeze for older and disabled homeowners | 5% of registered voters | Any time |
+| Leave a city's ETJ | More than half of registered voters there, or owners of a majority of the value | Any time |
+| Recall an official, or pass an ordinance yourself | Only in cities whose charter allows it | Not available in a general-law city |
+For any of them, each signer usually has to print a name, address, date of birth or voter number, and the date, next to the signature. Collect 25 percent more than you need. Some will be thrown out.
+@ LG 271.049; LG 505.160; LG 211.0061 = zoning protest; CN 8 1-b(h) = tax ceiling petition; LG 42.102; EL 277.002 = valid petition signatures
+
+## How do I change an ordinance?
+> Write a draft of the change and bring it with you.
+1. Get the current ordinance and find what other small cities did. Municode and other code libraries are free to search.
+2. Write the change in a few lines. Say what it costs.
+3. Find one member to sponsor it.
+4. Bring five people who are affected to the meeting. Have each one talk about a different point.
+5. Ask for a vote by a certain date. If it is sent to a committee, ask when it comes back.
+6. Thank the members who voted yes.
+@ LG 51.001 = power to change ordinances; LG 52.011 = publication; GV 551.007
+
+## When can I affect the budget?
+> June and July, before it is drafted. By the public hearing in August or September most of it is settled.
+Ask department heads what they are requesting. Give the council one line item and a number, such as "move $40,000 from X to street repair." The proposed budget has to be on file, and online if there is a website, before the hearing.
+@ LG 102.005 = proposed budget on file; LG 102.006 = hearing; LG 102.007 = council may change it; LG 111.006 = county
+
+## How do I start a group?
+> Start with a few people, a name and a regular meeting time. You do not have to become a corporation to speak up.
+If you collect money, open an account with two signers and publish what you spend. A 501(c)(3) may not support or oppose candidates. If you raise or spend over the legal limit to affect an election, you are a political committee and have to register.
+@ BO 252.001 = unincorporated nonprofits; USC 26 501(c)(3) = no campaigning; EL 253.031(b) = political committees; EL 251.001 = definitions
+
+## How do I organize a legal protest?
+> Pick the public sidewalk, tell people the plan, name a police contact and film it. See the [speech page](free-speech.html#do-i-need-a-permit-to-protest) for permits.
+Bring water, trash bags and someone calm. If officers give an order, ask that they repeat it for the recording, then comply and complain afterward.
+@ USA 1; CN 1 27; PE 42.03; PE 42.02 = riot
+
+## How do I hold a candidate forum?
+> Invite every candidate. Give each one the same time and the same questions, and pick someone fair to run it.
+Send the same questions in writing and post the answers side by side. Council members can all come, even if there are enough of them for a vote. They just cannot take any action there.
+@ GV 551.001(4) = candidate forum exception; USC 26 501(c)(3); CFR 11 110.13 = federal debate rules
+
+## How do I track what officials do?
+> Keep a vote sheet. Date, item, motion, how each one voted, and the link to the minutes. After a year you will be able to see patterns.
+Add attendance, abstentions and who made the motion. Publish it without comment. There is a [template](worksheets.html#vote-tracker) on the worksheets page.
+@ GV 552.022(a)(4) = final record of votes is public; GV 551.021
+
+## How do I get a reporter interested?
+> Send a document with a short note. For example, send the city's bill for a repair and a photo that shows it was not done.
+Put the news in the first line. Offer two people who will talk on the record. Tell them what you do not know. For a letter to the editor, stay under 250 words and make one point.
+$ The county's weekly newspaper runs at [southtexasnews.com](https://www.southtexasnews.com/karnes_countywide/).
+@ CN 1 8
+
+## How do I protect my own privacy?
+> Assume everything you send to government is public, including your email address in some cases, and use a separate address for this work.
+Take your home address off comment cards if the form lets you, and ask why if it does not. Do not post your neighbors' details to win an argument.
+@ GV 552.137 = certain email addresses are confidential; GV 552.002; PE 42.074 = posting an address to cause harm

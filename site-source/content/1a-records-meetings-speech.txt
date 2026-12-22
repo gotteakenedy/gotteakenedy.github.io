@@ -1,0 +1,437 @@
+slug: public-records
+group: rights
+nav: Public records
+title: You can ask to see any public record, and they have to respond.
+dek: The Texas Public Information Act lets you see what your government writes down and what it spends. This guide explains how to ask, how to count the days and what to do if nobody answers you.
+tools: records-request, deadline-calculator, letters
+seealso: open-meetings, follow-the-money, investigate
+---
+## Do they get ten days to hand over the records?
+> No. They have to give you the records promptly. The law says that means as soon as possible, within a reasonable time and without delay.
+Many people think the law gives an agency ten days. The ten days come from another part of the same section. If they need more than ten business days, they have to tell you so in writing. That letter must give the date and hour when the records will be ready.
+
+A one-page contract on a shared drive should not take ten business days. A year of email from four departments might take longer. The law allows that if you get the written notice.
+~ Section 552.221(a) requires you to produce public records promptly, which means as soon as possible and without delay. Please tell me the status of my request today. If you cannot produce the records within ten business days, please send me the written notice and date that Section 552.221(d) requires.
+@ GV 552.221(a) = "promptly" defined; GV 552.221(d) = written notice if ten business days is not enough
+
+## What has to happen by the tenth business day?
+> They have to do one of the five things below. If they have done none of them, write to them that day.
+| What they did | What the law requires with it |
+| Gave you the records | Nothing more |
+| Need more time | A written notice that the records are not ready, with a date and hour when they will be |
+| Have no such records | Written notice saying so, by the tenth business day after they got the request |
+| Want to withhold something | A request to the Attorney General for a decision, and written notice to you with a copy of that request |
+| Are using an old ruling | Written notice that names the ruling |
+The "no records" notice is new. Before September 1, 2025, an agency could stay silent when it had nothing. Now it has to tell you.
+@ GV 552.221(d) = more time; GV 552.221(f) = no responsive records; GV 552.221(g) = previous determination; GV 552.301(b),(d) = Attorney General request and notice to you
+
+## How do I count ten business days?
+> Start with the first business day after they got your request. Skip weekends and holidays.
+Texas has more holidays than the federal list. The extra days include January 19, March 2, April 21, June 19, August 27, the Friday after Thanksgiving, December 24 and December 26. Good Friday, Rosh Hashanah and Yom Kippur count as holidays only if the records officer takes them off.
+
+An agency can also name up to ten more days each year when its offices are closed or short on staff. The top manager has to make that choice. If someone tells you a day did not count, ask to see it in writing.
+
+Our [deadline calculator](tools.html#deadline-calculator) does this arithmetic for you, holidays included.
+@ GV 552.0031 = "business day" defined; GV 662.003 = list of holidays
+
+## What counts as a public record?
+> Almost anything a government worker writes, gets or keeps as part of the job. It can be on paper, on a computer or on a phone.
+Email, texts, video, photos, calendars, drafts and handwritten notes can all count. Records held by a contractor can count too, if the city owns them, has a right to them or paid for them.
+
+Some records are almost always public. They include finished reports and audits, contracts, bills the city paid, and how each official voted. The name, pay, title and work dates of every public employee are public too.
+@ GV 552.002 = definition; GV 552.022 = categories that are public unless other law makes them confidential
+
+## How do I send a request they have to answer?
+> Put it in writing and deliver it by mail, email or hand to the address the agency has designated for records requests.
+1. Find the designated address. An agency can pick one mailing address and one email address. If it has posted them, a request sent anywhere else can be ignored.
+2. Address it to the "Officer for Public Information." You do not need the person's name.
+3. Say you are making the request under Chapter 552 of the Government Code.
+4. Describe the records. Give a subject, a date range and the people or departments involved.
+5. Say how you want them, and ask for electronic copies if you want to keep the cost down.
+6. Give a mailing or email address so they can reach you with questions or an estimate.
+7. Save the sent message or get your hand-delivered copy stamped with the date.
+$ The City of Kenedy handles records requests through the City Secretary's Office, 303 West Main Street, citysecretary@kenedytx.gov, (830) 583-2230. Karnes County publishes a request form and takes requests at public.records@co.karnes.tx.us. Call to confirm the address before you send your request. The Attorney General also keeps a [statewide database of designated addresses](https://www.texasattorneygeneral.gov/open-government/pic-contact-info-database).
+@ GV 552.234 = how to deliver a request; GV 552.234(f) = Attorney General address database; GV 552.205 = sign every agency must post
+
+## How do I word it so I get what I need?
+> Name the documents you want. The law covers records that already exist. Staff do not have to explain things or write something new for you.
+| Weak request | Strong request |
+| Why was the drainage on 4th Street never fixed? | All work orders, service requests, inspection notes and photographs for drainage on 4th Street, January 1 to June 30, 2026 |
+| Everything about the mayor | All emails and text messages between the mayor and the city manager containing the word "bid," March 1 to April 15, 2026 |
+| How much are we spending on lawyers? | All invoices and payment records for legal services, October 1, 2025 to the date of this request |
+| Is the water safe? | The last three Consumer Confidence Reports, and all boil water notices and TCEQ violation letters since January 1, 2024 |
+Narrow requests move faster and cost less. If you are not sure what exists, ask for the index, the log or the retention schedule first, then ask for the specific items it lists.
+@ GV 552.002; GV 552.228 = suitable copies within a reasonable time; GV 552.231 = when a request needs programming
+
+## Which records should I ask for by name?
+> A clerk will search for the words you use. These are the names most offices use.
+| If you want to know | Ask for |
+| Where the money went | Check register, accounts payable detail, general ledger detail, purchasing card statements with receipts |
+| Who got a contract and why | Bid tabulation, bid packets, evaluation score sheets, executed contract, change orders, Form 1295, conflict questionnaires (Form CIQ) |
+| What a job costs the public | Payroll register by employee and pay code, overtime report, employment agreement, separation agreement |
+| What happened to a repair | Work order history, service request log, inspection checklist, asset maintenance history |
+| How a decision was made | Agenda packet, staff report, minutes, meeting recording, emails about the item |
+| Whether officials disclosed interests | Section 171.004 affidavits, conflicts disclosure statements (Form CIS), personal financial statements where required |
+| Who drove where | Vehicle logs, fuel card statements, GPS or telematics reports, mileage reimbursements |
+| How police handled a call | Computer-aided dispatch report, offense report basic information, body-worn camera video, use-of-force policy |
+@ GV 552.022(a)(3) = accounts, vouchers and contracts; LG 171.004; LG 176.003; LG 176.006
+
+## Can they ask me why I want it?
+> No. The information officer may not ask what you plan to do with the records.
+They may ask you to identify yourself, to clarify a request that is unclear, or to discuss narrowing one that is very large. Motor vehicle records are the main exception, because the law limits who can have them. All requestors get the same treatment whatever their job or their politics.
+@ GV 552.222(a),(b) = no questions about purpose; GV 552.223 = uniform treatment
+
+## Do I have to use their form?
+> No. The Act does not require a form. A plain email to the designated address is a valid request.
+Forms can help, so use one if it saves time. An agency may not refuse a proper written request because it arrived without one. If staff insist, send the email anyway and keep a copy.
+@ GV 552.234(a); GV 552.235 = the Attorney General's optional form
+
+## Can I get text messages from an official's personal phone?
+> Yes, if the messages are about public business. It does not matter who owns the phone.
+The law covers any message on any device, as long as it is about official business. An official who keeps those messages on a private phone has to save them or send them to the agency. When the records officer asks for them, the official has ten days to turn them over. An employee who refuses can be disciplined.
+~ I request all text messages, direct messages and emails about [subject], sent or received by [name and title] on any device or account, public or personal, between [date] and [date]. Please ask each person to search private devices and accounts, as Section 552.233 allows.
+@ GV 552.002(a-2) = any device; GV 552.004(b) = duty to preserve or forward; GV 552.233 = ten days to surrender; SW3 459/761 Adkisson v. Paxton, 459 S.W.3d 761 (Tex. App. Austin 2015)
+
+## They asked me to clarify. What happens if I let it sit?
+> You could lose your place. If you do not answer their letter by the 61st day, the law treats your request as withdrawn.
+Answer the same day if you can, in writing. If they asked in good faith about a request that was unclear or too broad, their ten-day limit for going to the Attorney General starts when you clear it up. That is a Texas Supreme Court rule.
+
+Their letter has to warn you about the 61-day limit. If it did not, say so when you reply.
+@ GV 552.222(d),(e) = 61-day rule and required warning; SW3 304/380 City of Dallas v. Abbott, 304 S.W.3d 380 (Tex. 2010)
+
+## What are they allowed to withhold?
+> They can hold back only what fits an exception in the law. In most cases they have to ask the Attorney General first. If they say a record is confidential, ask which exception they mean.
+| Exception | What it protects | What to push on |
+| Confidential by law, 552.101 | Information some other statute or court ruling makes secret | Ask which statute |
+| Personnel privacy, 552.102 | A "clearly unwarranted" invasion of privacy, including dates of birth | Job performance and salary are usually public |
+| Litigation, 552.103 | Records tied to a pending or reasonably anticipated case | It ends when the case ends, and it does not cover papers the other side already has |
+| Competitive bidding, 552.104 | Information that would help a competitor | Once a contract is signed, price and terms are generally public |
+| Attorney-client, 552.107 | Legal advice | It does not cover every email a lawyer was copied on |
+| Law enforcement, 552.108 | Records that would interfere with an investigation or prosecution | Basic information about an arrest or crime is always public |
+| Trade secrets, 552.110 | A company's proprietary data | The company has to prove it with specific facts |
+| Internal deliberation, 552.111 | Advice and opinion on policy | Facts inside the memo are still public |
+| Home addresses and family, 552.117 | Personal details of employees who chose confidentiality | They can redact the line and release the page |
+If part of a record is protected, you are still entitled to the rest of it.
+@ GV 552.101; GV 552.102; GV 552.103; GV 552.104; GV 552.107; GV 552.108(c) = basic information must be released; GV 552.110; GV 552.111; GV 552.117; GV 552.0222 = contracting information
+
+## They sent my request to the Attorney General. Did I lose?
+> No. They now have strict deadlines to meet. If they miss one, the records usually become public.
+1. By the 10th business day, they must ask for a decision, name the exceptions they claim, and send you notice with a copy of what they filed.
+2. By the 15th business day, they must send the Attorney General their arguments and the records or samples, and send you a copy of the arguments.
+3. You may file written comments of your own at any time while it is pending. Send a copy to the agency.
+4. The Attorney General has 45 business days to rule, plus one extension of 10.
+5. After the ruling, the agency has to release the records, withhold what the ruling allows and tell you so, send a cost estimate, or sue the Attorney General.
+If they miss the ten-day deadline, the law presumes the records are public. They have to release them unless there is a compelling reason to hold them back.
+
+Your comments can help. Point out that a claimed lawsuit does not exist, that the contract was already signed, or that they missed a date. The Attorney General sees only what you and the agency send in.
+@ GV 552.301(b),(d) = ten business days; GV 552.301(e),(e-1) = fifteen business days; GV 552.302 = presumed public if late; GV 552.304 = your right to comment; GV 552.306 = 45 business days to rule; GV 552.310 = status database
+
+## What can they charge me?
+> For 50 pages or fewer of paper records, ten cents a page. They cannot add a charge for labor or overhead.
+The Attorney General sets the rates.
+| Item | Maximum |
+| Standard paper copy | $0.10 a page |
+| Staff time, more than 50 pages | $15 an hour |
+| Programming, if needed | $28.50 an hour |
+| Overhead, only when labor is charged | 20% of the labor charge |
+| Looking at paper records without copies | Usually free |
+| Looking at electronic records | Free unless programming is required |
+The 50-page rule has two exceptions: records in two or more unconnected buildings, and records in remote storage. You do not pay for the time a lawyer spends deciding what to hold back.
+@ GV 552.261 = 50-page rule; GV 552.262 = Attorney General sets rates; TAC 1 70.3 = rate schedule; GV 552.271 = inspecting paper records; GV 552.272 = inspecting electronic records
+
+## How do I knock the bill down?
+> Ask to look at the records in person, or ask for them by email. Use a shorter date range. Ask them to waive the fee in your first letter.
+An agency has to lower or drop the charge if it decides that the records mostly help the public. Tell them how. You could say, "I will post these records for free so other residents can read them."
+
+If they charge for staff time, you can ask for a signed statement that shows how long the work took. That statement is free. If the cost will go 20 percent or more over the estimate, they have to send you a new one before they finish.
+~ Under Section 552.267, I ask that charges be waived because release of these records primarily benefits the general public. If you will not waive them, please provide the itemized statement required by Section 552.2615 and tell me about any less costly way to view the records.
+@ GV 552.267 = waiver or reduction; GV 552.261(b) = signed labor statement; GV 552.2615(a),(c) = itemized estimate and updates
+
+## They sent an estimate. How long do I have?
+> Ten business days to answer in writing. If you say nothing, your request is treated as withdrawn.
+Any bill over $40 needs a written, itemized estimate first. You can answer in one of three ways: accept it, change the request, or tell them you have sent an overcharge complaint to the Attorney General. All three keep the request alive.
+
+If the estimate tops $100, they may ask for a deposit (the line is $50 for a body with fewer than 16 full-time employees).
+@ GV 552.2615(b) = ten business days to respond; GV 552.263 = deposits; GV 552.269 = overcharge complaint
+
+## Can they cut me off for asking too often?
+> They can cap free staff time, but the cap cannot be lower than 36 hours a year or 15 hours a month per person.
+The governing body has to have adopted the limit. Each time staff answer you, they must tell you how much time that request took and your running total. Past the limit, they can require you to pay for staff time. They still cannot refuse you. A repeat request for records they already gave you gets a shorter reply under a separate section.
+@ GV 552.275 = time limits; GV 552.232 = repeated requests
+
+## Can I see salaries and personnel files?
+> Yes. Every public worker's name, title, pay and work dates are public. Most of the rest of the file is public too, with some privacy limits.
+You can often get resignation letters, write-ups, reviews and the reasons someone was fired. The public has a right to know how its workers do their jobs. They will black out health details, Social Security numbers, birth dates and home addresses. A finished internal investigation is public unless some other law says it is secret.
+@ GV 552.022(a)(1),(2) = completed investigations and employee pay; GV 552.102 = personnel privacy; GV 552.024 = employees may choose to close home information; GV 552.147 = Social Security numbers
+
+## How do I get body camera video or a police report?
+> For video, your request must include three things: the date and approximate time, the specific location, and the name of at least one person in it.
+If you leave one out, they can turn you down, but you can ask again. Agencies have to keep body camera video for at least 90 days. Send your request soon, and ask them to save the video. If they want to hold it back, they have 20 business days to ask the Attorney General.
+
+Some facts in a police report are public even while the case is open. You can usually get what was reported, where and when it happened, and who came.
+@ CR 2B.0112 = what a video request must contain; CR 2B.0106 = 90-day minimum retention; CR 2B.0113 = 20 business days; GV 552.108(c) = basic information
+
+## Nobody answered. What do I do now?
+> Write to them the next day. Then use the state complaint process that began in 2025.
+1. The day after the tenth business day, send a short letter. Attach the request and proof of delivery, and quote Section 552.221.
+2. Complain in writing to the Attorney General about the failure to respond, by letter or through the [open records complaint portal](https://oag.my.site.com/OpenRecords). Include your first request and anything you got back. If the Attorney General agrees with you, the records officer has to take a class on the law. The agency cannot charge you for the records. If it still wants to hold something back, it has five business days to ask for a ruling.
+3. File a signed complaint with the county or district attorney. It must name the agency, give the time and place of the violation and describe it. That office has until the 31st day to decide whether to act and tell you in writing. If it declines, you can take the complaint to the Attorney General.
+4. Sue for a writ of mandamus in district court. If you mostly win, the court has to make them pay your costs and fair lawyer fees. There is an exception if the agency was following a ruling.
+It can also be a crime for a records officer to refuse access. Few people are charged, but you can point to the law in your letter.
+$ For Karnes County bodies, the complaint in step 3 goes to the Karnes County Attorney, 101 North Panna Maria Avenue, Suite 302, Karnes City, (830) 780-3736, or to the 81st Judicial District Attorney, 1105 A Street, Floresville, (830) 393-2200. If that office advises the agency you are complaining about, ask it to say in writing whether it has a conflict. The law then lets you go to the Attorney General.
+@ GV 552.328 = failure-to-respond complaint; GV 552.3215 = county or district attorney complaint; GV 552.321 = mandamus suit; GV 552.323 = attorney fees; GV 552.353 = criminal penalty
+
+## I think records are being deleted. What stops them?
+> It is a crime to destroy public records on purpose. They also cannot throw out a record while someone has an open request for it or while it is part of a lawsuit they know about.
+The state sets how long each kind of record has to be kept. Ask for that schedule. Ask for the list of records they have destroyed too.
+
+Send a preservation letter before you send a big request. Name the people, the dates, the subject and the systems, including phones and messaging apps.
+@ GV 552.351 = destruction or alteration; LG 202.002 = hold for litigation and records requests; LG 202.008 = penalty; LG 202.001 = when records may be destroyed; GV 441.158 = retention schedules
+
+## Has the Attorney General already ruled on this kind of record?
+> It is likely. The rulings are free to read, and you can search by the name of the city or county.
+Look up your local government before you ask. You will see what it has tried to hold back and how those cases turned out. The database also shows the status of any pending request, including yours.
+[Attorney General decisions and rulings](https://www.texasattorneygeneral.gov/open-government/governmental-bodies/previous-attorney-general-decisions-and-rulings)
+@ GV 552.310 = searchable database; GV 552.011 = Attorney General keeps the law uniform
+
+=====
+slug: open-meetings
+group: rights
+nav: Open meetings
+title: Your local government has to make its decisions in public.
+dek: The Texas Open Meetings Act says when your council, county or school board can meet and what it must tell you first. It also lists the few subjects they can discuss in private.
+tools: deadline-calculator, comment-timer, letters
+seealso: public-records, free-speech, escalate
+---
+## How much notice do they have to give?
+> At least three business days before the meeting date. This replaced the old 72-hour rule.
+The Legislature changed this in 2025. Under the old rule, a notice posted Friday night could cover a meeting on Monday night. Now weekends and holidays do not count. For a regular Tuesday meeting, the notice has to be up by the Wednesday before, sooner if a holiday falls in between.
+
+The notice has to be somewhere the public can reach at all times. A city posts it at city hall. A county posts it at the courthouse or on an approved electronic display. Cities, counties, school districts and economic development corporations with a website must put the notice and the agenda there too.
+@ GV 551.043(a) = three business days; GV 551.050 = city posting place; GV 551.049 = county posting place; GV 551.056 = website posting
+
+## What does the agenda have to tell me?
+> It has to give the date, hour, place and subject. A resident should be able to read it and know what the board may decide.
+Courts expect more detail when the public would care more. In one case, the word "personnel" was not enough when a school board was hiring a superintendent. An agenda that says "discuss city manager" may not be enough either if the council plans to vote on firing one.
+
+If an item is not clear, send an email and ask what it means before the meeting. Keep the reply.
+@ GV 551.041 = date, hour, place and subject; SW2 706/956 Cox Enterprises v. Board of Trustees of Austin ISD, 706 S.W.2d 956 (Tex. 1986)
+
+## Do I have a right to speak?
+> Yes. You can speak about any item on the agenda before the board votes on it. This is true at city councils, commissioners courts, school boards and most local boards.
+They can set reasonable rules, including a time limit. They cannot make you wait until after the vote. If you testify through a translator and there is no simultaneous translation equipment, you get at least twice the time.
+
+Many boards also let people speak on other subjects. They do not have to do that, and they can set rules for it.
+@ GV 551.007(b),(c) = right to address the body; GV 551.007(d) = double time with a translator
+
+## Can they stop me because I criticize them?
+> No. The law bars a governmental body from prohibiting public criticism of its acts, policies, programs or services.
+They may enforce a neutral time limit, keep you on the agenda item and remove someone who is disrupting the meeting. They have to treat critics and supporters the same way. If a rule bans "negative comments about staff," ask for a copy. A rule like that may break the First Amendment too.
+
+There are two limits. The law does not protect threats, and it is a crime to block a meeting on purpose.
+@ GV 551.007(e) = criticism may not be prohibited; USA 1; F3 597/747 Fairchild v. Liberty ISD, 597 F.3d 747 (5th Cir. 2010); PE 42.05 = disrupting a meeting
+
+## Why do they just stare at me when I ask a question?
+> Because the subject was probably not on the agenda. On an unposted subject they may state facts, recite existing policy or offer to put it on a future agenda, and nothing else.
+This rule keeps them from making a decision the public did not hear about first. End with a question they are allowed to answer: "Will a member place this on the next agenda?"
+@ GV 551.042 = inquiry on an unposted subject
+
+## How do I get something on the agenda?
+> Ask a member of the body in writing. State law does not let residents add an item on their own, so you need a member to do it for you.
+1. Write one page. State the problem, what you want the body to do and the exact wording you want on the agenda.
+2. Send it to every member, the mayor or judge, and the secretary or clerk.
+3. Ask for the local rule on agenda requests. Many bodies let any one or two members place an item.
+4. If nobody will sponsor it, say so at the next meeting and name the date you asked.
+$ In a Type A general-law city, the mayor must call a special meeting when three aldermen apply for one. Three council members can force the discussion.
+~ I ask that the following item be placed on the next regular agenda: "Discussion and possible action on [subject]." Please tell me by [date] whether you will sponsor it.
+@ LG 22.038(b) = special meetings; GV 551.042(b) = proposal to place an item on a future agenda
+
+## Can I record the meeting?
+> Yes. Anyone in attendance may record all or part of an open meeting by audio or video.
+The body can make reasonable rules about where equipment goes and how recording is done so that order is kept. Those rules may not prevent or unreasonably impair the right. You do not need permission and you do not need to announce it.
+@ GV 551.023 = right to record
+
+## When does a dinner turn into a meeting?
+> When enough members for a vote are there and they talk about public business.
+That number is called a quorum. It is more than half of the members unless some other law sets a different number. It also counts as a meeting if the board calls people together to give or get facts about public business.
+
+Members can go to the same funeral, parade or candidate forum. They cannot take a vote there, and any talk of public business has to be minor. A workshop or a retreat is a meeting, and it must be posted.
+@ GV 551.001(4) = "meeting" defined; GV 551.001(6) = "quorum" defined; LG 22.039 = quorum in a Type A city; LG 81.006 = quorum in commissioners court
+
+## What is a walking quorum?
+> A chain of private conversations that adds up to a quorum. A member who knowingly joins one can be fined, jailed for up to six months, or both.
+Suppose one council member texts a second about a contract, and the second calls a third. A majority has now talked it over in secret, even though they were never in the same room. It is a crime only if the member knew that enough people would be involved and that it would amount to a discussion of public business.
+
+Group texts, reply-all emails and a staffer who carries votes from office to office are ways it can happen. Request the messages. The Act does allow members to talk in writing on a public online message board that anyone can read and search.
+@ GV 551.143 = prohibited series of communications; GV 551.001(2) = "deliberation"; GV 551.006 = public message board exception
+
+## What may they discuss behind closed doors?
+> They can discuss only the subjects listed in the law. Here are the most common ones.
+| Section | Subject | Where the limit is |
+| 551.071 | Advice from their attorney | Pending or contemplated litigation, a settlement offer, or advice the lawyer is ethically bound to keep private. Having a lawyer in the room does not make other topics private. |
+| 551.072 | Real property | Only if open discussion would hurt their negotiating position with a third person |
+| 551.074 | Personnel | A specific officer or employee. It does not cover pay plans, staffing levels or a whole department. |
+| 551.076 | Security devices and audits | Deployment of security personnel or devices, or a security audit |
+| 551.087 | Economic development negotiations | Information from a business prospect, and the incentive offered to it |
+@ GV 551.071; GV 551.072; GV 551.074; GV 551.076; GV 551.087
+
+## What do they have to say before they close the door?
+> The body must open the meeting in public with a quorum present, announce that it is going into closed session and name the section of the law it is using.
+Write the section number down. If they cite 551.074 for personnel and come back with a new vacation policy, you have something to ask about.
+
+Every vote, final decision or final action has to happen after the door opens again. They should not take a poll or a vote inside. They also have to keep a certified agenda or a recording of the closed session for at least two years. You cannot get it with a records request, but a judge can listen to it.
+@ GV 551.101 = announce and cite the section; GV 551.102 = votes only in open meeting; GV 551.103 = certified agenda or recording; GV 551.104 = kept two years, judge may review; GV 551.146 = penalty for releasing it unlawfully
+
+## Can an employee demand that a personnel hearing be public?
+> Yes. The personnel exception does not apply if the officer or employee being discussed asks for a public hearing.
+Put the request in writing before the meeting and repeat it when the item is called.
+@ GV 551.074(b) = employee may require an open hearing
+
+## What is a real emergency?
+> A threat to public health or safety, or a surprise the board could not have seen coming, that needs action right away. Then one hour of notice is enough.
+A fire, a flood, a power failure or an epidemic counts. A grant deadline that somebody forgot does not. The notice has to say what the emergency is. The board can act only on that problem or on items it already posted. The Attorney General can sue to stop or undo a violation of that limit.
+@ GV 551.045 = emergency meetings; GV 551.142(c) = Attorney General suit; GV 551.047 = notice to news media
+
+## What extra notice do I get before a budget or tax vote?
+> The notice has to come with the proposed budget and a taxpayer impact statement. That statement shows what the budget would do to the tax bill on a typical home.
+It compares this year's bill with next year's. It also shows the bill if the city or county took in the same amount of tax money as last year. If the statement is missing, ask why before they vote.
+
+A city has to hold a budget hearing. To raise the rate above the no-new-revenue rate, at least 60 percent of the members have to vote for it in a recorded vote. See [property taxes](property-taxes.html) for the rate rules.
+$ Karnes County posted its 2026 taxpayer impact statement, an amended version of it, and the fiscal year 2027 proposed budget on the county home page.
+@ GV 551.043(c) = budget and taxpayer impact statement; LG 102.006 = city budget hearing; LG 111.007 = county budget hearing; TX 26.05(b) = 60 percent record vote
+
+## Where are the minutes?
+> They must keep minutes or a recording of every open meeting, and both are public records you can inspect or copy.
+Minutes have to state the subject of each deliberation and show each vote, order or decision. They do not have to quote you. If you want your words in the record, hand the clerk a written copy and ask that it be kept with the meeting file. Draft minutes are records too, so you do not have to wait for approval.
+@ GV 551.021 = minutes or recording required; GV 551.022 = public records
+
+## Can a member vote on something that pays them or their family?
+> Not if the member has a substantial interest and the vote would have a special economic effect on it. The member must file an affidavit and stay out of the matter.
+In a Type A general-law city the mayor presides and votes only to break a tie, except in elections. If you see a mayor voting routinely, ask which law or ordinance allows it. More on conflicts is on the [ethics page](ethics-misconduct.html).
+@ LG 171.004 = affidavit and abstention; LG 22.037 = mayor votes only to break a tie
+
+## They broke the law. What can I do about it?
+> Act fast. The decision stays in place until a court undoes it.
+1. Ask for the posted notice, the agenda packet, the minutes and any recording. Write down what you saw while you remember it.
+2. Write to the board and name the part of the law it broke. Ask it to post the item the right way and vote again.
+3. You can sue to stop or undo what they did. The court can make the losing side pay the other side's lawyer, so ask a lawyer about the risk first.
+4. It is a crime for a member to take part in a closed meeting that they know is illegal. Give a written statement to the county or district attorney. The penalty is a fine of $100 to $500, one to six months in jail, or both.
+The Attorney General puts out a handbook on this law. That office can sue over emergency meetings, but it does not handle most other violations.
+@ GV 551.141 = voidable; GV 551.142 = suit by any interested person; GV 551.144 = illegal closed meeting; GV 551.145 = no certified agenda kept
+
+## How do I use three minutes well?
+> Start with what you want. Give two facts to support it. End by asking again.
+1. Read the packet and cite the item number and page.
+2. Open with your name, where you live and your request: "I'm asking you to vote no on item 7."
+3. Use one number and one example a neighbor would recognize.
+4. Speak to the council or board members.
+5. Hand the clerk a written copy with your evidence attached.
+6. It is fine to stop early.
+Three minutes is about 400 spoken words. Practice with the [comment timer](tools.html#comment-timer).
+@ GV 551.007
+
+## Which guide should I read to go deeper?
+> The Attorney General's Open Meetings Handbook. It is free, and it is the same book local officials use.
+[Open Meetings Handbook (PDF)](https://www.texasattorneygeneral.gov/sites/default/files/files/divisions/open-government/openmeetings_hb.pdf). Check the publication date. Any edition that still says 72 hours predates the 2025 change. Members of governing bodies must take state open meetings training within 90 days of taking office, and you can request the certificate.
+@ GV 551.005 = required training
+
+=====
+slug: free-speech
+group: rights
+nav: Free speech and petition
+title: You have the right to criticize your government and record it.
+dek: The First Amendment protects your right to speak, record, protest and sign petitions. This guide explains those rights and their limits, with court cases from Texas.
+tools: letters, comment-timer
+seealso: open-meetings, police-encounters, investigate, organize
+---
+## What does the First Amendment stop the city from doing?
+> It stops the government from punishing you for what you say, print or post. It also protects your right to gather, protest and sign petitions.
+That rule covers the city, the county, the school district and the people who work for them. It does not cover a private boss, a private Facebook group or a store owner. The Texas Constitution protects speech, protest and petitions as well.
+@ USA 1; USA 14; CN 1 8 = Texas free speech clause; CN 1 27 = Texas assembly and petition clause
+
+## Can I be punished for complaining about an official?
+> The government cannot punish you for speech the law protects. If you get a ticket or an inspection right after you complain, write down the dates.
+You would have to show why they did it, so dates matter. Save your complaint, the reply and a record of what happened next. Then find out how they treated other people who did the same thing.
+
+The Supreme Court had a case like this from Castle Hills, near San Antonio. Sylvia Gonzalez was new to the city council. She helped with a petition to remove the city manager, and she was later arrested over how she handled the petition papers. The Court said she could use proof that no one else had been charged for acts like hers. She did not need to find a case that matched hers exactly.
+@ USD 602/22-1025 Gonzalez v. Trevino, 602 U.S. 653 (2024); USC 42 1983 = civil rights suit; PE 39.03 = official oppression
+
+## Can I record the police?
+> Yes. In Texas, Louisiana and Mississippi the Fifth Circuit has held that filming police is protected, subject to reasonable time, place and manner limits.
+Stand back, do not touch anyone, and move when told to move for a real safety reason. Speech alone is a defense to a charge of interfering with public duties. You cannot get in the way. Officers generally need a warrant to search the phone.
+
+Texas is a one-party consent state, so you may record a conversation you are part of. You may not plant a recorder and leave.
+@ F3 848/678 Turner v. Driver, 848 F.3d 678 (5th Cir. 2017); PE 38.15(d) = speech-only defense; US 573/373 Riley v. California (2014); PE 16.02(c)(4) = one-party consent
+
+## Can I film inside city hall?
+> You may record an open meeting. In lobbies and counters open to the public, filming is often allowed, but the building's owner can set reasonable, neutral rules.
+You have fewer rights in a lobby or an office than on a sidewalk. A written rule that treats everyone the same will likely hold up. One example is a rule that protects private papers at the billing counter. If someone makes up a rule when you walk in with a camera, ask for a copy and the date it was passed.
+
+Do not go past the counter or into staff areas. Staying after being told to leave can become criminal trespass.
+@ GV 551.023 = recording open meetings; US 460/37 Perry Education Association v. Perry Local Educators' Association (1983); PE 30.05 = criminal trespass
+
+## Can an official block me or delete my comments?
+> Sometimes that is unconstitutional. It depends on whether the official was using the page to do government business.
+The Supreme Court set a test for this in 2024. It asks if the official had the power to speak for the government on that subject, and if the posts used that power. A page run by the city is simpler. If comments are open, staff cannot delete yours because they do not like your opinion.
+
+Take screenshots that show the date and the web address. Then ask for the city's social media policy and its list of blocked accounts. Those are public records.
+@ USD 601/22-611 Lindke v. Freed, 601 U.S. 187 (2024); GV 552.002 = records on any platform; USA 1
+
+## I am a public employee. Can I speak up?
+> Often yes, if you speak as a citizen about a public concern. The answer is usually no if speaking is part of your job.
+Courts ask three things. Were you speaking as a citizen, or doing your assigned work? Was the subject a public concern, such as money, safety or illegal conduct, or a private gripe? Did your interest in speaking outweigh the employer's interest in running the office?
+
+An auditor's memo to her boss is probably job speech. The same auditor speaking at a council meeting on her own time about missing money has much better protection. Sworn testimony outside your ordinary duties is protected.
+
+The Texas Whistleblower Act also protects public workers. It bars punishment for an honest report of a broken law to an agency that can enforce it. The deadlines are short: start the grievance process, or sue, within 90 days. Telling a reporter or a website does not count as a report under that Act. See [work rights](work-rights.html).
+! Confidential records are a separate problem. Giving out information the Public Information Act makes confidential is a crime, and so is using nonpublic information from your job for gain or to harm someone.
+@ US 547/410 Garcetti v. Ceballos (2006); US 391/563 Pickering v. Board of Education (1968); USD 573/13-483 Lane v. Franks, 573 U.S. 228 (2014); GV 554.002 = Whistleblower Act; GV 554.005 = 90 days; GV 552.352 = confidential information; PE 39.06 = misuse of official information
+
+## Can I be arrested for asking an official for information?
+> It has happened in Texas. Ask for records in writing, and be careful with private tips from people inside.
+Priscilla Villarreal reports the news in Laredo on Facebook. She was arrested in 2017 after a police officer confirmed facts for her stories. The charge came from a law against asking a public servant for private information in order to gain a benefit. A judge threw out the charges. She sued and lost, and the Supreme Court turned down her case on March 23, 2026.
+
+It is still legal to ask questions. A written request under the Public Information Act is the safest way, because the law says they have to respond. Do not sell or trade private information, and do not use it to hurt someone.
+@ PE 39.06(c) = soliciting nonpublic information; F3 94/374 Villarreal v. City of Laredo, 94 F.4th 374 (5th Cir. 2024); URL Villarreal v. Alaniz, No. 25-29 (dissent from denial, 2026) | https://www.supremecourt.gov/opinions/25pdf/25-29_1qe4.pdf; GV 552.221
+
+## Do I need a permit to protest?
+> Not to stand on a public sidewalk with a sign, as long as people can get by. Marches, street closures and amplified sound may need one.
+Sidewalks, parks and the courthouse lawn are traditional public forums, where government has the least power to restrict speech. A permit rule must be neutral about content, leave you other ways to get the message out, and give officials clear standards. A rule that lets someone refuse because they dislike your cause is void.
+- Keep walkways and doorways open. Blocking a passage is an offense.
+- Stay off private property when told to leave.
+- Ask the city secretary for any parade, park or noise ordinance before a large event.
+- Bring a designated person who talks to police, and another who films.
+@ USA 1; US 505/123 Forsyth County v. Nationalist Movement (1992); PE 42.03 = obstructing a passageway; CN 1 27
+
+## Can I yell at a police officer?
+> Words alone are usually protected, even rude ones. You can still be arrested for a threat or for getting in the way.
+The Supreme Court threw out a Houston law that made it a crime to interrupt an officer with words. You could still end up in jail for a night even if you are right. Stay calm, film it and make your case later.
+@ US 482/451 City of Houston v. Hill (1987); PE 38.15(d); PE 22.07 = terroristic threat; PE 42.01 = disorderly conduct
+
+## What if an official sues me over something I posted?
+> Texas has an anti-SLAPP law. If the suit is based on your speech, petition or association on a public matter, you can move to dismiss it early.
+You generally have 60 days from being served to file the motion. If you win, the court must award your court costs and reasonable attorney fees.
+
+You still have to be careful. A public official who sues you has to prove that you said something false and that you knew it was false or had serious doubts. Truth is a defense, and so is a fair account of a public meeting or official proceeding.
+@ CP 27.003 = motion to dismiss; CP 27.009 = costs and fees; US 376/254 New York Times v. Sullivan (1964); CP 73.005 = truth; CP 73.002 = fair report privilege; CP 73.055 = correction request before suit
+
+## When does speech stop being protected?
+> The law does not protect real threats, lies that hurt someone's name, harassment or telling a crowd to attack right now.
+| Protected | Not protected |
+| "The mayor is incompetent and should resign." | "The mayor took a bribe from Smith Paving," when you made it up |
+| Publishing the city's own invoices | Publishing an official's Social Security number |
+| Emailing council members to complain | Repeated messages meant to harass, torment or abuse someone |
+| Picketing on the sidewalk by city hall | Telling a crowd to go break the windows, now |
+| Voting them out and saying so | Threatening someone for how they voted |
+Talk about what officials do in their jobs. Leave their families and home addresses out of it.
+@ PE 42.07 = harassment; PE 22.07 = threats; PE 36.06 = obstruction or retaliation against a public servant; US 395/444 Brandenburg v. Ohio (1969)
+
+## Does the city have to respond to my petition?
+> You have the right to send one, but the Constitution does not make them answer.
+A few petitions do have legal power. If five percent of voters sign, they can force a vote on a kind of city or county debt. If more than ten percent sign, they can force a vote on some economic development projects. The [organizing page](organize.html) lists these and tells you how to do them.
+@ CN 1 27; LG 271.049 = five percent, certificates of obligation; LG 505.160 = ten percent, Type B projects
+
+## Can the city make me take down a yard sign?
+> A city cannot ban a political sign in your yard, charge you for it or make you get a permit. The sign can be up to 36 square feet and eight feet tall.
+Signs that light up or move do not get that protection. No one may put signs in the right-of-way, and TxDOT will take them down along highways. An HOA has to allow political signs from 90 days before an election until 10 days after it. It can limit how big they are and how many you have.
+@ EL 259.003 = limits on city sign rules; EL 259.002 = HOA limits; USD 576/13-502 Reed v. Town of Gilbert, 576 U.S. 155 (2015)

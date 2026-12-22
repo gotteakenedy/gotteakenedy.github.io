@@ -1,0 +1,8 @@
+# Do not place private reports or evidence in this repository.
+.env
+.env.*
+private/
+tips/
+evidence/
+node_modules/
+.DS_Store

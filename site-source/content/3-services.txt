@@ -1,0 +1,694 @@
+slug: work-orders
+group: services
+nav: Roads, drainage and work orders
+title: Get a work order number every time you report a problem.
+dek: A work order is how a pothole or a clogged ditch gets on the repair list. Learn how to get one, how to track it and what to do if the work stalls.
+tools: jurisdiction-finder, letters, records-request
+seealso: utilities, escalate, follow-the-money, public-records
+---
+## Who owns this road?
+> Read the sign. FM, SH, US and Loop roads belong to the state. CR roads belong to the county. A street with a name inside city limits is usually the city's.
+| Sign or place | Who maintains it | How to report |
+| US 181, SH 72, SH 123, FM roads | TxDOT, Corpus Christi District | [TxDOT form](https://www.txdot.gov/about/contact-us/ask-a-general-question.html) or (800) 558-9368 |
+| County road (CR) | Karnes County Road and Bridge | (830) 583-3776, 1178 FM 1353, Karnes City |
+| City street or alley | City public works | Kenedy City Hall, (830) 583-2230 |
+| Private road or easement | The owners along it | Read the deed or plat |
+A state highway still belongs to the state when it runs through town. The city may take care of signals, sidewalks or mowing under an agreement. Also, a road may look public even though no government ever agreed to maintain it. Ask for the minute order, the plat or the vote that accepted it.
+$ The county says its Road and Bridge Department maintains about 550 miles of roads. Know your commissioner's precinct before you call, because each one keeps an eye on the roads there.
+@ TN 201.103 = state highway system; TN 251.003 = county duty over county roads; TN 251.016 = county authority; TN 311.002 = streets in general-law cities; TN 251.012 = county work inside a city
+
+## What is a work order, and why should I care?
+> It is the form that tells a crew what to fix, where and when. If no one writes one, your problem is not on the list.
+Most public works departments use the same path, whatever software they own.
+1. **Service request.** Your call or email is logged. This should produce a number.
+2. **Inspection.** Someone looks, takes a photo and decides what is wrong.
+3. **Work order.** A supervisor creates the job, sets a priority and assigns a crew or a contractor.
+4. **Scheduling.** The job waits for people, parts, weather, utility locates or money.
+5. **Work.** The crew logs hours, equipment and materials.
+6. **Closeout.** Someone marks it complete, ideally with a photo and a signature.
+Problems get lost in two places. Sometimes no one turns the request into a work order. Sometimes the work order is closed before the job is done. Ask which one happened to yours.
+@ GV 552.002 = work orders are public information
+
+## How do I report something so it gets logged?
+> Give an exact location, a photo, a hazard and a date, in writing. Then ask one question: "What is the service request number?"
+Write "in front of 412 West Main, eastbound lane, about 18 inches across and 5 deep." A crew can find that faster than "by the old store." Say who could get hurt. Put a coin or a shoe in the photo for scale. Mention earlier reports by date.
+~ I am reporting a hazard at [exact location]: [what it is, size, how long it has been there]. It is dangerous because [school route, blind curve, standing water at night]. Photos are attached. Please send me the service request number, tell me which department has it, and tell me when someone will inspect it.
+! Keep a copy of this report. If the city or county later says it did not know about the defect, your dated message proves that it did.
+@ CP 101.022 = premise and road defects; CP 101.060 = time to fix signs after notice
+
+## How do they decide what gets fixed first?
+> They should fix the most dangerous problems first. Ask if the city has a written list of what comes first.
+Dangers to life usually come first, such as a missing stop sign, a cave-in or a sewer overflow. Loss of service is next, such as a water main break. Hazards that can wait a few days come after that. Routine work and looks come last. Ask for the written policy. If there is none, ask the council to write one.
+
+Cities should also have a plan for upkeep. Overlays, ditch cleaning and valve exercising should follow a schedule in a maintenance or capital improvement plan. If your street has never been on one, ask when it was last rated.
+@ LG 51.001 = city may adopt rules; GV 552.022(a)(8) = general procedures and policies are public
+
+## I have a number. How do I track it?
+> Check in after five business days, then every two weeks, always in writing and always with the number in the subject line. Keep one list.
+Ask the same four things each time: current status, who it is assigned to, what it is waiting for, and the next date. If they say "waiting on parts," ask which part, when they ordered it and on which purchase order. If they say "waiting on the contractor," ask which contract it is and if it covers this work.
+A [tracking sheet](worksheets.html#work-order-log) is on the worksheets page.
+@ GV 552.021 = public information is available during business hours
+
+## They closed it, but it isn't fixed.
+> Send a photo with today's date and ask that the same number be reopened. Then ask for the closeout record.
+The closeout should show the date, the crew, the hours, the materials and maybe a picture. If it lists three hours and four bags of cold patch at a hole that has not been touched, ask to talk to a supervisor. If the notes say "referred to TxDOT," ask for the referral.
+~ Work order [number] is marked complete. The condition remains, as the attached photos dated [date] show. Please reopen it and send me the completion record, including labor hours, materials used and closeout photographs.
+@ GV 552.221; PE 37.10 = false entries in a government record
+
+## What records tell me how my city really maintains things?
+> Ask for the whole work order log as a spreadsheet. A year of data can show patterns.
+- Work order and service request log for the past 24 months, in spreadsheet form, with number, date opened, location, category, priority, assigned crew, date closed and closing notes
+- Preventive maintenance schedule, and the last completed inspection for each lift station, storm drain and hydrant
+- Street condition ratings and the current capital improvement plan
+- Contracts, change orders and inspection reports for a named project
+- Overtime and equipment logs for a named week
+Then sort it. How many days from open to close? Which streets show up again and again? How many were closed with no labor recorded? Were the same problems fixed faster in one part of town? Our guide to [investigating with records](investigate.html) explains how to read it fairly.
+@ GV 552.228(b) = electronic format on request; GV 552.022(a)(5) = working papers used to estimate spending
+
+## The road is wrecked by oilfield trucks. Who pays?
+> The company can be made to pay. Trucks over the weight limit need a permit, and the law can hold an owner or operator responsible for the damage they do to a county road.
+Take photos of the trucks, the company names, the USDOT numbers and the time. Send them to your county commissioner and to the DPS office that checks big trucks. Ask the county for any road use deals it has with oil companies. Then ask who makes sure the companies follow them.
+@ TN 621.101 = weight limits; TN 623.011 = overweight permits; TN 251.160 = liability for heavy-vehicle road damage
+
+## How do I get a stop sign, a speed study or a streetlight?
+> Ask the owner of the road for a traffic study in writing. Signs have to meet the state manual, and a speed limit on a public road generally needs an engineering study.
+Signatures from neighbors can help you get the study. Bring crash reports, near misses with dates, and counts of children who cross. For a dark streetlight, look for the tag number on the pole and report it to the electric utility that owns it.
+@ TN 544.002 = signs must follow the state manual; TN 545.356 = city speed limits; TN 545.353 = state speed limits; TN 545.355 = county speed limits
+
+## My car or house was damaged by a bad road, a sewer backup or a city truck.
+> Send written notice of the claim right away. State law gives you six months, and a city charter or ordinance can require it sooner.
+The notice must describe the damage or injury, the time and place, and what happened. Send it to the mayor or city secretary, or the county judge, by certified mail. You cannot sue a government for most things, but there are exceptions. They include harm caused by government vehicles or equipment, and some dangerous conditions on government property. For an ordinary road defect you may have to prove that they actually knew about it, which is why reports matter.
+Payouts are capped. For a city it is $250,000 a person and $500,000 an incident for injuries, and $100,000 for property.
+@ CP 101.101 = six months' notice; CP 101.021 = when government is liable; CP 101.022 = road defects; CP 101.023 = caps; CP 101.0215 = city functions
+
+## My ditch floods every time it rains.
+> First find out who owns the ditch. Ask the city or county for the drainage easement, the plat and any drainage study for your block.
+Government has to maintain what it owns and accepted. It usually has no duty to fix drainage that crosses only private land. A neighbor or developer may not divert the natural flow of surface water in a way that damages your property. Report blocked culverts before the rainy season and photograph the water during it, with the time on the picture.
+@ WA 11.086 = diverting surface water; LG 212.004 = plats show easements; WA 16.315 = floodplain rules
+
+## Who do I go to when public works stops answering?
+> Go up one step at a time, and do it in writing. Start with the supervisor, then try the department director and the city manager. After that, speak at a council meeting. In the county, go to your commissioner and then commissioners court.
+Bring a one-page timeline and three photos. Ask for a repair date. If they cannot give you one, ask why. The [escalation guide](escalate.html) has the letters.
+@ GV 551.007 = right to speak on an agenda item; LG 25.029 = city manager administers the city's business
+
+=====
+slug: utilities
+group: services
+nav: Water, sewer and trash
+title: How to dispute a water bill before the city shuts you off.
+dek: This guide covers high bills, shutoffs, meter tests and boil water notices. The city council makes most of the rules for city water.
+tools: letters
+seealso: work-orders, assistance, open-meetings
+---
+## Why is my bill so high?
+> Do the ten-minute test. Turn everything off, read the meter, wait ten minutes and read it again. If it moved, you have a leak on your side.
+Check toilets first, with food coloring in the tank. If the meter did not move, look at the bill: the dates of service, the previous and current reading, whether the reading was estimated, and any new fee. Compare it with the same month last year.
+Ask for 24 months of your usage. Your account is private, but you have a right to see it.
+@ UT 182.052 = customer information is confidential; GV 552.023 = your right to your own information
+
+## How do I dispute it?
+> In writing, before the due date. Pay the amount you do not dispute, and ask what the ordinance says about disputes and shutoff.
+1. Ask for a reread, with a picture of the meter.
+2. Ask for a meter test, and what it costs if the meter turns out to be fine.
+3. Ask for the leak adjustment policy. Many cities will reduce one bill after you show a plumber's receipt.
+4. Ask to speak to someone with authority to change the bill, then to the city manager.
+5. If the rule itself is unfair, ask the council to change it.
+$ Kenedy Utility Billing is at City Hall, (830) 583-2230. The city's utility rules are in its [code of ordinances](https://library.municode.com/tx/kenedy/codes/code_of_ordinances).
+~ I dispute $[amount] of the bill dated [date] for account [number]. My normal use is [gallons]. Please reread the meter, tell me how to request a test, send 24 months of readings, and hold any disconnection until this is resolved.
+@ LG 552.001 = city utility powers; LG 51.001 = ordinances
+
+## Can the city shut off my water?
+> Yes, if you do not pay. The city has to give you notice first and a chance to dispute the bill.
+The Supreme Court made that rule in a case about a city that cut people off and did not tell them how to fight the charge. Ask how to get a hearing, and ask for a payment plan before the shutoff date. If someone at home is sick or there is a baby, put that in writing.
+@ US 436/1 Memphis Light, Gas and Water Division v. Craft (1978); LG 552.0025 = connection and disconnection rules
+
+## Do I have to pay the last tenant's bill?
+> No. A city may not make you pay for service provided to someone else at the same address as a condition of turning yours on.
+It also may not demand that a third person guarantee your bill. It can charge you a deposit. A city can put a lien on some property for unpaid service, but not on a homestead, and there are limits for rental property once the owner has notified the city that tenants pay their own bills.
+@ LG 552.0025(a),(b),(d) = prior customer's debt, guarantors and liens
+
+## Who regulates city water rates?
+> If you live in the city, the city council sets your water rate. If you live outside the city and buy city water, you can appeal a rate to the Public Utility Commission.
+To appeal, you need signatures from 10 percent of the customers whose rates changed, or 10,000 of them, whichever is less. You have 90 days from the decision. Customers of a water supply corporation can appeal too.
+
+A state agency called TCEQ handles water that is not safe to drink.
+[Public Utility Commission of Texas](https://www.puc.texas.gov/), (888) 782-8477
+@ WA 13.043(b),(c) = who may appeal and how; WA 13.042 = city jurisdiction
+
+## Is the water safe?
+> Read the Consumer Confidence Report. Every community water system has to publish one by July 1 each year, with what was found and any violations.
+You can look up test results and violations yourself on the state's Drinking Water Watch site. If the water is brown, smells wrong or made someone sick, save a sample in a clean jar, call the utility and report it to TCEQ at (888) 777-3186.
+$ The City of Kenedy posts its reports on the [Water Department page](https://www.kenedytx.gov/water).
+[Texas Drinking Water Watch](https://dww2.tceq.texas.gov/DWW/)
+@ CFR 40 141.152 = annual report; CFR 40 141.153 = contents; TAC 30 290.274 = Texas delivery rules; HS 341.031 = public drinking water
+
+## They issued a boil water notice.
+> Boil water hard for two minutes before you drink, cook, brush teeth or make ice. The utility must tell you when it ends.
+Notices are required after events such as a loss of pressure or a positive E. coli test. Ask for the date the problem started, the date you were told and the lab results that ended it. Compare the first two dates to see how long it took them to warn you.
+@ TAC 30 290.46 = boil water notices and minimum pressure; CFR 40 141.202 = 24-hour public notice for serious violations
+
+## I have almost no water pressure.
+> A public water system must keep at least 35 pounds per square inch in normal conditions and 20 during a fire or line flush.
+Ask a neighbor if theirs is low too. If it is, the problem is probably in the water system. Report it and ask for a pressure reading at the nearest hydrant.
+@ TAC 30 290.46(r) = 35 and 20 psi
+
+## Sewage is coming up in my house.
+> Call the city before a plumber, and photograph everything. If the clog is in the city main, the city has to clear it.
+You usually own the line from the house to the main or the tap. Rules vary, so ask for the ordinance. A sewer overflow has to be reported to TCEQ. If you want to be paid for damage, send a written notice of claim soon. See [damage claims](work-orders.html#my-car-or-house-was-damaged-by-a-bad-road-a-sewer-backup-or-a-city-truck).
+@ TAC 30 319.302 = spill notification; WA 26.039 = reporting spills; CP 101.101 = notice of claim
+
+## They skipped my trash again.
+> Check who picks it up. If the city hired a company, ask for the contract. It should set pickup days, response times for a missed stop and penalties.
+$ Kenedy schedules bulk and brush pickup through City Hall, (830) 583-2230, option 1, and lists hours for its collection station on the [Code Compliance page](https://www.kenedytx.gov/codecompliance). The county runs a paid collection site for county residents at 120 Riddleville Road, Karnes City, (830) 556-1618, open Fridays and Saturdays.
+@ HS 363.111 = local solid waste rules; GV 552.0222 = contracts are public
+
+=====
+slug: code-enforcement
+group: services
+nav: Code enforcement
+title: How to answer a code violation notice.
+dek: A city has to give you notice before it can mow your lot, tow a junk car or tear down a building. Learn how to respond and how to ask for a hearing.
+tools: letters, records-request
+seealso: courts, permits-land, work-orders
+---
+## I got a notice. What should I do first?
+> Find out which rule they say you broke, what they want done and when it is due. Then call and ask for the inspector's photos and for more time if you need it.
+Ask in writing, before the deadline, and propose a real date. "I have a contractor coming on the 14th" works better than "I need more time." Fix what you can and send pictures. You have not been given a ticket yet, so this is the best time to work something out.
+~ I received a notice dated [date] about [property]. Please send me the ordinance section, the inspection photographs and the date of inspection. I ask for an extension until [date] because [reason]. I have already [what you have done].
+$ Kenedy Code Compliance works from City Hall. The ordinances are online in the [municipal code](https://library.municode.com/tx/kenedy/codes/code_of_ordinances).
+@ LG 54.001 = authority and maximum fines; LG 217.002 = nuisances
+
+## How big can the fine be?
+> Up to $500 for most ordinances, and up to $2,000 for fire safety, zoning, public health and sanitation. Each day can be a separate offense if the ordinance says so.
+Illegal dumping can go higher. If you are poor, the court has to consider your ability to pay. See [tickets and courts](courts.html).
+@ LG 54.001(b) = fine limits; CR 45A.252 = ability to pay; US 586/146 Timbs v. Indiana (2019)
+
+## Can an inspector come into my yard or house?
+> Not into your home or fenced private yard without your consent or a warrant, except in an emergency. They can look from the street, the alley or a neighbor's property that they are allowed to be on.
+You can say no, and they cannot punish you for it. The city can then ask a judge for a warrant. The judge needs a good reason to believe there is a hazard or a violation. Ask to see the warrant.
+@ US 387/523 Camara v. Municipal Court (1967); CR 18.05 = warrants for fire, health and code inspections; USA 4; CN 1 9
+
+## My grass got too tall. They mowed it and sent me a bill.
+> A city can do the work and charge you after proper notice. Unpaid charges can become a lien on the land.
+Check the paper trail. Was the notice sent to the address in the appraisal records, posted or published as the law requires? Did they wait? Is the bill for the actual cost? A lien for mowing cannot be used to sell a homestead that was protected when the lien attached, but it will come up when you sell.
+@ HS 342.004 = weeds and nuisances; HS 342.006 = notice and city work; HS 342.007 = lien
+
+## They say my truck is junk.
+> They have to give you at least 10 days' notice. You can also get a public hearing if you ask before the deadline.
+On your own land, a car counts as junk if it is wrecked or taken apart, or if it has not run for more than 30 days in a row. The rule does not cover a car that no one can see from the street because it is in a building. It also does not cover a collector's cars that are kept neat and out of view.
+@ TN 683.071 = junked vehicle defined; TN 683.075 = 10 days' notice; TN 683.074 = hearing; TN 683.077 = vehicles that are exempt
+
+## They want to condemn or tear down a building.
+> You are owed notice and a public hearing where the city has to show the building breaks its minimum standards. You have 30 days to appeal the order to district court.
+1. Go to the hearing with photos, estimates and a schedule.
+2. Ask for time to repair. The law allows orders to repair, secure or vacate, and demolition is one option among several.
+3. Ask who else was notified. Lienholders and heirs matter.
+4. If you lose, talk to a lawyer that week. After 30 days the order is final.
+@ LG 214.001 = substandard buildings and hearings; LG 214.0012 = appeal in 30 days; LG 54.032 = building and standards commissions
+
+## They only enforce it against me.
+> Prove it with their own records. Ask for every case under that ordinance section for the past two years, with address, date opened, outcome and who complained.
+Map it. Drive the block and photograph the same violation at other houses. Then ask, in writing, why those have no case. Unequal enforcement can violate equal protection when it is based on race, religion or punishment for your speech, or when it has no rational basis at all. This is hard to win in court, but you can show the numbers to the council.
+
+They may be able to keep the name of the person who complained private.
+@ USA 14; US 528/562 Village of Willowbrook v. Olech (2000); US 118/356 Yick Wo v. Hopkins (1886); GV 552.022
+
+## The house next door is dangerous. What can I make them do?
+> Send a written complaint with photos and ask for the case number. Then check on it every two weeks. You cannot make them write a ticket.
+Outside the city, the county has some power over dangerous property. Call the county attorney or your commissioner. For a fire hazard, call the fire marshal. If a nuisance is hurting your property, you may also sue the owner yourself.
+@ HS 343.011 = county nuisance law; HS 343.012 = criminal penalty; LG 214.001
+
+## What can't a city regulate?
+> State law blocks local rules in many areas, and general-law cities have only the powers state law gives them.
+Examples: a city may not ban a political sign that meets state limits, may not stop most agricultural operations without proof of a hazard, and may not run most oil and gas activity below the surface. When you see an ordinance that seems too broad, ask the city secretary which statute authorizes it. In a general-law city there has to be one.
+@ CN 11 4 = general-law cities; LG 51.012 = Type A powers; AG 251.0055 = limits on city rules for agriculture; NR 81.0523 = oil and gas preemption; EL 259.003
+
+=====
+slug: permits-land
+group: services
+nav: Permits, zoning and land
+title: Property owners get notice and a hearing before a zoning change.
+dek: This guide explains permits, zoning, flood zones and annexation. It also covers what to do if someone wants your land for a road or a pipeline.
+tools: letters
+seealso: code-enforcement, oilfield-environment, open-meetings
+---
+## Do I need a permit?
+> In a city, yes, for most building, wiring, plumbing and demolition work. Outside a city, you usually need one only for septic, a flood zone, a driveway or a 911 address.
+Ask before you start, and get the answer by email. It is hard to prove what someone told you at a counter.
+$ Kenedy lists its building forms and a 2026 zoning map on the [Building and Community Development page](https://www.kenedytx.gov/building). For county land, call Special Projects at 210 West Calvert Avenue, Suite 155, Karnes City, (830) 780-3511.
+@ LG 214.212 = residential building code; LG 214.216 = commercial code; HS 366.051 = septic permits; WA 16.315 = floodplain management
+
+## They have been sitting on my permit.
+> A city has 45 days to grant, deny or tell you in writing why it needs longer. If it misses the deadline, it may not collect the permit fee.
+For plats, the clock is 30 days, and silence is approval. Rules in effect on the day you filed your first application generally stay with the project.
+@ LG 214.904 = 45 days for building permits; LG 212.009 = 30 days for plats; LG 245.002 = rules frozen at first filing
+
+## How do I fight a zoning change next door?
+> You can make it harder to pass. If owners of 20 percent of the land inside the change, or within 200 feet of it, sign a written protest, the council needs a three-fourths vote to pass it.
+You should get written notice more than 10 days before the planning and zoning hearing if you own land within 200 feet. Since 2025, neighbors need 60 percent of the adjoining land if the change would only allow more housing, so confirm which rule applies to your case.
+1. Get the application, the staff report and the owner list.
+2. Only property owners can sign. Each name has to match the tax roll.
+3. File before the hearing and get a receipt.
+4. Speak to land use: traffic, drainage, noise, hours. Leave out who might live there.
+@ LG 211.006 = hearings and votes; LG 211.0061 = protest petitions; LG 211.007 = 200-foot notice
+
+## I was already here when they changed the zoning.
+> A lawful use that existed before the change can usually continue as a nonconforming use. If the city tries to force it to stop, you may be owed money or time.
+Keep proof of the use and its dates: utility bills, tax records, photos. Do not let it lapse. Many ordinances end the right after several months of not using it.
+@ LG 211.019 = nonconforming land uses
+
+## How do I get an exception?
+> Ask the board of adjustment for a variance. You have to show a hardship that comes from the land itself. Wanting to make more money does not count.
+If an official makes a decision against you, you can appeal it to the same board within 20 days, which freezes enforcement in most cases. After the board, you have 10 days to go to court.
+@ LG 211.009 = board powers; LG 211.010 = 20-day appeal; LG 211.011 = court review in 10 days
+
+## What can the county tell me to do with my land?
+> Not much. Texas counties have no general zoning power.
+They can regulate subdivisions, septic, floodplains, junkyards near roads, game rooms and nuisances. If someone promises that "the county will zone it out," they are wrong. Your tools are deed restrictions, state permits and the commissioners court's road and subdivision rules.
+@ LG 232.001 = county plats; LG 232.003 = subdivision standards; HS 366.051; CN 5 18 = commissioners court powers
+
+## Can the city annex me?
+> In most cases, only with your consent. That means a request from the owner, a petition or a vote.
+If you live in the city's extraterritorial jurisdiction (the ETJ, a buffer outside the limits) and do not want to be in it, you can petition to be released. For a small city that buffer is half a mile. More than half of the registered voters in the area, or the owners of a majority of its value, have to sign. Courts have been hearing challenges to the release law, so check its status.
+@ LG 43.0671 = annexation at the owner's request; LG 43.0681 = by petition; LG 42.021 = size of the ETJ; LG 42.102 = release petition; LG 42.105 = result
+
+## They want my land for a pipeline, a road or a power line.
+> You do not have to accept the first offer. They must give you the Landowner's Bill of Rights, a written offer and an appraisal, and you can make them prove the value.
+1. Ask for proof that they have the power to condemn. For a pipeline, ask for the T-4 permit and proof that it is a common carrier.
+2. Get the written appraisal. They must give you at least 30 days to consider the first offer and 14 days for the final one.
+3. Get your own appraisal, including damage to what is left.
+4. Negotiate the easement terms: width, number of lines, depth, surface restoration, gates, who may enter and when it ends.
+5. If you cannot agree, three local landowners appointed by a judge set a value. Either side can object and get a trial.
+Even if they have the right to take it, you can often get a better price and better terms.
+The Attorney General writes the Landowner's Bill of Rights. If you do not have a copy, ask for one in writing.
+@ GV 402.031 = Attorney General prepares it; PR 21.0112 = bill of rights; PR 21.0113 = bona fide offer; PR 21.014 = special commissioners; PR 21.018 = objection and trial; PR 21.042 = damages; NR 111.019 = common carrier condemnation; CN 1 17 = adequate compensation
+
+## Am I in a floodplain?
+> Look at the FEMA map, then ask the floodplain administrator. You need a permit to build there, and a normal homeowner policy does not cover flood.
+Flood insurance usually has a 30-day wait. If the map is wrong about your house, a surveyor's elevation certificate can get you removed.
+[FEMA Flood Map Service Center](https://msc.fema.gov/portal/home)
+@ WA 16.315 = local floodplain rules; CFR 44 60.3 = federal minimum standards; CFR 44 61.11 = 30-day wait
+
+=====
+slug: oilfield-environment
+group: services
+nav: Oilfield, air and water
+title: How to report oilfield odors, spills and bad water.
+dek: Karnes County sits on the Eagle Ford Shale. Learn which agency handles each problem and how to make a report that gets checked.
+tools: jurisdiction-finder, letters
+seealso: ranch-rural, permits-land, public-records
+---
+## Something smells like rotten eggs. What do I do?
+> Leave. Go upwind and uphill, then call 911. Hydrogen sulfide can deaden your sense of smell, so if the odor suddenly goes away you may be in more danger.
+Do not go look for the source. Once everyone is safe, report it to the Railroad Commission's emergency line at (844) 773-0305 and to TCEQ. Operators in H2S areas must post signs and have contingency plans. You can ask for the plan for the site near you.
+@ TAC 16 3.36 = hydrogen sulfide safety; HS 382.085 = unauthorized emissions
+
+## Who is in charge of what?
+> The Railroad Commission handles wells, pipelines and oilfield waste. TCEQ handles air, water quality and most other pollution. Both are state agencies.
+| Problem | Call | Number |
+| Well, tank battery, disposal well, abandoned well, oilfield spill | Railroad Commission, San Antonio district office | (210) 227-1313, emergencies (844) 773-0305 |
+| Pipeline leak | 911, the number on the marker, then the Railroad Commission | (844) 773-0305 |
+| Odor, smoke, dust, flare impact, dumping into a creek | TCEQ Region 13, San Antonio | (210) 490-3096 or (888) 777-3186 |
+| Chemical or oil spill into water | Texas spill line and National Response Center | (800) 832-8224 and (800) 424-8802 |
+| Trash dumped on land | Sheriff or city police, then TCEQ | (830) 780-3931 |
+| Overweight or unsafe trucks | DPS | (512) 424-2000 |
+| Worker safety | OSHA | (800) 321-6742 |
+@ NR 81.051 = Railroad Commission jurisdiction; WA 5.013 = TCEQ jurisdiction; HS 382.011 = air quality authority; WA 26.131 = who handles oilfield water pollution
+
+## How do I make a complaint that gets investigated?
+> Report it while it is happening, get a complaint number, and keep a log. An inspector who comes two days later may find nothing.
+1. Write the start and stop times, wind direction, what you smelled, saw or felt, and where you were standing.
+2. Take video that shows a landmark.
+3. Give the well or facility name and permit number from the sign at the gate.
+4. Ask to be called before the investigator goes out.
+5. Ask for the investigation report. It is a public record.
+TCEQ allows citizen-collected evidence if you follow its protocol, so read it before you take samples.
+[File with TCEQ](https://www.tceq.texas.gov/compliance/complaints) and [file with the Railroad Commission](https://www.rrc.texas.gov/complaints/)
+@ WA 5.176 = complaint file; WA 5.177 = you must be told the status; WA 7.0025 = citizen evidence; TAC 30 101.4 = nuisance rule
+
+## Is that flare legal?
+> Sometimes. State rules allow flaring for a short time after a well is completed and in some emergencies. Beyond that, the operator needs an exception, and those are public.
+Ask the Railroad Commission for the operator's Rule 32 exceptions on that lease. Large releases also have to be reported to TCEQ, usually within 24 hours. You can search those reports online by county.
+[TCEQ emission event reports](https://www2.tceq.texas.gov/oce/eer/)
+@ TAC 16 3.32 = flaring and venting; TAC 30 101.201 = emission event reports; NR 86.185 = gas in the air
+
+## I think my water well is contaminated.
+> Stop drinking it and test it at an accredited lab. If you can, test it before drilling starts too, so you can compare the results later.
+Ask the lab for an oil and gas panel along with bacteria and nitrates. The Texas Well Owner Network at AgriLife runs low-cost screenings. If oilfield activity may be the cause, file with the Railroad Commission. It has to investigate, and state law presumes some duties on operators to protect fresh water.
+@ WA 26.131; TAC 16 3.8 = oilfield waste and water protection; NR 91.101 = rules to prevent pollution
+
+## Who controls groundwater here?
+> The Evergreen Underground Water Conservation District. In Texas you own the water under your land, but the district can require a permit and limit how much you pump.
+Its board is elected and its meetings are open. Domestic and livestock wells are usually exempt from permits on tracts bigger than 10 acres if they are small enough, though most must still be registered. If a neighbor applies for a large export permit, you can protest.
+[Evergreen UWCD](https://www.evergreenuwcd.org/)
+@ WA 36.002 = ownership; WA 36.113 = permits; WA 36.117 = exempt wells; WA 36.063 = notice of meetings; SW3 369/814 Edwards Aquifer Authority v. Day, 369 S.W.3d 814 (Tex. 2012)
+
+## How do I fight a new permit?
+> Watch for the public notice, send comments, and ask for a contested case hearing before the deadline. If you miss the deadline, you will usually lose your chance at a hearing.
+To get a hearing you must show you are affected in a way the general public is not, so give your distance and direction from the site, what you use your land for, and your health concerns. Ask your state legislator to request a public meeting. It often makes one happen.
+[TCEQ public participation](https://www.tceq.texas.gov/agency/decisions/participation)
+@ WA 5.115 = affected persons; WA 5.556 = request for hearing; HS 382.056 = air permit notice; TAC 16 3.9 = disposal well notice and protest
+
+## There is an old well on my land.
+> Report it to the Railroad Commission. If the operator is gone, the state can plug it with money from the industry, and it ranks wells by risk.
+Tell them about any leak, bubbling, dead vegetation, noise or livestock nearby. Take GPS coordinates. Never light anything near it.
+@ TAC 16 3.14 = plugging; NR 89.043 = state plugging
+
+## I own the surface but not the minerals. What rights do I have?
+> The mineral owner can use as much of your land as is reasonably needed to get the oil and gas. You can still ask for terms, and you should do it before the first truck shows up.
+Ask for a written surface use agreement. It can cover where roads and pads go, gates, water, lights, noise, cleanup and what they pay for damage.
+
+If drilling would ruin something you already use, like a barn or a watering system, the law may help you. The company may have to use another way if there is a reasonable one.
+@ SW2 470/618 Getty Oil Co. v. Jones, 470 S.W.2d 618 (Tex. 1971); NR 92.002 = surface use definitions
+
+## My royalty check is wrong or stopped.
+> Write to the operator by certified mail and ask for the information the law says it must give you. They have 30 days to respond.
+First payment is due within 120 days after the end of the month of first sale. After that oil is generally due 60 days after the month of production and gas 90. Late payments earn interest. Compare your check stub with the production reports, which are free on the Railroad Commission's website. The Railroad Commission does not settle royalty disputes. That is a contract case for a lawyer.
+[Search oil and gas production](https://www.rrc.texas.gov/resource-center/research/research-queries/)
+@ NR 91.402 = payment deadlines; NR 91.403 = interest; NR 91.404 = notice before suit; NR 91.501 = information on check stubs; NR 91.504 = questions answered in 30 days
+
+## Someone dumped tires on my road.
+> Photograph it, look for a name in the trash without cutting yourself, and call the sheriff. Dumping is a crime at any weight and can be a felony at 1,000 pounds, or 200 if it is commercial.
+You can be made to clean up what others dump on your land, so report it right away. Ask the county about cameras and cleanup help.
+@ HS 365.012 = illegal dumping; TAC 30 330.15 = general prohibitions
+
+## My septic system is failing, or theirs is.
+> Call the county's septic office. A system that lets sewage reach the surface is a violation, and most new or altered systems need a permit.
+$ Karnes County Special Projects, 210 West Calvert Avenue, Suite 155, Karnes City, (830) 780-3511.
+@ HS 366.004 = compliance required; HS 366.051 = permits; HS 341.011 = nuisances; HS 366.092 = lawsuits to stop violations
+
+=====
+slug: ranch-rural
+group: services
+nav: Ranch, land and fences
+title: Texas law covers stray cattle, fences and shared roads.
+dek: This guide is for people with land or livestock. It also covers hunting leases, farm tax breaks and help after a drought.
+tools:
+seealso: exemptions, oilfield-environment, vital-records
+---
+## A neighbor's cattle are in my pasture.
+> Call the owner, then the sheriff. If you cannot find the owner, the law says to report the stray as soon as reasonably possible.
+The sheriff finds the owner or impounds and sells the animal. Do not sell, use or keep it. You can recover the cost of keeping it and for damage.
+$ Karnes County Sheriff's Office, (830) 780-3931. It posts estray notices on its web page.
+@ AG 142.003 = report the stray; AG 142.009 = impoundment; AG 142.007 = recovery by the owner
+
+## Is Karnes County open range?
+> Texas starts as open range, but most counties have voted for stock laws. Ask the county clerk for the local stock law order for your precinct and which animals it covers.
+Along a state highway, no one may knowingly let livestock roam, whatever the local law. These rules can decide who pays if you hit a cow.
+@ AG 143.071 = cattle stock law elections; AG 143.074 = effect of the election; AG 143.021 = other animals; AG 143.102 = animals on highways
+
+## Who pays for the fence?
+> Whoever wants it, unless you agree otherwise. A neighbor who did not agree to share cannot be made to pay.
+If you tear out a shared fence you need the neighbor's consent or six months' notice in writing. Put any deal on paper, with the survey line and who fixes what.
+@ AG 143.121 = removing a shared fence; AG 143.122 = notice; AG 143.028 = what counts as a fence
+
+## My only way in crosses someone else's land.
+> You do not automatically have a right to cross. Look for a recorded easement, then for a necessity that existed when the land was first divided.
+Using a road for ten years can sometimes give you a right to it. It does not count if the owner gave you permission or used the road along with you. Try to get a written easement first. It costs much less than a trial.
+@ SW3 446/377 Hamrick v. Ward, 446 S.W.3d 377 (Tex. 2014); CP 16.026 = 10-year period; PR 5.021 = conveyances must be in writing
+
+## The fence isn't on the line. Can I lose land?
+> Yes, but it takes years. In most cases someone has to use the land openly as their own for ten years. Letting cattle graze up to an old fence is usually not enough.
+Get a survey. If the fence is in the wrong place, sign an agreement with your neighbor about the true line. Then file it with the county clerk.
+@ CP 16.021 = definitions; CP 16.026 = ten years; CP 16.025 = five years with deed and taxes paid
+
+## If I let someone hunt or fish, am I liable?
+> Texas law limits it. If you let people in for free, a guest usually has to prove that you were extremely careless or hurt them on purpose. The same rule can apply if you charge a small amount or carry enough insurance.
+Post the agricultural warning signs for farm animals, use a written lease and keep a copy of your insurance. A hunting lease license is required when you charge.
+@ CP 75.002 = limited liability; CP 75.003 = when it applies; CP 87.003 = farm animals; PW 43.042 = hunting lease license
+
+## Can a new neighbor sue me for smell and dust?
+> In most cases, no. The law protects a farm or ranch that has run legally and in about the same way for at least a year. Voters also added a right to farm and ranch to the Texas Constitution in 2023.
+The law does not protect carelessness or pollution. It also limits the rules a city can put on a farm.
+@ AG 251.004 = one-year protection; AG 251.002 = agricultural operation defined; CN 1 36 = right to farm and ranch; AG 251.0055 = city rules
+
+## How do I buy feed and equipment without sales tax?
+> Get an Ag/Timber number from the Comptroller. It is free, and you show it with an exemption certificate at the store.
+It covers items used only for producing agricultural goods for sale. A pickup and most household items do not qualify. The number is different from your agricultural tax appraisal, and having one does not prove the other.
+@ TX 151.316 = exempt items; TX 151.1551 = registration number; TX 152.091 = farm vehicles
+
+## Drought or a storm wiped me out.
+> Call the USDA Farm Service Agency before you clean up. Some programs give you only a few days to report a loss.
+Take photos of animals, grass, fences and water, and make sure they show the date. Ask about help for lost livestock, lost grazing and emergency loans. Another USDA office can help pay for wells, fences and brush work.
+$ Karnes County AgriLife Extension, [karnes.agrilife.org](https://karnes.agrilife.org/), can tell you where to go. You can also [find a USDA service center](https://www.farmers.gov/working-with-us/service-center-locator).
+@ USC 7 9081 = livestock forage and indemnity programs; USC 7 1961 = emergency loans; USC 16 3839aa = EQIP
+
+## Can I get better internet out here?
+> Check the state's broadband map, and file a challenge if it says you have service you do not have. Grant money depends on that map.
+[Texas Broadband Development Office](https://comptroller.texas.gov/programs/broadband/)
+@ GV 490I.0105 = state broadband map
+
+=====
+slug: animals
+group: services
+nav: Animals
+title: Call animal control in town and the sheriff in the county.
+dek: Learn what to do about a bite, a stray, a barking dog or an animal that is being hurt. This guide also covers what you can ask of a shelter.
+tools: letters, records-request
+seealso: code-enforcement, ranch-rural
+---
+## A dog bit me. What now?
+> Wash it, see a doctor, and report it the same day. The animal must be quarantined and watched for rabies for 10 days.
+Get the owner's name, the vaccination record and photos. If the owner knew the dog was dangerous or was careless, you may have a claim.
+$ In Kenedy call Animal Control through City Hall, (830) 583-2230, or police dispatch after hours. Elsewhere in the county call the Sheriff's Office, (830) 780-3931.
+@ HS 826.041 = reports of rabies exposure; HS 826.042 = quarantine; TAC 25 169.27 = 10-day observation
+
+## How does a dog get declared dangerous?
+> Someone has to sign a sworn statement about an attack that was not provoked, or about acts that made them fear one. The city or county then looks into it. The owner has 15 days to appeal.
+If the dog is found to be dangerous, the owner has 30 days to register it, keep it locked up or on a leash, and carry at least $100,000 of insurance. If a dog badly hurts or kills someone, the owner can face a felony.
+@ HS 822.041 = definitions; HS 822.0421 = determination and appeal; HS 822.042 = owner's duties; HS 822.005 = attack by dog
+
+## Someone is mistreating animals.
+> Call the police or sheriff with the address, what you saw, the dates and a photo taken from a legal spot. Cruelty can be a felony.
+An officer can seize the animal, and a hearing must be held within 10 days. Leaving a dog tied outside without shelter, water and shade, or on a chain or with weights, is an offense by itself.
+@ PE 42.092 = cruelty; HS 821.022 = seizure; HS 821.023 = hearing; HS 821.102 = unlawful restraint of a dog
+
+## The barking never stops.
+> Find the ordinance, keep a two-week log, and get a second household to sign on. Most cities need a witness willing to testify.
+Talk to the owner first if it is safe. Outside a city, the state disorderly conduct law covers unreasonable noise in some cases.
+@ LG 217.002 = nuisance ordinances; PE 42.01 = unreasonable noise
+
+## They picked up my dog.
+> Go today with proof of vaccination, photos and a leash. Ask for the hold period and the fee schedule in writing.
+Hold periods are set by local ordinance and can be as short as three days. A microchip and tag buy you time. If they say the animal is already gone, ask for the intake and disposition record.
+$ Kenedy posts its animal control fees and links the animal ordinance on its [Animal Control page](https://www.kenedytx.gov/animalcontrol).
+@ HS 826.033 = impoundment and disposition; HS 826.034 = local rules; HS 826.021 = rabies vaccination required
+
+## What standards does a local shelter have to meet?
+> Not many. The state's animal shelter law, with its vet inspections and advisory committees, does not apply in a county with fewer than 75,000 people. Karnes County is far below that.
+That law is Chapter 823, and people often point to it by mistake. The shelter does have to follow the city's own ordinance, the cruelty law, the rabies rules and the Public Information Act. Ask for intake and outcome counts by month, the euthanasia log, the cleaning schedule, vet invoices and the written hold policy.
+
+If there is no written policy, propose one. The requirements in Chapter 823 make a fine first draft: housing standards, a yearly inspection by a veterinarian, and an advisory committee that meets three times a year. A council can adopt them by ordinance.
+@ HS 823.002 = small-county exemption; HS 823.003 = the standards larger counties follow; HS 823.005 = advisory committee; HS 826.033 = impoundment; PE 42.092 = cruelty
+
+## Does Texas require shots or a license?
+> Every dog and cat in Texas must have a rabies shot. Your city or county decides if you need a tag or a leash.
+@ HS 826.021 = vaccination; HS 826.031 = local registration; HS 822.007 = local regulation of dogs
+
+=====
+slug: emergencies
+group: services
+nav: Storms and emergencies
+title: Sign up for county alerts before the next storm.
+dek: Learn how to get warnings, how to file for disaster aid and how to appeal if FEMA says no. You can also check how disaster money was spent.
+tools: letters
+seealso: utilities, housing, follow-the-money
+---
+## How do I get local alerts?
+> Sign up with the county's emergency alert system, and turn on wireless alerts on your phone. You might not see a Facebook post in time.
+$ The sign-up link is on the Karnes County [Emergency Management page](https://www.co.karnes.tx.us/page/karnes.EmergencyManagement). The office is at 210 West Calvert, Suite 155, Karnes City, (830) 780-3732, option 4. The City of Kenedy also uses the Savvy Citizen app.
+If you or someone you care for may need help getting out, register with STEAR, the state's emergency assistance registry, by dialing 211. It helps planners find you, but you should still have your own plan.
+@ GV 418.1015 = local emergency management directors; GV 418.106 = local plans
+
+## Is there a burn ban?
+> Check with the sheriff or the county before you light anything. A burn ban covers the unincorporated county, lasts up to 90 days at a time and can be renewed.
+Breaking one is a Class C misdemeanor. If your fire gets away, you are also responsible for the damage. Inside a city, look at the city's own ordinance, and remember that state air rules limit outdoor burning all year.
+@ LG 352.081 = burn bans; TAC 30 111.219 = rules for allowed burning
+
+## What can officials do in a declared disaster?
+> They can do more than usual, but only for a short time. A local declaration ends after seven days unless the council or county votes to extend it.
+They can order people to leave, spend money fast and skip some buying rules. They still have to follow the open meetings and public records laws. An agency hit by a disaster can pause records deadlines for a short time if it files a notice.
+
+Ask for a copy of the declaration, the date it started and the vote to extend it.
+@ GV 418.108 = local declarations; GV 552.2325 = temporary suspension for a catastrophe; LG 252.022(a)(1) = emergency purchases; GV 551.045 = emergency meetings
+
+## My house was damaged. What do I do first?
+> Photograph everything before you clean up. Call your insurer, make only the repairs that stop more damage, and keep every receipt.
+1. Report damage to the state's survey at damage.tdem.texas.gov. The totals help decide whether federal aid comes.
+2. File your insurance claim, and get a claim number.
+3. If there is a federal declaration, register with FEMA within 60 days at DisasterAssistance.gov or (800) 621-3362.
+4. Fill out the SBA loan application if FEMA sends you one, even if you do not want a loan. It can open other help.
+5. Do not sign with a contractor who came to your door this week.
+@ CFR 44 206.112 = 60 days to register; IN 542.055 = insurer's response; BC 58.002 = disaster contractors
+
+## FEMA said no.
+> Read the reason. Many denials are a missing document. You have 60 days to appeal in writing.
+Common fixes are proof you lived there, proof you owned it, or the insurer's letter. If the house is heir property, FEMA accepts a signed declaration in many cases. Legal aid handles these at no charge.
+@ CFR 44 206.115 = 60 days to appeal; CFR 44 206.113 = eligibility
+
+## I lost my job because of the disaster.
+> Apply for regular jobless benefits first. Then ask about disaster benefits. Those also help farm workers and people who work for themselves.
+@ CFR 20 625.4 = eligibility; CFR 20 625.8 = deadline to apply
+
+## Where did the disaster money go?
+> Most of it goes to contracts for debris, repairs and advice. You can ask to see them.
+Ask for the emergency purchase orders, the debris logs and the FEMA project worksheets. Compare the prices with what nearby counties paid. It is illegal to charge extreme prices in a disaster area.
+@ LG 252.022 = when bidding is excused; LG 262.024 = county exemptions; CFR 2 200.320 = federal procurement methods; GV 552.160 = privacy for applicants; BC 17.4625 = price gouging
+
+=====
+slug: vehicles
+group: services
+nav: Vehicles and getting around
+title: How to fight a bad tow or fix a suspended license.
+dek: This guide covers registration, titles, towing and licenses. It also tells you how to get a ride if you do not drive.
+tools:
+seealso: police-encounters, seniors, veterans
+---
+## Do I still need an inspection to register my car?
+> No, for most cars and trucks. Texas dropped the yearly safety inspection for them on January 1, 2025. You pay a small fee in its place when you register.
+Work trucks used for business still need one. Some big counties also test emissions, but Karnes County does not. You still need insurance, and an officer can still write you a ticket for a bad tire.
+$ Register at the Karnes County Tax Office, 200 East Calvert Avenue, Suite 3, Karnes City, (830) 780-2431.
+@ TN 548.510 = inspection program replacement fee; TN 502.046 = proof of insurance; TN 601.051 = insurance required
+
+## My license is suspended.
+> Look yourself up on the DPS eligibility page, fix each item on the list, and ask a judge about an occupational license if you have to drive to work.
+An occupational license lets you drive for work, school and household duties. You file in justice, county or district court. Driving while suspended makes it worse and costs more.
+[DPS license eligibility](https://txapps.texas.gov/txapp/txdps/dleligibility/)
+@ TN 521.242 = petition for an occupational license; TN 521.244 = essential need; TN 521.457 = driving while license invalid
+
+## They towed my car.
+> Find it within the hour at the storage lot, because fees grow daily. Pay under protest, then ask for a tow hearing in justice court before the 14th day.
+The lot must release it when you pay and must take cards. A tow from a private lot is legal only if there was a proper sign or notice. If you arrive before the truck leaves, you can pay a drop fee and keep your car. If you win the hearing, they owe you the cost.
+@ OC 2308.252 = when a tow is allowed; OC 2308.301 = signs; OC 2308.452 = right to a hearing; OC 2308.456 = 14 days; OC 2308.404 = penalties
+
+## I bought a car and never got the title.
+> A dealer has 30 days to file it, or 60 if it carried the loan. In a private sale, you file within 30 days yourself. If the seller has vanished, ask about a bonded title.
+Go to the tax office with the seller to transfer it, and never buy a car with an "open" title that has someone else's name on it. When you sell, file a vehicle transfer notification that day so the tickets are not yours.
+@ TN 501.0234 = dealer's duty; TN 501.053 = bonded title; TN 501.147 = transfer notification
+
+## A family member died and left a truck.
+> If there is no probate case, all the heirs can sign a state form and move the title at the tax office.
+The form is called an Affidavit of Heirship for a Motor Vehicle. You can also add a beneficiary to your own title now, so your family can skip this step.
+@ TN 501.074 = transfer by operation of law; TN 501.0315 = beneficiary designation
+
+## I don't drive. How do I get around?
+> Call Alamo Regional Transit. It is a bus service for rural counties, and you book your ride at least a day ahead.
+If you have Medicaid, your health plan will give you free rides to the doctor. Veterans can ask the county Veteran Services Officer about rides to VA clinics.
+$ [Alamo Regional Transit](https://aacog.gov/resident-services/transportation-services/), through the Alamo Area Council of Governments, (210) 362-5200. Confirm the days it runs in Karnes County.
+@ TN 461.002 = public transportation coordination; HR 32.024(z) = Medicaid services; CFR 42 431.53 = Medicaid must assure transportation
+
+## The train blocks the crossing for half an hour.
+> Look for the blue sign at the crossing. It has a phone number and a crossing ID. Call it if there is danger, then report it to the Federal Railroad Administration.
+Courts have limited what states can do about blocked crossings, so file a federal report each time it happens.
+[Report a blocked crossing](https://www.fra.dot.gov/blockedcrossings/)
+@ CFR 49 234.311 = emergency signs at crossings; USC 49 10501 = federal control of rail operations
+
+=====
+slug: vital-records
+group: services
+nav: Vital and property records
+title: The county clerk can show you who owns a piece of land.
+dek: Learn how to get birth and death records, look up deeds and pass on a house. This guide also covers wills and fake deeds.
+tools:
+seealso: housing, seniors, investigate
+---
+## How do I get a birth or death certificate?
+> Order from the state at Texas.gov or ask the local registrar. Birth records are closed for 75 years and death records for 25, so you have to be a qualified relative or have a legal reason.
+Bring a photo ID. Many county and city registrars can print a birth certificate for any Texas birth the same day.
+$ Karnes County Clerk, 210 West Calvert, Suite 100, Karnes City, (830) 780-3938. The office closes from noon to 1.
+@ HS 191.051 = certified copies; GV 552.115 = 75 and 25 years; HS 191.028 = corrections
+
+## How do I look up who owns a property?
+> Start with the appraisal district for the name, then the county clerk's records for the deed. The tax list can be wrong, so rely on the deed.
+Look up the grantor and grantee indexes for both names. Read what the deed keeps back, because in this county the minerals are often reserved. Check for liens, easements, and lis pendens notices of lawsuits.
+@ LG 191.006 = clerk's records are open; LG 193.003 = indexes; PR 12.001 = recording; PR 13.002 = recorded documents give notice
+
+## Can I see court records?
+> Civil and criminal case files are generally open at the clerk's office. Juvenile, sealed and some family records are not.
+$ Karnes County has an online [public access portal](https://portal-txkarnes.tylertech.cloud/PublicAccess/default.aspx). For district court cases, ask the District Clerk, 101 North Panna Maria, Suite 104, (830) 780-2562.
+@ GV 51.303 = district clerk's records; LG 191.006; TRCP 76a Sealing court records
+
+## Do I need a will?
+> If you have children, land or a second marriage, yes. Without one, state law divides your property, and your spouse may not get the house outright.
+A will typed and signed needs two witnesses over 14. A will written entirely in your own hand and signed needs none. Add a self-proving affidavit so the witnesses do not have to appear later. If you cannot see a lawyer soon, you can start with a handwritten will.
+@ ES 251.051 = witnesses; ES 251.052 = handwritten wills; ES 251.101 = self-proving affidavit; ES 201.002 = separate property without a will; ES 201.003 = community property without a will
+
+## Can I pass my house on without probate?
+> Yes, with a transfer on death deed. Sign it before a notary and record it with the county clerk before you die.
+You still own the house and can cancel the deed at any time. It works only if you record it before you die, and a will cannot change it. If the land has more than one owner or a loan, get advice first.
+@ ES 114.051 = authorized; ES 114.055 = must be recorded; ES 114.057 = revocation
+
+## Someone died without a will. How do we settle it?
+> It depends on what they left. You may be able to use a sworn form for a small estate or a house. If the family disagrees, you will need probate court.
+| Tool | Use it for | Limit |
+| Small estate affidavit | Bank accounts and a homestead with no will | $75,000, not counting homestead and exempt property, after 30 days |
+| Affidavit of heirship | Clearing title to land over time | Facts are presumed true after five years on record |
+| Muniment of title | A will, no debts except on real estate | Usually within four years of death |
+| Independent administration | Most other estates | File within four years |
+@ ES 205.001 = small estates; ES 203.001 = affidavit of heirship; ES 257.001 = muniment of title; ES 256.003 = four years
+
+## How do I change my name?
+> You can do it as part of a marriage or a divorce. If not, an adult has to ask a court in the county where they live and give fingerprints.
+Then change Social Security first, then DPS, the bank and voter registration.
+@ FA 45.101 = petition; FA 45.102 = requirements; FA 2.001 = marriage license
+
+## Could someone steal my house with a fake deed?
+> It happens, mostly to vacant land and houses of people who have died. Check the clerk's index for your name once or twice a year.
+A forged deed has no legal power, but you still have to clear the record. File a police report, tell the clerk and see a lawyer about removing it. Ask the clerk if a free recording alert is available.
+@ GV 51.901 = fraudulent filings; CP 12.002 = damages for fraudulent liens; PE 32.46 = securing a document by deception; PE 37.10
+
+## How do I hide my address from someone dangerous?
+> Texas can give you a different mailing address so yours stays private. The program is for people who have faced family violence, sexual assault, stalking or trafficking.
+It is called the Address Confidentiality Program. Call the Attorney General's office at (888) 832-2322.
+@ CR 58.052 = Address Confidentiality Program; TX 25.025 = some home addresses are confidential in appraisal records
+
+=====
+slug: small-business
+group: services
+nav: Small business
+title: How to start a small business in Karnes County.
+dek: Learn which permits you need and which taxes you will owe. This guide also covers how to sell to the city and how to ask for economic development money.
+tools: letters
+seealso: follow-the-money, permits-land, property-taxes
+---
+## What do I need to start?
+> A name, a tax ID, a sales tax permit if you sell taxable things, and any local permit. Total cost can be under $100.
+1. Doing business under a name that is not your own? File an assumed name certificate with the county clerk.
+2. Forming an LLC or corporation? File with the Secretary of State.
+3. Get a free EIN from the IRS. Do not pay a website for it.
+4. Get a free sales tax permit from the Comptroller.
+5. Ask the city about zoning, signs and a certificate of occupancy before you sign a lease.
+$ Karnes County Clerk, (830) 780-3938. UTSA's Small Business Development Center offers free one-on-one advice across this region.
+@ BC 71.054 = assumed names; BO 3.001 = forming an entity; TX 151.201 = sales tax permits
+
+## What taxes will I owe?
+> You will collect sales tax and pay property tax on your equipment. You owe franchise tax only if you bring in well over $2 million a year.
+You have to send the appraisal district a list of your equipment and stock by April 15. If you skip it, you pay a 10 percent penalty. Starting in 2026, the first $125,000 of that property is not taxed. You can protest the value if you think it is too high.
+@ TX 171.002 = franchise tax; TX 22.01 = rendition; TX 22.28 = penalty; TX 11.145 = business personal property exemption
+
+## Can I sell food from home?
+> Yes. The cottage food law lets you make many foods at home without a permit or inspection, and a city or county may not require a local license or fee for it.
+The 2025 Legislature widened the list and raised the yearly sales limit. You need a food handler course and the right label. Some foods that need refrigeration have extra steps. A food truck is different and needs a permit.
+@ HS 437.001 = definitions; HS 437.0191 = exemption; HS 437.0192 = no local permits; HS 437.0193 = labels
+
+## The city or state denied my license.
+> Ask for the reason and the rule in writing, then for a hearing. State agencies have to give you one before most denials become final.
+If a criminal record is the issue, the agency has to look at how it relates to the work, how long ago it was and what you have done since. You can ask for a preliminary answer before you pay for school.
+@ OC 53.021 = when a record can block a license; OC 53.0231 = notice and chance to respond; OC 53.102 = early evaluation; GV 2001.051 = hearing rights
+
+## How do I get economic development money?
+> Ask the economic development corporation for its written guidelines, application and scoring. Then ask for the last five agreements it signed.
+Those agreements are public. They should say what was promised, how many jobs, by when and what happens if it does not come true. If a competitor got a sign grant, you can ask for the same terms.
+$ The Kenedy Economic Development Corporation is a Type B (4B) corporation. Its site is [kenedytxedc.gov](https://www.kenedytxedc.gov/). Its board meets in public under the Open Meetings Act.
+@ LG 505.152 = project types; LG 505.158 = small-city business projects; LG 505.159 = public hearing; LG 501.158 = performance agreements; LG 501.072 = open meetings
+
+## How do I sell to the city or county?
+> Get on the vendor list, watch the bid page, and answer exactly what is asked. For anything over $100,000 they generally have to seek competitive bids.
+Below that, they can shop with quotes, so introduce yourself. File the conflict questionnaire if you have a relationship with an official. After award, you may ask for the tabulation and the winning bid. If the process broke the rules, a taxpayer or bidder can sue to stop the contract.
+$ Kenedy posts bids on its [bid page](https://www.kenedytx.gov/bids). The county posts them on its [bids page](https://www.co.karnes.tx.us/page/karnes.Bids).
+@ LG 252.021 = city bidding threshold; LG 262.023 = county threshold; LG 176.006 = vendor questionnaire; LG 252.061 = suit to stop a contract
+
+## They won't pay my invoice.
+> A government must pay within 30 days, or 45 if its board meets only once a month. After that, interest runs on its own.
+Send a dated invoice to the right office, and ask for the reason for any dispute within 21 days, which is their deadline to raise one.
+@ GV 2251.021 = when payment is due; GV 2251.025 = interest; GV 2251.042 = disputes

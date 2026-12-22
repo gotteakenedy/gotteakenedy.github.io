@@ -1,0 +1,603 @@
+slug: police-encounters
+group: rights
+nav: Police encounters
+title: Know what to do when a police officer stops you.
+dek: Learn what you have to do at a traffic stop or at your front door, and what you can refuse. You will also find out how to file a complaint.
+tools: letters
+seealso: free-speech, courts, public-records
+---
+## Do I have to give my name to a police officer?
+> You must identify yourself if you are lawfully arrested. If you are only detained, Texas does not make it a crime to decline, but giving a false name is one.
+Drivers are different. If you are driving and lawfully stopped, you must show your license, and refusing to give your name, license number, address or date of birth once you fail to show it is an offense. In 2023 the rule was tightened to cover exactly that situation.
+
+Ask, "Am I free to leave?" If the officer says yes, leave politely. If the officer says no, you are being detained.
+@ PE 38.02 = failure to identify; TN 521.025 = license must be carried and shown
+
+## What should I do when I am pulled over?
+> Pull over where it is safe and keep your hands where the officer can see them. Hand over your license and proof of insurance. You can say no to a search.
+The officer can tell you and your passengers to get out of the car. Once the ticket is done, the officer cannot make you wait for a drug dog without a good reason to suspect another crime.
+
+For speeding, texting or an open container, the officer has to let you go with a ticket if you sign it. Your signature only means that you promise to go to court.
+@ TN 543.004 = when a citation is required; TN 543.005 = signature is a promise to appear; US 575/348 Rodriguez v. United States (2015); TN 601.053 = proof of insurance
+
+## Can they search my car?
+> With your consent, a warrant, or probable cause, yes. Without any of those, the reasons are narrow. Say clearly, "I do not consent to a search."
+You have a right to say no. If they search anyway, do not resist. Object out loud, remember what happened and raise it in court. Texas law throws out evidence obtained in violation of the constitution or state law.
+@ USA 4; CN 1 9 = Texas search clause; CR 38.23 = illegally obtained evidence excluded
+
+## Do I have to let them into my house?
+> No, unless they have a warrant or there is a genuine emergency. Ask them to hold the warrant to the window or slide it under the door.
+Check for a judge's signature, your address and the date. An arrest warrant for a person who lives there lets officers enter to look for that person. You can step outside and close the door behind you to talk, or decline to talk at all.
+@ USA 4; US 445/573 Payton v. New York (1980); CR 18.01 = search warrants
+
+## How do I use the right to remain silent?
+> Say, "I am going to remain silent, and I want a lawyer." Then stop talking.
+Say it out loud, because staying quiet may not be enough. Once you ask for a lawyer in custody, questioning has to stop. Texas adds a safeguard of its own: an oral statement made in custody generally cannot be used against you unless it was recorded and you were warned first.
+@ USA 5; US 384/436 Miranda v. Arizona (1966); CR 38.22 = Texas rules on statements
+
+## What happens after an arrest?
+> You must be taken before a magistrate without unnecessary delay, and within 48 hours. The magistrate explains the charge, your rights and bail.
+Ask for a court-appointed lawyer at that first appearance if you cannot afford one. Say it aloud and fill out the form. Bail must be set by rules that look at the offense, your ability to make it and public safety. It may not be used as punishment.
+@ CR 15.17 = magistrate within 48 hours; CR 17.15 = rules for setting bail; CR 26.04 = appointed counsel; CN 1 13 = no excessive bail
+
+## How do I file a complaint against an officer?
+> Put it in writing and sign it. Under Texas law a complaint against an officer must be written and signed before the department head can act on it.
+1. Write down everything within a day: names, badge and unit numbers, time, place, witnesses, what was said.
+2. Photograph injuries and damage, and see a doctor if you were hurt.
+3. Request the body camera video right away. Agencies only have to keep it 90 days.
+4. Sign the complaint, keep a copy and get a date-stamped receipt.
+5. Ask for the outcome in writing. The officer gets a copy of your complaint and cannot be disciplined over it without one.
+$ Kenedy Police Department, (830) 583-2225. Karnes City Police Department, (830) 780-2300. Karnes County Sheriff's Office, 500 East Wall Street, Karnes City, (830) 780-3931.
+@ GV 614.022 = complaint must be written and signed; GV 614.023 = copy to the officer; CR 2B.0106 = video retention; CR 2B.0112 = requesting video
+
+## Where else can I take a police complaint?
+> Take a civil rights complaint to the U.S. Justice Department. Take a crime to the FBI or the Texas Rangers.
+The Texas Commission on Law Enforcement gives officers their licenses. It does not handle most complaints about how an officer treated you, and it often sends them back to the department.
+
+Every department has to take complaints about racial profiling and tell the public how to file one. Each one also counts its traffic stops every year. You can ask to see that report.
+[Justice Department civil rights complaint form](https://civilrights.justice.gov/)
+@ CR 2B.0053 = racial profiling policy and complaint process; CR 2B.0055 = annual stop data; USC 34 12601 = federal pattern-or-practice authority; OC 1701.4522 = misconduct investigations
+
+## Can I sue?
+> Maybe. A federal law called Section 1983 lets you sue when someone who works for the government violates your rights.
+The officer will likely claim qualified immunity. That blocks the case unless the courts had already made it clear that the act was illegal. A city is on the hook only if its own policy, custom or leaders caused the harm. In Texas you usually have two years to file.
+
+A rude officer, a wrong ticket or slow service is a matter for a complaint. Talk to a lawyer if you were hurt, jailed or searched for no good reason.
+@ USC 42 1983; US 436/658 Monell v. Department of Social Services (1978); CP 16.003 = two years; US 457/800 Harlow v. Fitzgerald (1982)
+
+## They took my cash or my truck. How do I get it back?
+> Answer the lawsuit. Civil forfeiture is a case against your property, and if you do not file an answer you lose by default.
+The State must begin the case within 30 days of seizing the property and has to prove, by a preponderance of the evidence, that it is contraband. An owner who did not know about the crime has a defense. There is no appointed lawyer in a forfeiture case, so call legal aid the day you are served.
+
+For a car that was towed, you can demand a hearing in justice court on whether there was probable cause for the tow. The request has to be delivered before the 14th day after the tow.
+@ CR 59.04 = 30 days to file; CR 59.03 = seizure; OC 2308.452 = right to a tow hearing; OC 2308.456 = 14 days; US 586/146 Timbs v. Indiana (2019)
+
+=====
+slug: courts
+group: rights
+nav: Tickets and courts
+title: You have choices when you get a ticket or get sued.
+dek: Read this before you pay a ticket, miss a court date or ignore a lawsuit. It also covers small claims court and fines you cannot afford.
+tools: letters
+seealso: police-encounters, code-enforcement, housing
+---
+## Which court has my case?
+> Look at the top of the paper you were given.
+| Court | What it handles |
+| Municipal court | City ordinance violations and fine-only offenses inside city limits |
+| Justice of the peace | Traffic and fine-only offenses in the precinct, evictions, civil cases up to $20,000, truancy, tow hearings |
+| County court | More serious misdemeanors, some civil cases, probate, appeals from the lower courts |
+| District court | Felonies, divorces, larger civil suits, records lawsuits, removal suits |
+$ Kenedy Municipal Court is at 303 West Main Street, kenedymunicourt@kenedytx.gov. Its website says it takes money orders, cashier's checks and company checks but not cash or personal checks. Karnes County has four justice precincts and is served by the 81st and 218th District Courts.
+@ GV 29.003 = municipal court; GV 27.031 = justice court; GV 26.042 = county court
+
+## What are my choices when I get a ticket?
+> Plead not guilty and ask for a trial, plead no contest and ask for a dismissal option, or pay. If you pay, it counts as a conviction.
+Do something by the appearance date printed on the ticket. Missing it can bring a warrant and a second charge. If you plead not guilty, you can have a jury even in municipal court. You can also ask the prosecutor for the evidence against you.
+@ CR 45A.151 = plea; CR 45A.153 = guilty or no contest; CR 45A.156 = jury; CR 39.14 = right to see the evidence
+
+## How do I keep it off my record?
+> Ask for driving safety or deferred disposition before you pay.
+Driving safety (defensive driving) is a right for many moving violations if you hold a Texas license, have insurance and have not taken the course for a ticket in the past year. You must ask by your appearance date. Deferred disposition is up to the judge: you pay costs, stay out of trouble for up to 180 days and the case is dismissed. Commercial drivers do not get either option for moving violations, under federal rules.
+@ CR 45A.352 = driving safety; CR 45A.302 = deferred disposition
+
+## I can't afford the fine. Can I go to jail?
+> You cannot be jailed because you are too poor to pay. Tell the judge, and the judge has to ask about your finances.
+The court can spread payments out, order community service, or waive all or part of it. Write to the court if you cannot appear, and say why. If you already have a warrant, call the clerk and ask to be put on the docket. Showing up on your own goes better than being picked up.
+~ I am unable to pay the full amount. I ask the court to consider my ability to pay under Article 45A.252 and to allow a payment plan, community service or a waiver.
+@ CR 45A.252 = judge must ask about ability to pay; CR 45A.253 = ways to satisfy a fine; CR 45A.254 = community service; US 461/660 Bearden v. Georgia (1983)
+
+## How do I sue someone in small claims court?
+> File a petition in justice court for $20,000 or less. You do not need a lawyer.
+1. Send a demand letter with a date to pay by. It often settles the matter.
+2. File in the precinct where the defendant lives or where it happened.
+3. Pay the filing and service fees, or file a Statement of Inability to Afford Payment.
+4. Have the defendant served. You may not do it yourself.
+5. Bring documents, photos and witnesses. A written statement usually cannot replace a person.
+$ Karnes County posts small claims and eviction forms on the Commissioners Court page of its website.
+@ GV 27.031(a) = $20,000 limit; TRCP 500-507 Justice court rules; CP 16.004 = four years for debt
+
+## I got sued. What do I do first?
+> File an answer on time. In justice court it is due by the end of the 14th day after you were served. In county or district court it is 10 a.m. on the Monday after 20 days.
+If you do nothing, the other side wins by default and can garnish a bank account. A one-sentence answer saying you deny the claims protects you while you get help. TexasLawHelp has free forms for this.
+[TexasLawHelp answer forms](https://texaslawhelp.org/)
+@ TRCP 502.5 Answer in justice court; TRCP 99 Answer in district and county court
+
+## Can I appeal?
+> Yes, and the clock is short. From municipal court you usually have 10 days to file an appeal bond. From justice court it is 21 days in most civil cases and 5 days in an eviction.
+An appeal from justice court starts the case over in county court. The same is true of a municipal court that does not keep a transcript.
+@ TRCP 506.1 Appeal of a civil judgment; TRCP 510.9 Appeal of an eviction; CR 45A.202 = appeal bond; GV 30.00003 = courts of record
+
+## Can I clear an arrest?
+> If the case ended in acquittal, dismissal or was never filed, ask about expunction. If you finished deferred adjudication, ask about nondisclosure.
+An expunction destroys the record. A nondisclosure order seals it from most private background checks while police and some licensing agencies can still see it. Waiting periods apply. These rules moved to Chapter 55A in 2025, so older guides cite the wrong numbers.
+@ CR 55A.002 = expunction after acquittal; CR 55A.053 = dismissed charges; GV 411.0735 = nondisclosure
+
+## How do I complain about a judge?
+> The State Commission on Judicial Conduct handles misconduct such as bias, delay or improper contact with one side. It cannot change a ruling.
+If you think the ruling was wrong, appeal. Court records themselves are not covered by the Public Information Act. They are open under other rules, so ask the clerk.
+[State Commission on Judicial Conduct](https://www.scjc.texas.gov/), (877) 228-5750
+@ GV 33.001; GV 33.032 = confidentiality of proceedings; GV 552.0035 = judiciary records; CN 1 13 = open courts
+
+## Where do I find a lawyer I can afford?
+> Call Texas RioGrande Legal Aid first at (888) 988-9996. It serves South Texas, and it is free if your income is low enough.
+- [Texas RioGrande Legal Aid](https://www.trla.org/) helps with housing, family, pay and benefits cases
+- [TexasLawHelp](https://texaslawhelp.org/) has free forms and guides
+- [The State Bar](https://www.texasbar.com/), (800) 252-9690, can set up a low-cost first meeting with a lawyer
+- [Texas Legal Services Center](https://www.tlsc.org/) helps veterans and seniors
+- [The State Law Library](https://www.sll.texas.gov/) can help you look up the law
+@ GV 51.941 = funding for civil legal services
+
+=====
+slug: housing
+group: rights
+nav: Housing and tenants
+title: Your landlord cannot put you out without a court order.
+dek: This guide covers repairs, deposits, lockouts and evictions. It also explains housing bias, HOA rules and what to do with a house that is still in a relative's name.
+tools: letters
+seealso: courts, assistance, vital-records
+---
+## My landlord won't fix it. What do I do?
+> Pay your rent on time and give written notice. If the problem affects health or safety, the landlord has to make a diligent effort to repair it, and seven days is presumed reasonable.
+1. Send the notice to the place you pay rent. Certified mail with return receipt is best, because then one notice is enough.
+2. If you gave the first notice another way, wait a reasonable time and send a second one in writing.
+3. Keep paying. You could lose your case if you stop paying rent.
+4. If nothing happens, you may be able to end the lease, repair and deduct within strict limits, or ask a justice of the peace to order the repair.
+Repair and deduct is capped at one month's rent or $500, whichever is greater, and it only applies to certain conditions. Read the section before you spend anything.
+@ PR 92.052 = duty to repair; PR 92.056 = notice and seven-day presumption; PR 92.0561 = repair and deduct; PR 92.0563 = court-ordered repairs
+
+## Can my landlord lock me out or shut off my utilities?
+> They cannot do that to make you leave. If they change the locks because you owe rent, they have to give you notice first. They also have to give you a new key at any hour, even if you have not paid.
+If you are locked out against the law, go to the justice of the peace and ask for an order to get back in. Your landlord may owe you a month's rent plus $1,000, your losses and your lawyer's fees. If your landlord provides your water, sewer, gas or power, they can shut it off only for repairs, building work or an emergency.
+@ PR 92.0081 = lockouts and penalties; PR 92.009 = writ of reentry; PR 92.008 = utility shutoffs
+
+## How much notice before an eviction?
+> Usually at least three days in writing, unless the lease says otherwise. If you have never been late before, the notice must give you the chance to pay and stay.
+That second rule is new for 2026. A tenant who was not behind before the month of the notice must get a "notice to pay rent or vacate." After the notice period the landlord files in justice court. You do not have to leave the day you get a notice. Only a constable or sheriff with a writ from the court can remove you.
+@ PR 24.005 = notice to vacate, and pay-or-vacate notice; PR 24.0061 = writ of possession
+
+## How do I fight an eviction?
+> Go to court on your hearing date. If you do not show up, the landlord wins.
+Bring the lease, receipts, repair letters, photos and anyone who saw what happened. If you lose, you have five days to appeal. If you cannot afford the bond, file a Statement of Inability to Afford Payment. In a nonpayment case you will have to pay rent into the court while the appeal is pending. The 2025 Legislature changed several eviction procedures, so read current forms and call legal aid the day you are served.
+@ PR 24.0052 = appeal without a bond; PR 24.0053 = rent during appeal; PR 24.007 = county court appeal; TRCP 510 Eviction rules
+
+## How do I get my deposit back?
+> The landlord has 30 days after you move out, and you must give a forwarding address in writing.
+Deductions must be itemized. Normal wear and tear does not count. A landlord who keeps a deposit in bad faith can owe $100, three times the amount wrongfully withheld, and your attorney fees. Take video the day you move in and the day you leave.
+@ PR 92.103 = 30 days; PR 92.104 = itemized deductions; PR 92.107 = forwarding address; PR 92.109 = penalties
+
+## Can I be evicted for complaining?
+> For six months after you ask for repairs or call a code inspector in good faith, a landlord may not retaliate with eviction, a rent increase or a cut in service.
+You still have to be current on rent. The penalty is a month's rent plus $500, actual damages and fees.
+@ PR 92.331 = retaliation; PR 92.333 = remedies
+
+## I think I was turned down because of who I am.
+> A landlord cannot turn you down because of race, color, religion, sex, national origin or disability, or because you have children. You have one year to file a complaint.
+File with the Texas Workforce Commission or with HUD at (800) 669-9777. A landlord also has to make fair changes for a person with a disability. For example, you can keep a service or support animal in a no-pets building without a pet fee.
+@ PR 301.021 = sale or rental; PR 301.081 = one-year complaint; USC 42 3604 = federal Fair Housing Act; CFR 24 100.204 = reasonable accommodations
+
+## Where do I apply for housing help?
+> Call 211 first. Then ask the nearest housing authority to put you on its waiting list.
+If you are turned down, ask for the reason in writing. You have a right to have a denial reviewed. The USDA also has loans and grants to fix a home or buy a first home in a rural county.
+- [USDA single family housing programs](https://www.rd.usda.gov/programs-services/single-family-housing-programs)
+- [Texas Department of Housing and Community Affairs help finder](https://www.tdhca.texas.gov/help-for-texans)
+$ The Community Council of South Central Texas serves Karnes County at (830) 583-9731.
+@ CFR 24 982.554 = review of a voucher denial; CFR 24 960.208 = public housing denial; USC 42 1474 = USDA home repair
+
+## The house is still in my grandmother's name. What now?
+> Clear up the title before you need a loan, disaster aid or a tax break. Most families use a form called an affidavit of heirship, or they go through probate court.
+You can get a homestead exemption on a house you inherited and live in, even if the deed is not in your name. Ask the appraisal district for the form for heir property. It can lower your tax bill every year. See [exemptions](exemptions.html) and [vital and property records](vital-records.html).
+@ TX 11.41 = heir property homestead; TX 11.49 = the exemption does not settle title; ES 203.001 = affidavit of heirship
+
+## What can my HOA do to me?
+> It must give you written notice and a chance to be heard before most fines, let you see its books, and hold open board meetings with notice.
+In most cases an HOA needs a court order to take a home over unpaid dues. It cannot take a home over fines alone. Ask for the rules on file with the county clerk. If a rule is not in those papers, you may not have to follow it.
+@ PR 209.006 = notice before enforcement; PR 209.005 = access to records; PR 209.0051 = open board meetings; PR 209.009 = no foreclosure for fines; PR 209.0092 = court order
+
+=====
+slug: disability-rights
+group: rights
+nav: Disability rights
+title: Every local government in Karnes County has to follow the ADA.
+dek: The Americans with Disabilities Act covers cities, counties and schools of any size. Here is how to ask for what you need and where to complain if they say no.
+tools: letters
+seealso: seniors, school-rights, voting, exemptions
+---
+## What does the ADA require from my city or county?
+> They have to give people with disabilities equal access to everything they do. That covers meetings, courts, sidewalks, websites, voting and the place where you pay your water bill.
+The law covers every state and local government, even a very small one. If they cannot fix a building right away, they have to find another way to serve you. They could move the meeting or come to you. They cannot charge you for it.
+@ USC 42 12132 = no exclusion by a public entity; CFR 28 35.130 = general rules, no surcharge; CFR 28 35.150 = program access; USC 29 794 = Section 504, if federal money is involved
+
+## How do I ask for an accommodation?
+> Tell them what you need and why. You do not have to use a form or name a law. It helps to put it in writing.
+You might need an interpreter, large print or captions. The government has to give first weight to the method you ask for. It can offer something else only if that works just as well or if your choice would be a serious burden. If they say it is a burden, the head of the agency has to put that in writing.
+~ I have a disability that affects my [hearing, vision, mobility]. I plan to attend the [date] meeting and need [a sign language interpreter, a microphone, a seat near the front, materials in large print]. Please confirm by [date].
+@ CFR 28 35.160 = effective communication; CFR 28 35.164 = undue burden must be justified in writing; CFR 28 35.130(b)(7) = reasonable modifications
+
+## Who is the ADA coordinator?
+> Any government with 50 or more employees must name one and publish a grievance procedure. Smaller ones still have to comply.
+Ask for the coordinator's name, the grievance procedure, the self-evaluation and the transition plan. The transition plan lists barriers and says when each will be removed. If they do not have one, ask when they will write it.
+@ CFR 28 35.107 = coordinator and grievance procedure; CFR 28 35.105 = self-evaluation; CFR 28 35.150(d) = transition plan
+
+## The sidewalk or ramp is unusable. How do I report it?
+> Send them the exact place and some photos. Say that it blocks people with disabilities, and ask when it will be fixed.
+Ask for the city's transition plan too. That plan lists the barriers the city knows about and when it will fix them. When a city repaves a street, it usually has to add curb ramps at the crossings.
+
+If the state owns the road, report it to TxDOT. If the problem is at a store or other business, you can complain to the U.S. Justice Department.
+@ CFR 28 35.151 = new construction and alterations; CFR 28 35.133 = keep accessible features working; USC 42 12182 = public accommodations
+
+## Can they ask about my service animal?
+> They can ask if you need the animal because of a disability. They can also ask what work or task it is trained to do.
+They cannot ask for papers, make the animal show what it can do or ask what your disability is. They can ask you to take the animal out if it is out of control or not housebroken. An emotional support animal does not have the same rights, except in housing.
+@ CFR 28 35.136 = service animals and government; HR 121.003 = Texas discrimination ban; HR 121.004 = penalties and damages; HR 121.002 = definitions
+
+## What about government websites?
+> A federal rule now sets a technical standard, WCAG 2.1 Level AA, for state and local government websites and apps.
+Compliance dates are staggered by population, and smaller governments got more time. The dates have been subject to change, so check ada.gov before you quote one. Until then the older duty of equal access still applies, and you can ask for a posted document in a form you can read.
+[Justice Department fact sheet on the web rule](https://www.ada.gov/resources/2024-03-08-web-rule/)
+@ CFR 28 35.200 = web and app accessibility; CFR 28 35.160
+
+## They refused. Where do I complain?
+> File the local grievance, then a federal complaint within 180 days of the refusal. You can also sue without filing either one.
+Complaints go to the Civil Rights Division at the Justice Department. For schools, use the U.S. Department of Education. Retaliating against you for asking is a separate violation. Disability Rights Texas, (800) 252-9108, gives free legal help.
+- [File an ADA complaint](https://www.ada.gov/file-a-complaint/)
+- [Disability Rights Texas](https://disabilityrightstx.org/)
+@ CFR 28 35.170 = 180 days; CFR 28 35.134 = no retaliation; USC 42 12133 = enforcement; USC 42 12203
+
+## How do I get a parking placard?
+> Have your doctor sign the state form, then take it to the county tax office. A permanent placard is free.
+A placard lets you park in accessible spaces. In many places you can also park at a public meter for free. You can get one even if people cannot see your disability. No one can park in the striped space next to an accessible spot.
+$ Karnes County Tax Office, 200 East Calvert Avenue, Suite 3, Karnes City, (830) 780-2431.
+@ TN 681.002 = placards; TN 681.003 = application; TN 681.006 = parking privileges; TN 681.011 = offenses
+
+## Social Security denied my disability claim. Is that the end?
+> No. Most first applications are denied. You have 60 days to ask for reconsideration, and another 60 after that to ask for a hearing.
+Many people win at the hearing. Do not start over with a new application, because you can lose back pay. Representatives are paid out of back benefits and only if you win.
+[Appeal online at SSA](https://www.ssa.gov/apply/appeal-decision-we-made)
+@ CFR 20 404.909 = reconsideration in 60 days; CFR 20 404.933 = hearing in 60 days; USC 42 406 = representative fees
+
+## Is guardianship the only way to help an adult who needs support?
+> No. In Texas, an adult with a disability can sign an agreement to get help with choices and still make the final decision.
+It is called a supported decision-making agreement. The helper can explain things and speak up for the person, but cannot decide for them. Before a judge names a guardian, the court has to look at other ways to help and find that they would not work.
+@ ES 1357.051 = supported decision-making agreement; ES 1002.0015 = alternatives to guardianship; ES 1101.101 = findings the court must make
+
+=====
+slug: school-rights
+group: rights
+nav: Schools and parents
+title: Parents can see school records and challenge school decisions.
+dek: These rules apply in the Kenedy, Karnes City, Runge and Falls City schools. Learn how to see your child's records, file a complaint and ask for special education. You will also learn what to do about bullying.
+tools: letters
+seealso: open-meetings, disability-rights, public-records
+---
+## Who runs a school district?
+> The elected board sets policy and hires the superintendent. The superintendent runs the schools. One trustee acting alone has no authority.
+Trustees act as a body at a posted meeting. Take a classroom problem to the teacher and principal first. Take a policy, budget or superintendent problem to the board.
+@ ED 11.151 = trustees' powers; ED 11.1511 = board duties; ED 11.201 = superintendent; ED 11.051 = trustees act as a body
+
+## How do I file a grievance?
+> Use the district's grievance policy, in writing. A parent has at least 60 days to file from the date they knew or should have known, or 90 if they tried to work it out informally first.
+The Legislature rewrote these rules in 2025 and moved them to a new chapter. The levels are the principal, an optional central office step, the superintendent and the board. You get at least 20 days to appeal each decision. The person hearing it must have the authority to fix it. The procedures and forms have to be posted.
+! Many district handbooks once gave parents 10 or 15 days. If you are quoted an old deadline, point to Chapter 26A.
+@ ED 26A.001 = levels of review; ED 26A.002 = deadlines; ED 26A.003 = posting; ED 26.011 = grievances
+
+## The board turned me down. Can I go to the state?
+> You can, if the district broke a state school law. Write to the commissioner of education.
+The state will mostly look at what you gave the board at your hearing. Bring all of your papers to that hearing, and name each law you think they broke.
+@ ED 7.057 = appeals to the commissioner
+
+## Can I see my child's records and lesson materials?
+> Yes to both. You are entitled to all written records about your child, and to review teaching materials and tests that have been given.
+Under federal law the school has up to 45 days to let you see education records, though Texas law expects full information and the Public Information Act clock may run too. You may ask to correct a record that is wrong. Most video that shows other students takes longer and the school may let you watch it but not give you a copy.
+@ ED 26.004 = student records; ED 26.006 = teaching materials; ED 26.008 = full information; USC 20 1232g = FERPA; CFR 34 99.10 = 45 days
+
+## My child was suspended or sent to alternative school.
+> The school has to hold a conference with you within three class days. They must tell you why your child was removed and let you both respond.
+Read the student code of conduct before you go. It has to say what a student can be removed for. The school must also think about self-defense, intent, past discipline and any disability. A student cannot be expelled without a hearing. A child with a disability has more protection if the disability caused the behavior.
+@ ED 37.009 = conference within three class days; ED 37.001 = code of conduct; ED 37.007 = expulsion; CFR 34 300.530 = disability and discipline
+
+## My child is being bullied. What must the school do?
+> Follow its written bullying policy. The school has to take reports, look into them, tell the parents and protect the child who spoke up.
+The policy also covers online bullying that causes trouble at school. Send a written report to the principal the same day you find out. Ask what they learned when they looked into it. The school has to tell the parent of the child who was bullied by the third business day after the report. You can also ask to move your child to another class or campus.
+@ ED 37.0832 = bullying policy; ED 25.0342 = transfer for victims; ED 37.0052 = serious bullying
+
+## I think my child needs special education.
+> Ask for a full evaluation in writing. The district has 15 school days to answer you. After you give consent, it has 45 school days to finish.
+Send an email to the principal and the special education director. The school cannot make you wait while it tries other kinds of help first.
+
+If your child qualifies, a group called the ARD committee writes a learning plan. You are part of that group. If you think the evaluation is wrong, you can ask the district to pay for one by someone outside the district.
+~ I request a full individual and initial evaluation of my child, [name], for special education services in all areas of suspected disability. Please send the consent form and the notice of procedural safeguards.
+@ ED 29.004 = 15 and 45 school days; ED 29.003 = eligibility; ED 29.005 = individualized education program; CFR 34 300.502 = independent evaluation
+
+## The district is not following the IEP.
+> Call an ARD meeting in writing. If that fails you have three choices: mediation, a state complaint, or a due process hearing.
+A state complaint to the Texas Education Agency is free, does not need a lawyer and must be about something that happened in the past year. TEA has 60 days to decide. Students who do not qualify for special education may still have a right to a Section 504 plan.
+[TEA complaints and disputes](https://tea.texas.gov/families-students/resolving-concerns-and-complaints)
+@ CFR 34 300.151 = state complaints; CFR 34 300.152 = 60 days; CFR 34 300.507 = due process; CFR 34 104.33 = Section 504
+
+## Can a school turn a child away?
+> No. The school cannot turn away a child who has no immigration papers or whose family is homeless and missing records.
+A homeless student can stay in the school of origin and must be enrolled at once. Districts have a liaison for this. A district may ask for proof of residence and identity, and there are time limits for producing records.
+@ US 457/202 Plyler v. Doe (1982); USC 42 11432 = homeless students; ED 25.001 = admission; ED 25.002 = documents
+
+## How do I follow the district's money?
+> Send a records request, as you would with a city. Ask for the budget, the check register, the contracts and the bond papers.
+Trustees are elected and their campaign reports are public. Bond money may be spent only for the purposes voters approved. Ask for the bond order and compare it with the project list. The [money page](follow-the-money.html) shows how.
+@ GV 552.022(a)(3); ED 45.003 = bond and tax elections; ED 44.031 = school purchasing; EL 254.031 = campaign reports
+
+=====
+slug: work-rights
+group: rights
+nav: Jobs and public employees
+title: Your boss still has to follow the law in an at-will state.
+dek: Learn what to do about unpaid wages, unfair treatment, an injury or a denied claim for jobless pay. People who work for the public have some extra rights, and those are here too.
+tools: letters
+seealso: free-speech, ethics-misconduct, disability-rights
+---
+## Can they fire me for no reason?
+> Yes, in most cases. They cannot fire you for a reason that is against the law.
+It is illegal to fire someone because of race, color, religion, sex, pregnancy, national origin, disability or age if they are 40 or older. They also cannot fire you because you:
+- got hurt at work and filed a claim
+- served on a jury, voted or served in the military
+- refused to commit a crime
+- reported some kinds of lawbreaking
+A contract or a city rule may give you more protection.
+@ LA 21.051 = discrimination; LA 451.001 = workers' comp retaliation; EL 276.004 = voting; USC 38 4311 = military service; SW2 687/733 Sabine Pilot Service v. Hauck, 687 S.W.2d 733 (Tex. 1985)
+
+## I wasn't paid. What do I do?
+> File a wage claim with the Texas Workforce Commission within 180 days of the date the pay was due. It is free.
+If you were fired, final pay is due within six days. If you quit, it is due on the next regular payday. An employer may not take money out of your check without your written, specific authorization or a legal order. The minimum wage in Texas is the federal rate, $7.25 an hour, and overtime is due after 40 hours unless the law says your job is exempt. A salary alone does not make you exempt.
+[File a wage claim](https://www.twc.texas.gov/programs/wage-and-hour/how-submit-wage-claim-under-texas-payday-law)
+@ LA 61.051 = 180 days; LA 61.014 = final pay; LA 61.018 = deductions; LA 62.051 = minimum wage; USC 29 207 = overtime
+
+## How do I report discrimination or harassment?
+> File with the Texas Workforce Commission within 180 days, or with the federal EEOC within 300 days. If you can, report it to your boss or HR in writing first.
+It is also illegal to punish you for speaking up. That can be easier to prove than the first problem. The deadline keeps running while your company looks into it, so do not wait for them to finish.
+@ LA 21.202 = 180 days; LA 21.055 = retaliation; LA 21.201 = filing a complaint; USC 42 2000e-5 = 300 days
+
+## I need an accommodation.
+> Ask in writing. If your employer has 15 or more workers, it has to make fair changes for a disability, a pregnancy or your religion unless that would be a serious hardship.
+You may also be able to take up to 12 weeks off without pay and keep your job. A law called the FMLA covers your own serious illness, a sick family member or a new baby. You must have worked there for a year, and the employer must have 50 workers within 75 miles.
+@ LA 21.128 = disability; USC 42 12112 = ADA; USC 42 2000gg-1 = pregnancy; USC 29 2612 = family and medical leave
+
+## I got hurt on the job.
+> Tell your boss within 30 days, and file your claim within one year. Then ask if the company has workers' comp. Texas does not make private companies buy it.
+If the company does not have it, you can sue, and it cannot use some of the usual defenses. Companies have to tell workers in writing if they are covered. Many companies can work at one oilfield site, so find out which one you work for.
+@ LA 409.001 = 30-day notice; LA 409.003 = one year to claim; LA 406.002 = coverage is elective; LA 406.033 = suits against non-subscribers; LA 406.005 = notice to employees
+
+## Is my workplace dangerous?
+> You can file a complaint with OSHA, and you can ask them to keep your name private. If your boss punishes you for it, you have 30 days to tell OSHA.
+OSHA does not cover people who work for a Texas city, county or school. If that is you, tell the safety officer and the council or board. State law bars public employers from punishing workers who speak up about dangerous chemicals.
+[OSHA complaint](https://www.osha.gov/workers/file-complaint), (800) 321-6742
+@ USC 29 660 = 30 days for retaliation; USC 29 657 = right to request an inspection; HS 502.017 = public employers and hazardous chemicals
+
+## I was denied unemployment.
+> Appeal within 14 calendar days of the date the decision was mailed. Keep requesting payment while you wait.
+You can qualify if you were laid off or fired for something short of misconduct. Hearings are by phone. Send your documents ahead of time and have your witnesses on the line. If you miss the hearing you have another 14 days to appeal to the Commission.
+@ LA 212.053 = 14 days; LA 207.021 = eligibility; LA 207.044 = misconduct
+
+## What extra rights does a public employee have?
+> You can file a grievance, you have some free speech rights at work, and the Whistleblower Act can protect you.
+A grievance is a formal complaint about your pay, hours or how you are treated. You can bring someone to speak for you. Most public workers in Texas cannot strike or bargain as a union. Some police and fire departments can.
+
+A few workers also have a legal right to keep their job unless there is good cause. That right has to come from a contract, a city law or a written policy. An at-will handbook usually means you do not have it.
+@ GV 617.005 = grievances; GV 617.002 = no collective bargaining; GV 554.002; US 470/532 Cleveland Board of Education v. Loudermill (1985)
+
+## How does the Whistleblower Act work?
+> It protects public workers who honestly report that their agency or a coworker broke the law. You have to report it to an agency that can enforce that law. If you are punished, you have 90 days to act.
+1. Report it to an agency that you honestly believe can enforce that law. Your own boss or HR office usually does not count.
+2. Make sure you are reporting a broken law. A bad decision does not count.
+3. If they punish you, start your agency's grievance process within 90 days.
+4. If they have not made a final decision in 60 days, you can sue.
+If they punish you within 90 days of your report, the law assumes that is the reason. The agency can try to prove it was not. Talk to a lawyer before you report if you can.
+@ GV 554.002 = protected reports; GV 554.004 = 90-day presumption; GV 554.005 = 90-day limit; GV 554.006 = grievance first; GV 554.0035 = immunity waived
+
+## May public employees take part in politics?
+> Yes, on their own time. They cannot do it at work or with public money or equipment.
+No one can make a public worker give money or campaign. The city, county or school cannot spend public money on political ads. City police and firefighters cannot campaign in uniform or on duty.
+@ EL 255.003 = public funds and political advertising; LG 150.002 = police and fire employees; PE 39.02 = misuse of government property
+
+=====
+slug: consumer
+group: rights
+nav: Consumer and debt
+title: How to deal with debt collectors, bad contractors and scams.
+dek: Many of these fights start with a letter. This guide tells you what to write, when to send it and which office takes complaints.
+tools: letters
+seealso: courts, veterans, seniors
+---
+## A business lied to me. What law helps?
+> Texas has a law called the Deceptive Trade Practices Act. It covers false and misleading acts by a business. If the business did it knowingly, a court can award you up to three times your damages.
+Send a written notice describing the problem and the amount you want at least 60 days before you sue. File a complaint with the Attorney General as well. That office does not represent you, but it looks for patterns.
+[Attorney General consumer complaint](https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint), (800) 621-0508
+@ BC 17.46 = deceptive practices; BC 17.505 = 60-day notice; BC 17.50 = damages
+
+## A debt collector keeps calling.
+> Write within 30 days of the first notice and dispute the debt. They must stop collecting until they send proof.
+They may not threaten arrest, call at odd hours, tell your neighbors or claim to be from the government. You can tell them in writing to stop contacting you. Texas law lets you sue, and it covers the original creditor too. A debt older than four years is generally too old to sue on, and in Texas a payment to a debt buyer does not restart the clock.
+@ USC 15 1692g = dispute in 30 days; FI 392.301 = threats; FI 392.304 = deception; FI 392.403 = civil remedies; FI 392.307 = old debt; CP 16.004 = four years
+
+## My credit report is wrong, or someone stole my identity.
+> Dispute it in writing with the credit bureau, which has 30 days to investigate. Freezing your credit is free.
+For identity theft, make a report at IdentityTheft.gov and with local police, and send both to every creditor. Once the credit bureau has that report, it has to block the fake accounts.
+[IdentityTheft.gov](https://www.identitytheft.gov/) and [AnnualCreditReport.com](https://www.annualcreditreport.com/)
+@ USC 15 1681i = 30-day investigation; USC 15 1681c-2 = block of identity theft accounts; BC 521.051 = identity theft; BC 20.034 = security freeze
+
+## A contractor took my money and left.
+> Send a demand letter, file with the Attorney General, and report it to police if you think they never meant to do the work.
+Before you sign: get a written contract, pay in stages, keep the final payment until you have lien releases, and check for a permit. A door-to-door sale over $25 at your home gives you three business days to cancel. A roofer or contractor may not offer to waive your insurance deductible.
+@ BC 601.052 = right to cancel; PR 53.021 = who can file a lien; PR 162.001 = construction payments are trust funds; IN 707.002 = deductible must be paid
+
+## They repossessed my car.
+> A lender can take it without a court order if it does so without a breach of the peace. If you object in person, they are supposed to stop.
+They must send you notice before selling it and give you the personal property inside. You can get it back by paying it off, or sometimes by catching up. If the sale was not commercially reasonable, you may not owe the balance they claim.
+@ BC 9.609 = no breach of the peace; BC 9.611 = notice of sale; BC 9.623 = right to redeem
+
+## My insurance company is stalling.
+> Put your claim in writing. The insurer generally has 15 days to acknowledge it, 15 business days after getting your documents to decide, and must pay within 5 business days after it agrees.
+Late payment can add interest and attorney fees. For storm claims there is a special notice you must send 61 days before you sue. Complain to the Texas Department of Insurance at (800) 252-3439. A complaint requires the company to answer.
+@ IN 542.055 = 15 days to acknowledge; IN 542.056 = 15 business days to decide; IN 542.057 = pay in 5 business days; IN 542.058 = penalty for delay; IN 542A.003 = weather claims
+
+## What are payday and title loans costing me?
+> Often more than 400 percent a year. A credit access business has to show you the cost in writing before you sign.
+Ask a credit union, your church, the community action agency or the utility for a payment plan first. If a payday lender threatens criminal charges, report it. Failing to repay is a civil matter unless there was fraud.
+@ FI 393.221 = credit access businesses; FI 393.223 = cost disclosure; FI 393.201 = no criminal threats without cause
+
+## How do I spot a scam?
+> Someone wants you to pay right now with gift cards, crypto or a wire transfer. No real agency or power company does that.
+Watch for these:
+- A caller says he is with the sheriff and you missed jury duty.
+- A worker from the "water department" wants to come inside.
+- A company wants to charge you for a homestead exemption. The form is free.
+- A claims "coach" wants a cut of your VA benefits.
+- A stranger sends you a check and asks you to send part of it back.
+Hang up and call the number on the agency's own website. Report it to [the FTC](https://reportfraud.ftc.gov/), the [FBI](https://www.ic3.gov/) and the Attorney General.
+@ PE 37.11 = impersonating a public servant; TX 11.43 = homestead applications go to the appraisal district; CFR 38 14.636 = limits on fees for veterans' claims
+
+## Prices jumped after the storm. Is that legal?
+> No, if the state has declared a disaster and the price is far too high. The rule covers fuel, food, medicine, hotel rooms, building supplies and other things people need.
+Save the receipt, take a photo of the price and write down the date. Then report it to the Attorney General at (800) 621-0508.
+@ BC 17.4625 = price gouging
+
+## I bought a lemon.
+> File with the Texas Department of Motor Vehicles. The deadline is short, so write to the dealer and manufacturer while the defect is still being repaired.
+The lemon law covers new vehicles with a serious defect the dealer cannot fix after a reasonable number of tries. Used cars are usually sold as is. A dealer still may not lie about them.
+@ OC 2301.604 = replacement or refund; OC 2301.606 = deadlines and proceedings; BC 17.46
+
+=====
+slug: family
+group: rights
+nav: Family and safety
+title: Get help with CPS, custody and family court.
+dek: This guide covers CPS visits, protective orders, child support and custody. It also has help for people who are raising their grandchildren.
+tools: letters
+seealso: courts, assistance, school-rights
+---
+## I am in danger at home. What can I do today?
+> Call 911 if it is happening now. For a protective order, the county or district attorney can file for you at no charge.
+A judge can sign a temporary order the same day without the other person present, and a final order can last two years or longer. It can remove someone from the home, bar contact and suspend a gun license. The National Domestic Violence Hotline is (800) 799-7233.
+$ Karnes County Attorney, (830) 780-3736. The county also lists a Victim Services office in its directory.
+@ FA 71.004 = family violence; FA 82.002 = who may file; FA 83.001 = temporary order; FA 81.002 = no fee; FA 85.025 = how long an order lasts
+
+## CPS is at my door. Do I have to let them in?
+> No, unless they have a court order or there is an emergency. Be calm, get names, and ask what the allegation is.
+The investigator has to tell you what is alleged, give you written information about the process and tell you that you may record the interview. They must tell you that you may refuse to talk, refuse entry and have a lawyer. If you refuse, they can ask a judge for an order. A person who interferes with an order can be held in contempt.
+
+Do not sign a safety plan you do not understand. Ask for a copy and call a lawyer before you agree to send your child somewhere.
+@ FA 261.307 = information and rights; FA 261.3027 = right to record; FA 261.303 = court order for entry; FA 261.302 = conduct of the investigation
+
+## They removed my child. What happens next?
+> There must be a full hearing within 14 days. You have a right to a lawyer, and if you are indigent the court must appoint one.
+Ask for the lawyer at the first hearing. Give CPS the names of relatives who could take the child, in writing, on day one. Go to every visit and every hearing.
+@ FA 262.201 = 14-day hearing; FA 107.013 = appointed lawyer; FA 262.104 = emergency removal; FA 262.114 = placement with relatives
+
+## Who has to report child abuse?
+> Everyone. In Texas any person with reasonable cause to believe a child is being abused or neglected must report it immediately.
+Professionals who work with children have a set deadline and may not hand the duty to a coworker. A report made in good faith is protected and the reporter's identity is confidential. Knowingly making a false report is a felony. Call (800) 252-5400 or use [TxAbuseHotline.org](https://www.txabusehotline.org/).
+@ FA 261.101 = duty to report; FA 261.106 = immunity; FA 261.107 = false report; FA 261.109 = failure to report
+
+## How do I get or change child support?
+> Apply with the Attorney General's Child Support Division. It is open to either parent, and it can also establish paternity.
+An order can change if circumstances have materially changed, or if three years have passed and the amount would move by 20 percent or $100. Losing a job does not change the order by itself. File right away, because a judge usually cannot reduce what already came due.
+[Child Support Division](https://www.texasattorneygeneral.gov/child-support), (800) 252-8014
+@ FA 231.002 = Attorney General's role; FA 156.401 = modification; FA 160.301 = acknowledging paternity
+
+## Can grandparents get custody or visits?
+> It is hard to win a court order for visits. Custody depends on how long the child has lived with you and why. If the child lives with you now, start with a form called an authorization agreement.
+A parent signs that form. It lets you put the child in school and agree to medical care without going to court. If CPS placed the child with you, ask about kinship payments before you accept.
+@ FA 34.002 = authorization agreement; FA 153.433 = grandparent access; FA 102.003 = who may file for custody; FA 264.755 = caregiver assistance
+
+## How do I check on a daycare?
+> Search the state's child care records for inspections and violations before you enroll, and again every few months.
+Most care for more than a few unrelated children needs a license or registration. Complaints go to the same hotline as abuse reports.
+[Search Texas child care](https://childcare.hhs.texas.gov/)
+@ HR 42.041 = license required; HR 42.044 = inspections
+
+## Where can I get help with child care costs?
+> Workforce Solutions Alamo runs the subsidy for this region. Apply even if there is a waiting list.
+You generally have to be working, in training or in school and meet an income limit. Families in protective services and some others go first.
+[Workforce Solutions Alamo child care](https://www.workforcesolutionsalamo.org/childcare-main/)
+@ TAC 40 809.41 = eligibility for child care
+
+=====
+slug: language-access
+group: rights
+nav: Language and immigration
+title: You can ask for help in your own language.
+dek: In June 1901, a Karnes County sheriff questioned Gregorio Cortez west of Kenedy. The interpreter got it wrong, and the sheriff was killed in the shooting that followed. Today the law gives you a right to language help in court and at many public offices.
+tools: letters
+seealso: courts, school-rights, disability-rights
+---
+## What happened to Gregorio Cortez?
+> Sheriff W. T. Morris came to ask about a horse. Cortez had traded a mare, and Spanish uses a different word for that. The interpreter mixed them up.
+Cortez told the sheriff he could not be arrested for nothing. Morris heard, through the interpreter, that no white man could arrest him. Morris shot Gregorio's brother Romaldo and just missed Gregorio, who shot and killed him. Cortez ran, was captured on June 22 and stood trial in several counties. The Texas Court of Criminal Appeals reversed his first conviction in 1902. Governor Oscar Colquitt gave him a conditional pardon in 1913, after years in prison.
+
+The story became a famous border ballad. It also shows why a good interpreter matters.
+@ URL Handbook of Texas, "Cortez Lira, Gregorio" | https://www.tshaonline.org/handbook/entries/cortez-lira-gregorio
+
+## Can I get an interpreter in court?
+> Yes. In a criminal case, an interpreter must be sworn when the accused or a witness does not understand English. In a civil case, ask for one.
+Tell the clerk before the hearing. Do not let a relative, an officer or the other side interpret for you when your rights are at stake. If you are deaf or hard of hearing, the court must provide an interpreter at no cost.
+@ CR 38.30 = interpreter in criminal cases; GV 57.002 = appointment of interpreters; CR 38.31 = interpreters for deaf persons
+
+## Do agencies have to help me in my language?
+> Yes, if they get federal money. That includes most police, schools, hospitals and benefit offices.
+They have to take fair steps to help you understand. Ask for a trained interpreter, and ask for key papers in your language. They should not tell you to bring your own interpreter. If you speak through a translator at a public meeting, you get at least twice as much time. The board does not have to do this if it has live translation equipment.
+@ USC 42 2000d = Title VI; US 414/563 Lau v. Nichols (1974); GV 551.007(d) = double speaking time
+
+## What rights do I have if I am not a citizen?
+> The Constitution protects people here who are not citizens. You still have a right to due process, a right to remain silent and protection from unreasonable searches.
+You may decline to answer questions about where you were born. You do not have to open the door without a warrant signed by a judge. An immigration agency's administrative warrant is a different document and does not by itself allow entry into a home. Do not lie and do not show false papers. Carry valid immigration documents if you have them.
+@ US 118/356 Yick Wo v. Hopkins (1886); USA 4; USA 5; USC 8 1304 = carrying registration documents
+
+## How do I avoid immigration scams?
+> In Texas, a notary is not a lawyer. Get legal advice only from a licensed lawyer or from someone the U.S. Justice Department has approved.
+A notary who is not a lawyer cannot use the title "notario publico." Ask to see a law license or proof of approval. Get a written contract. Do not sign a blank form.
+- [Find approved helpers](https://www.justice.gov/eoir/recognition-and-accreditation-program)
+- [How to avoid immigration scams](https://www.uscis.gov/avoid-scams)
+@ GV 406.017 = notaries may not claim to practice law; CFR 8 292.1 = who may represent you
+
+## Can my child enroll in school?
+> Yes. Public schools may not keep a child out because of immigration status, and they should not ask questions that would discourage enrollment.
+@ US 457/202 Plyler v. Doe (1982); ED 25.001 = admission
+
+## Can I get emergency medical care?
+> Yes. A hospital emergency room must screen and stabilize anyone, whatever their status or ability to pay.
+A Texas hospital may ask about your status for a state report. You do not have to answer, and it cannot change your care. Emergency Medicaid may help pay the bill.
+@ USC 42 1395dd = emergency treatment; HS 311.022 = denial of emergency services; USC 42 1396b(v) = emergency Medicaid
+
+## What help is there for crime victims?
+> U and T visas exist for victims of certain crimes and trafficking who help law enforcement. An abused spouse or child may be able to petition without the abuser.
+The police or prosecutor signs a certification for a U visa. Ask in writing and keep the reply. Talk to a nonprofit immigration lawyer before you file anything.
+@ USC 8 1184(p) = U visas; USC 8 1154(a)(1)(A)(iii) = self-petition for abused family members
+
+## An employer refused my valid work papers.
+> That may be against the law. Your boss cannot tell you which papers you have to show. They also cannot treat you worse because of where you were born.
+You have 180 days to file a complaint with the U.S. Justice Department at (800) 255-7688.
+@ USC 8 1324b = unfair employment practices; LA 21.051 = national origin
+
+## How do I apply for citizenship?
+> File Form N-400 after five years as a permanent resident, or three if you are married to and living with a citizen. Free study materials are on the USCIS site.
+Fee reductions and waivers exist for lower incomes. If you have any arrest at all, see a lawyer before filing.
+[USCIS citizenship resource center](https://www.uscis.gov/citizenship)
+@ USC 8 1427 = five years; USC 8 1430 = spouses of citizens; CFR 8 106.3 = fee waivers
